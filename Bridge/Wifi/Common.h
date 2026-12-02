@@ -1,4 +1,4 @@
-// C++ replacement for libwifi: shared 802.11 types.
+// Shared 802.11 types.
 //
 // Every multi-byte 802.11 field is little-endian on the air and EAPOL fields
 // are big-endian. ByteWriter/ByteReader do the conversion explicitly, so
@@ -23,6 +23,7 @@ constexpr size_t MAC_LENGTH = 6;
 using MacAddress = std::array<uint8_t, MAC_LENGTH>;
 
 constexpr MacAddress BROADCAST = {0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF};
+constexpr bool isBroadcast(const MacAddress& mac) { return mac == BROADCAST; }
 
 // Copy 6 bytes from a raw pointer (as used by the existing code)
 MacAddress toMac(const uint8_t* mac);
@@ -93,6 +94,7 @@ public:
 	void le32(uint32_t value);
 	void le64(uint64_t value);
 	void be16(uint16_t value);
+	void be32(uint32_t value);
 	void be64(uint64_t value);
 	void bytes(std::span<const uint8_t> data);
 	void mac(const MacAddress& mac) { bytes(mac); }
@@ -115,6 +117,7 @@ public:
 	uint32_t le32();
 	uint64_t le64();
 	uint16_t be16();
+	uint32_t be32();
 	uint64_t be64();
 	MacAddress mac();
 	std::span<const uint8_t> bytes(size_t count);
@@ -322,7 +325,7 @@ namespace Capability
 	constexpr uint16_t ImmediateBlockAck = 1 << 15;
 }
 
-// Defaults libwifi used when generating frames (kept so frames stay identical)
+// Defaults used when generating frames
 constexpr uint16_t DEFAULT_AP_CAPABILITIES = Capability::Ess;
 constexpr uint16_t DEFAULT_STA_CAPABILITIES = 0x0000;
 constexpr uint16_t DEFAULT_LISTEN_INTERVAL = 0x0001;

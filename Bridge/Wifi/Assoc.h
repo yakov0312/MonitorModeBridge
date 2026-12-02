@@ -1,4 +1,4 @@
-// C++ replacement for libwifi: (re)association request / response frames.
+// (Re)association request / response frames.
 
 #pragma once
 
@@ -16,17 +16,17 @@ public:
 	{
 	public:
 		MacHeader header = MacHeader::management(ManagementSubtype::AssocReq, {}, {}, {});
-		// libwifi used the AP default (ESS bit) here and APs accept it
+		// The AP default (ESS bit); APs accept it from stations
 		uint16_t capabilities = DEFAULT_AP_CAPABILITIES;
 		uint16_t listenInterval = DEFAULT_LISTEN_INTERVAL;
 		// Set only for a reassociation request
 		std::optional<MacAddress> currentAp;
 		Tags tags;
 
-		// libwifi_create_assoc_req: SSID + DS Parameter Set tags
+		// SSID + DS Parameter Set tags
 		static Request create(const MacAddress& receiver, const MacAddress& transmitter,
 			const MacAddress& bssid, std::string_view ssid, uint8_t channel);
-		// libwifi_create_reassoc_req
+		// Reassociation: like create(), plus the AP we are coming from
 		static Request createReassoc(const MacAddress& receiver, const MacAddress& transmitter,
 			const MacAddress& bssid, const MacAddress& currentAp, std::string_view ssid, uint8_t channel);
 
@@ -59,7 +59,7 @@ public:
 		uint16_t associationId = 0; // raw field, use aid() for the value
 		Tags tags;
 
-		// libwifi_create_assoc_resp: DS Parameter Set + default supported rates
+		// DS Parameter Set + default supported rates
 		static Response create(const MacAddress& receiver, const MacAddress& transmitter,
 			const MacAddress& bssid, uint8_t channel, uint16_t aid = 0, bool reassociation = false);
 

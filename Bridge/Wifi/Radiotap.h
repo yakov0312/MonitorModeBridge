@@ -1,4 +1,4 @@
-// C++ replacement for libwifi: radiotap header parsing and generation.
+// Radiotap header parsing and generation.
 
 #pragma once
 
@@ -172,7 +172,7 @@ public:
 	// timestamp). Fields are aligned as radiotap requires.
 	static std::vector<uint8_t> build(const RadiotapInfo& info);
 
-	// The header PacketHandler used: flags + channel (14 bytes)
+	// The header Radio used: flags + channel (14 bytes)
 	static std::vector<uint8_t> buildForChannel(uint16_t frequency, uint8_t flags = 0,
 		uint16_t channelFlags = RadiotapChannelFlag::Cck | RadiotapChannelFlag::Spectrum2GHz);
 

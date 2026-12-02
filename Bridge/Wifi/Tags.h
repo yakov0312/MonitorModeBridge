@@ -1,4 +1,4 @@
-// C++ replacement for libwifi: tagged parameters (information elements).
+// Tagged parameters (information elements).
 //
 // Tags keeps all tags in one byte buffer, exactly as they are on the air
 // (number, length, data, number, length, data...). Iterating or find()

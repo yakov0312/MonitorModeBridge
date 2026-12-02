@@ -6,11 +6,6 @@
 
 #include <netinet/in.h>
 
-extern "C"
-{
-  #include <libwifi/core/frame/tag.h>
-}
-
 constexpr size_t MAX_PACKET_SIZE = 4096;
 
 // Ap related
@@ -136,7 +131,7 @@ struct WPA2KeyDesc
 	uint64_t id = 0;                 // Zero
 	uint8_t  mic[16] = {};     // HMAC output
 	uint16_t keyDataLength = htons(RSN_INFO_SIZE + 2); // Len of RSN IE (BE) + id + length
-	uint8_t tagNumber = TAG_RSN;
+	uint8_t tagNumber = 48; // RSN element
 	uint8_t tagLength = RSN_INFO_SIZE;
 	uint8_t keyData[RSN_INFO_SIZE] = {};
 } __attribute__((packed));

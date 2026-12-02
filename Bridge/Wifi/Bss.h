@@ -1,5 +1,4 @@
-// C++ replacement for libwifi: what an AP announces about itself
-// (libwifi_bss), read from a beacon or probe response.
+// What an AP announces about itself, read from a beacon or probe response.
 
 #pragma once
 
@@ -34,7 +33,7 @@ struct Bss
 
 	Tags tags;
 
-	// Beacon or probe response (libwifi_parse_beacon/probe_resp)
+	// Beacon or probe response
 	static std::optional<Bss> parse(const Frame& frame);
 
 	[[nodiscard]] bool isOpen() const { return encryptionInfo == 0; }

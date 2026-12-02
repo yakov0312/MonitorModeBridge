@@ -1,0 +1,1368 @@
+0 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=5a403fd25da0f093 bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=588b22287a4c3a32/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+1 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=44b0686677833bf9 eapol=0
+2 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=1834d3f1e6da9c3d bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=00cf2e3c5cb34611/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+3 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=3405ad5e52646843 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=45df9fef699510ab/213 rsn=4/1/140 rates=82848b96 eapol=0
+4 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=4479ad93e1047a0a eapol=0
+5 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=95020259c9fafab4 bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=588b22287a4c3a32/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+6 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=156bdfd6ed5323f3 eapol=0
+7 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=67ff4747a7c156df bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=00cf2e3c5cb34611/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+8 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=0a6428dd1fa2ea32 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=8f3ff2d96bcbae22/213 rsn=4/1/140 rates=82848b96 eapol=0
+9 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=4f0374f29ce42c93 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=00cf2e3c5cb34611/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+10 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=586b9f1f6cfee8bc eapol=0
+11 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=c864b3c4d0a4bdfd bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=588b22287a4c3a32/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+12 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=081550608665afec eapol=0
+13 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=f9263c7a54bf66fa bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=00cf2e3c5cb34611/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+14 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=38d165d8e83d2764 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=45df9fef699510ab/213 rsn=4/1/140 rates=82848b96 eapol=0
+15 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=3e657b86e595f5cd bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=00cf2e3c5cb34611/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+16 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=65e63332990d7325 eapol=0
+17 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=5bf63de4822df9a2 bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=588b22287a4c3a32/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+18 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=b8ee8e72b06bf556 eapol=0
+19 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=62736c6d959a678d bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=00cf2e3c5cb34611/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+20 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=77330e7255bb9de7 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=8f3ff2d96bcbae22/213 rsn=4/1/140 rates=82848b96 eapol=0
+21 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=91e28b9187e1814a bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=00cf2e3c5cb34611/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+22 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=20dcf99d458f65bf eapol=0
+23 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=a4803efc2bbb968e bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=588b22287a4c3a32/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+24 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=c9318494a40f71e1 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=00cf2e3c5cb34611/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+25 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=8f47c9cb1c6980a8 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=45df9fef699510ab/213 rsn=4/1/140 rates=82848b96 eapol=0
+26 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=09a499fca8420de2 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=00cf2e3c5cb34611/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+27 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=4aed136b0cd59f7f eapol=0
+28 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=92dbd539180710c7 bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=588b22287a4c3a32/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+29 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=f7a991ee17c0e873 eapol=0
+30 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=75992d4d29c55782 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=8f3ff2d96bcbae22/213 rsn=4/1/140 rates=82848b96 eapol=0
+31 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=0390da4d5ceacd03 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=e1f14bb201891db4/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+32 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=6ac6e7190fa16f12 eapol=0
+33 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=1b47f21d59893239 bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=588b22287a4c3a32/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+34 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=54476530fabeba42 eapol=0
+35 type=0 subtype=4 len=182 retry=0 hdr=24 a1=ffffffffffff a2=42205428b717 a3=ffffffffffff body=b504771c66701eca probereq=1/- eapol=0
+36 type=0 subtype=5 len=226 retry=0 hdr=24 a1=42205428b717 a2=46d79b714e81 a3=46d79b714e81 body=2af3fa7a92c6db17 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=b5b2d58caf2a29b6/190 rsn=4/1/140 rates=82848b96 eapol=0
+37 type=1 subtype=13 len=10 retry=0
+38 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=a26a147a3d144439 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=e1f14bb201891db4/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+39 type=0 subtype=4 len=182 retry=0 hdr=24 a1=ffffffffffff a2=42205428b717 a3=ffffffffffff body=84519b9af03997fe probereq=1/- eapol=0
+40 type=0 subtype=5 len=244 retry=0 hdr=24 a1=42205428b717 a2=506f0c0646f4 a3=506f0c0646f4 body=7e55fda6a2e4c26a bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=c8bc93246b990442/208 rsn=4/1/12 rates=82848b962430486c eapol=0
+41 type=1 subtype=13 len=10 retry=0
+42 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=ae02f447ce2bef1d bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=45df9fef699510ab/213 rsn=4/1/140 rates=82848b96 eapol=0
+43 type=0 subtype=4 len=182 retry=0 hdr=24 a1=ffffffffffff a2=42205428b717 a3=ffffffffffff body=155c3452542eb301 probereq=1/- eapol=0
+44 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=2ce0e43f7a0e11b3 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=e1f14bb201891db4/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+45 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=a8bcc6f5961a9e74 eapol=0
+46 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=a3f27fae0c4e2878 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=e1f14bb201891db4/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+47 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=275d885bbd22dabd bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=8f3ff2d96bcbae22/213 rsn=4/1/140 rates=82848b96 eapol=0
+48 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=d6ebd784774fcf5f bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=e1f14bb201891db4/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+49 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=4ea419790b9539cd eapol=0
+50 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=955c7be9c6648b74 bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=588b22287a4c3a32/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+51 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=b2b54a71975bc11e eapol=0
+52 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=08295465042cdcbd bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=e1f14bb201891db4/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+53 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=8cec219bce965166 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=45df9fef699510ab/213 rsn=4/1/140 rates=82848b96 eapol=0
+54 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=65e2e34801bc0dd8 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=e1f14bb201891db4/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+55 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=6ff9a4535f95d4e7 eapol=0
+56 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=5c79dabb357d1c17 eapol=0
+57 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=57d83dd1b60aa745 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=e1f14bb201891db4/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+58 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=4f73786854bed420 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=8f3ff2d96bcbae22/213 rsn=4/1/140 rates=82848b96 eapol=0
+59 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=8d1a686b540982b1 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=e1f14bb201891db4/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+60 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=718095c5b3e4e02f eapol=0
+61 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=e08d0ea4532a4b72 bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+62 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=07efc27d0019a059 eapol=0
+63 type=0 subtype=4 len=56 retry=0 hdr=24 a1=ffffffffffff a2=b48a0ade3cd2 a3=ffffffffffff body=8257eb475a84c614 probereq=1/426553706f74413944315f322e34 eapol=0
+64 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=79dc3ff86983700b bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=e1f14bb201891db4/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+65 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=747121ece1e676b3 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=45df9fef699510ab/213 rsn=4/1/140 rates=82848b96 eapol=0
+66 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=8673a4703709ddf8 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=e1f14bb201891db4/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+67 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=3e2042de4743cd7a eapol=0
+68 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=5a74961b1e9d2d8c bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+69 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=cbc7b1382f9c0c94 eapol=0
+70 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=8fe49bf19ab4b18c bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=e1f14bb201891db4/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+71 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=372ed358ee7fe313 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=8f3ff2d96bcbae22/213 rsn=4/1/140 rates=82848b96 eapol=0
+72 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=b8f8e20ebea62aea bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=e1f14bb201891db4/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+73 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=865e5f6dfc23f29e eapol=0
+74 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=4784482cf0b0392e bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+75 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=e7c47be8b4a5e75c eapol=0
+76 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=ec5c7b846a08b303 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=e1f14bb201891db4/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+77 type=0 subtype=5 len=226 retry=0 hdr=24 a1=42205428b717 a2=46d79b714e81 a3=46d79b714e81 body=218d7a445cb4dff3 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=b5b2d58caf2a29b6/190 rsn=4/1/140 rates=82848b96 eapol=0
+78 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=654cad52afe3df14 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=45df9fef699510ab/213 rsn=4/1/140 rates=82848b96 eapol=0
+79 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=63861ed6d914eafb bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=e1f14bb201891db4/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+80 type=0 subtype=5 len=226 retry=0 hdr=24 a1=42205428b717 a2=46d79b714e81 a3=46d79b714e81 body=2641537f5177cfab bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=b5b2d58caf2a29b6/190 rsn=4/1/140 rates=82848b96 eapol=0
+81 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=2ef14f5d7451f0d5 eapol=0
+82 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=ff7600bfbac4c07a bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+83 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=ae2a6f2cabd2e865 eapol=0
+84 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=b18dd2cc28384d59 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=e1f14bb201891db4/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+85 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=fbb84dc3b735a0b7 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=8f3ff2d96bcbae22/213 rsn=4/1/140 rates=82848b96 eapol=0
+86 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=8f27ff8f03103720 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=e1f14bb201891db4/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+87 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=631cb963ae54a70f eapol=0
+88 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=f644fe88c6b73252 bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+89 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=a8a31e402fb2585f eapol=0
+90 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=4e7df359c2d32c1c bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=e1f14bb201891db4/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+91 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=a497d2f8de381989 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=45df9fef699510ab/213 rsn=4/1/140 rates=82848b96 eapol=0
+92 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=ac0d7aaa51f439fc bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=e1f14bb201891db4/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+93 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=7513172ad86769ad eapol=0
+94 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=bdf8e49f2996da48 bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+95 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=61f2398bb786e475 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=b20ab9508f8c0305/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+96 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=c5d34fe5d8936bd2 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=8f3ff2d96bcbae22/213 rsn=4/1/140 rates=82848b96 eapol=0
+97 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=fed3c7f920771793 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=b20ab9508f8c0305/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+98 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=cbc2e829db272862 eapol=0
+99 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=af8f857cf9b367fc bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+100 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=f478c5a8e5e78232 eapol=0
+101 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=4684e797bc78f946 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=b20ab9508f8c0305/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+102 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=2d26418158d72103 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=45df9fef699510ab/213 rsn=4/1/140 rates=82848b96 eapol=0
+103 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=ec2d2b93b16a1a6d bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=b20ab9508f8c0305/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+104 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=fae4b860c219fe4b eapol=0
+105 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=22694437fcf4b4d5 bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+106 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=1bf4aca1f3ac2eb3 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=b20ab9508f8c0305/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+107 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=35cee704a5fd984d bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=8f3ff2d96bcbae22/213 rsn=4/1/140 rates=82848b96 eapol=0
+108 type=0 subtype=4 len=157 retry=0 hdr=24 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=fdf60fd894303f7a probereq=1/4b616c69204e6574776f726b eapol=0
+109 type=1 subtype=13 len=10 retry=0
+110 type=0 subtype=5 len=226 retry=0 hdr=24 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=0963fd2d01df03e0 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=b5b2d58caf2a29b6/190 rsn=4/1/140 rates=82848b96 eapol=0
+111 type=1 subtype=13 len=10 retry=0
+112 type=0 subtype=11 len=30 retry=0 hdr=24 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=c1995a536dca5d9a auth=0/1 eapol=0
+113 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=e6ca68e11c99612d bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=b20ab9508f8c0305/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+114 type=0 subtype=11 len=30 retry=1 hdr=24 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=c1995a536dca5d9a auth=0/1 eapol=0
+115 type=1 subtype=13 len=10 retry=0
+116 type=0 subtype=11 len=30 retry=0 hdr=24 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=219eae4b1794a109 auth=0/2 eapol=0
+117 type=1 subtype=13 len=10 retry=0
+118 type=0 subtype=0 len=218 retry=0 hdr=24 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=49128a51c6837b49 eapol=0
+119 type=1 subtype=13 len=10 retry=0
+120 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=55c41c19cc439b1d eapol=0
+121 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=6a9d74528ccbf409 bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+122 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=83603e19832b44ed eapol=0
+123 type=0 subtype=1 len=172 retry=0 hdr=24 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=42188254dc8ffdd4 assocresp=0/49153 eapol=0
+124 type=1 subtype=13 len=10 retry=0
+125 type=1 subtype=12 len=10 retry=0
+126 type=1 subtype=12 len=10 retry=0
+127 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=bcc528666bc0012e eapol=0
+128 type=1 subtype=14 len=16 retry=0
+129 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=43dfc3559aa9a0c7 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=b20ab9508f8c0305/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+130 type=2 subtype=8 len=133 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=ec99805bbb9e4250 eapol=1 key=008a/1/7b374f164564c856cd9b52ba930d05f7650b2941516f9440c7c0193a26f4250a/00000000000000000000000000000000/-/1
+131 type=1 subtype=13 len=10 retry=0
+132 type=2 subtype=8 len=161 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=48a1531349786525 eapol=1 key=010a/1/a20c3faeeb46ff390a96c3675e096e5406c1f6c5751d81b8e2a4c06893f63c5a/87a10263dc59c9025697125e53a79ec0/301a0100000fac040100000fac040100000fac0280000000000fac06/2
+133 type=1 subtype=13 len=10 retry=0
+134 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=269d031624215a42 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=c389cf6282256fef/213 rsn=4/1/140 rates=82848b96 eapol=0
+135 type=2 subtype=8 len=221 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=ba02f9cba187113e eapol=1 key=13ca/2/7b374f164564c856cd9b52ba930d05f7650b2941516f9440c7c0193a26f4250a/e71ac2d59da8b44028104c6353611d04/f37ec04017fa3855533396eb1108e0c5bf36f1498bdde5023d721eeeb6d1bffa179394d4c255ee8e7f2416e3dd4e510d63b3ac4647be57a3fb6384c56d62f2d10928904d2da4972b5b8c161b1db4c096654b93299f07d0fc/4
+136 type=1 subtype=13 len=10 retry=0
+137 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=8845d4df1978e652 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=b20ab9508f8c0305/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+138 type=1 subtype=12 len=10 retry=0
+139 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=47b755247465ae4e eapol=0
+140 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=865057a5a0ab913a bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+141 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=1416d7f254a00e27 eapol=0
+142 type=1 subtype=14 len=16 retry=0
+143 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=db874511ea1de789 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=b20ab9508f8c0305/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+144 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=14bc572e8a5d9336 eapol=0
+145 type=2 subtype=8 len=133 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=b3493d861c5b8f81 eapol=1 key=030a/2/0000000000000000000000000000000000000000000000000000000000000000/588c4040cf36efea028292d715d76fb7/-/8
+146 type=1 subtype=13 len=10 retry=0
+147 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=ebe7089d52b2f247 eapol=0
+148 type=1 subtype=12 len=10 retry=0
+149 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=960a72461acce154 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=88a07f2d88f66d1e/213 rsn=4/1/140 rates=82848b96 eapol=0
+150 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=323bd472c0108a73 bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+151 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=fae4a309c5a54c57 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=b20ab9508f8c0305/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+152 type=1 subtype=14 len=16 retry=0
+153 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=6371e5c96c8a49c7 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=c389cf6282256fef/213 rsn=4/1/140 rates=82848b96 eapol=0
+154 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=3da7e4fc7e0da5f3 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=b20ab9508f8c0305/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+155 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=0ce5bd8b1b1d7aaa eapol=0
+156 type=0 subtype=13 len=49 retry=0 hdr=24 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=82ad6d9dbd586015 eapol=0
+157 type=1 subtype=13 len=10 retry=0
+158 type=0 subtype=13 len=49 retry=0 hdr=24 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=7515c927665cd95d eapol=0
+159 type=1 subtype=13 len=10 retry=0
+160 type=2 subtype=8 len=122 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=3333ff21c761 body=9cfe10c23f4fba31 eapol=0
+161 type=2 subtype=8 len=126 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=333300000016 body=63eef94ae99f7870 eapol=0
+162 type=1 subtype=9 len=28 retry=0
+163 type=1 subtype=12 len=10 retry=0
+164 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=03d735e3abe58c0c bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=b20ab9508f8c0305/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+165 type=2 subtype=8 len=386 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=ffffffffffff body=cd7d37f2e5de4415 eapol=0
+166 type=1 subtype=14 len=16 retry=0
+167 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=1a4f78ae1c496e47 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=88a07f2d88f66d1e/213 rsn=4/1/140 rates=82848b96 eapol=0
+168 type=1 subtype=11 len=16 retry=0
+169 type=1 subtype=12 len=10 retry=0
+170 type=2 subtype=8 len=386 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=ffffffffffff body=cd7d37f2e5de4415 eapol=0
+171 type=1 subtype=13 len=10 retry=0
+172 type=2 subtype=0 len=384 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=268dc521c761 body=d52c1a4a8565becf eapol=0
+173 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=a4974d42bee034e1 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=b20ab9508f8c0305/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+174 type=0 subtype=13 len=49 retry=0 hdr=24 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=e61920ff1490e1cd eapol=0
+175 type=1 subtype=13 len=10 retry=0
+176 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=44eccd2d02e1eb93 eapol=0
+177 type=0 subtype=13 len=49 retry=0 hdr=24 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=c15c82a1d1e7b774 eapol=0
+178 type=0 subtype=13 len=49 retry=1 hdr=24 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=c15c82a1d1e7b774 eapol=0
+179 type=1 subtype=13 len=10 retry=0
+180 type=2 subtype=8 len=390 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=46c2cf832ccdda4a eapol=0
+181 type=1 subtype=13 len=10 retry=0
+182 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=a8ad45dee83c137c bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+183 type=1 subtype=12 len=10 retry=0
+184 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=e86b8f0d2a8c24a4 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=b20ab9508f8c0305/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+185 type=2 subtype=8 len=78 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=ffffffffffff body=7f961d8157ea8f58 eapol=0
+186 type=2 subtype=8 len=78 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=ffffffffffff body=7f961d8157ea8f58 eapol=0
+187 type=1 subtype=11 len=16 retry=0
+188 type=1 subtype=11 len=16 retry=0
+189 type=1 subtype=14 len=16 retry=0
+190 type=1 subtype=11 len=16 retry=0
+191 type=1 subtype=12 len=10 retry=0
+192 type=2 subtype=8 len=78 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=ffffffffffff body=7f961d8157ea8f58 eapol=0
+193 type=1 subtype=13 len=10 retry=0
+194 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+195 type=1 subtype=13 len=10 retry=0
+196 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=efe84d9296d4ac8b bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=c389cf6282256fef/213 rsn=4/1/140 rates=82848b96 eapol=0
+197 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=059b51cf9aefd20b bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=b20ab9508f8c0305/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+198 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=32e4c9b6ac734785 eapol=0
+199 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=ae4717f7fbe2db7c bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+200 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+201 type=1 subtype=13 len=10 retry=0
+202 type=2 subtype=8 len=78 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=841c777c6f4ffb76 eapol=0
+203 type=1 subtype=13 len=10 retry=0
+204 type=2 subtype=8 len=114 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=5c8f1b3421fc2cbf eapol=0
+205 type=2 subtype=8 len=110 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=b4a814623e194b59 eapol=0
+206 type=1 subtype=9 len=28 retry=0
+207 type=2 subtype=0 len=76 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=268dc521c761 body=7fa18c846dc014cb eapol=0
+208 type=2 subtype=8 len=90 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=81baf9b4ad94ace4 eapol=0
+209 type=1 subtype=9 len=28 retry=0
+210 type=1 subtype=12 len=10 retry=0
+211 type=0 subtype=4 len=182 retry=0 hdr=24 a1=ffffffffffff a2=268dc521c761 a3=ffffffffffff body=1cfa07c17743d6de probereq=1/- eapol=0
+212 type=2 subtype=8 len=125 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=64eb7ff2adf50777 eapol=0
+213 type=2 subtype=8 len=112 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=4369d1b80a527f58 eapol=0
+214 type=2 subtype=8 len=125 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=64eb7ff2adf50777 eapol=0
+215 type=2 subtype=8 len=112 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=4369d1b80a527f58 eapol=0
+216 type=2 subtype=8 len=125 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=64eb7ff2adf50777 eapol=0
+217 type=2 subtype=8 len=112 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=4369d1b80a527f58 eapol=0
+218 type=1 subtype=11 len=16 retry=0
+219 type=1 subtype=12 len=10 retry=0
+220 type=2 subtype=8 len=125 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=64eb7ff2adf50777 eapol=0
+221 type=2 subtype=8 len=112 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=4369d1b80a527f58 eapol=0
+222 type=1 subtype=9 len=28 retry=0
+223 type=1 subtype=14 len=16 retry=0
+224 type=2 subtype=8 len=126 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=c9e1bb301703a1d8 eapol=0
+225 type=1 subtype=9 len=28 retry=0
+226 type=2 subtype=8 len=90 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=01005e000016 body=12a862a2e91c5525 eapol=0
+227 type=2 subtype=8 len=146 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=333300000016 body=c5729647fbb1bcab eapol=0
+228 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=75556b2d7966c56e bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=88a07f2d88f66d1e/213 rsn=4/1/140 rates=82848b96 eapol=0
+229 type=2 subtype=8 len=90 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=01005e000016 body=12a862a2e91c5525 eapol=0
+230 type=2 subtype=8 len=146 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=333300000016 body=c5729647fbb1bcab eapol=0
+231 type=1 subtype=9 len=28 retry=0
+232 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=3669a081a147b2fd bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=b20ab9508f8c0305/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+233 type=2 subtype=8 len=110 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=84b4ef7254756f9b eapol=0
+234 type=2 subtype=8 len=110 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=84b4ef7254756f9b eapol=0
+235 type=1 subtype=9 len=28 retry=0
+236 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=94aca6d02da46836 eapol=0
+237 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=d145e623faccd7db bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+238 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=beedefa2873da38f eapol=0
+239 type=2 subtype=8 len=172 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=01005e0000fb body=0f48d35ffdf2f715 eapol=0
+240 type=2 subtype=8 len=192 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=3333000000fb body=0fa03c9ee5b985ad eapol=0
+241 type=2 subtype=8 len=118 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=01005e0000fb body=4420a8fb2a0effd9 eapol=0
+242 type=2 subtype=8 len=138 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=3333000000fb body=f42f4099aa07e270 eapol=0
+243 type=1 subtype=9 len=28 retry=0
+244 type=2 subtype=8 len=172 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=01005e0000fb body=8a0065969cc52a1c eapol=0
+245 type=2 subtype=8 len=192 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=3333000000fb body=4a990d4cea8f6413 eapol=0
+246 type=2 subtype=8 len=188 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=01005e0000fb body=dc9c5f815139f427 eapol=0
+247 type=2 subtype=8 len=208 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=3333000000fb body=eb2246c56bf3a521 eapol=0
+248 type=1 subtype=9 len=28 retry=0
+249 type=1 subtype=12 len=10 retry=0
+250 type=1 subtype=14 len=16 retry=0
+251 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=44c1f082c79b434d bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=c389cf6282256fef/213 rsn=4/1/140 rates=82848b96 eapol=0
+252 type=0 subtype=13 len=49 retry=0 hdr=24 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=74f34fd2b45f5edd eapol=0
+253 type=1 subtype=13 len=10 retry=0
+254 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+255 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+256 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+257 type=1 subtype=13 len=10 retry=0
+258 type=2 subtype=8 len=128 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=3eac2cd992bb681e eapol=0
+259 type=2 subtype=8 len=141 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=0809f4f2eb3ea15e eapol=0
+260 type=1 subtype=9 len=28 retry=0
+261 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=36e9e9fd7b6856f2 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=b20ab9508f8c0305/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+262 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+263 type=1 subtype=13 len=10 retry=0
+264 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+265 type=1 subtype=13 len=10 retry=0
+266 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=7fd4c2966d42c028 eapol=0
+267 type=2 subtype=8 len=110 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=872ae10926fd63c3 eapol=0
+268 type=1 subtype=9 len=28 retry=0
+269 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=1c14a030e95398d8 eapol=0
+270 type=1 subtype=12 len=10 retry=0
+271 type=0 subtype=4 len=182 retry=0 hdr=24 a1=ffffffffffff a2=268dc521c761 a3=ffffffffffff body=3f35726d4cfd95ec probereq=1/- eapol=0
+272 type=0 subtype=5 len=244 retry=0 hdr=24 a1=268dc521c761 a2=506f0c0646f4 a3=506f0c0646f4 body=4d87f7c38167de3a bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=74af562e3bd31e7f/208 rsn=4/1/12 rates=82848b962430486c eapol=0
+273 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=3d56ed6d68b56640 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=85a276705949fb75/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+274 type=0 subtype=5 len=244 retry=1 hdr=24 a1=268dc521c761 a2=506f0c0646f4 a3=506f0c0646f4 body=eeb1069a8d4634a7 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=74af562e3bd31e7f/208 rsn=4/1/12 rates=82848b962430486c eapol=0
+275 type=0 subtype=5 len=244 retry=1 hdr=24 a1=268dc521c761 a2=506f0c0646f4 a3=506f0c0646f4 body=bd1be36c326b3f2c bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=74af562e3bd31e7f/208 rsn=4/1/12 rates=82848b962430486c eapol=0
+276 type=0 subtype=5 len=244 retry=1 hdr=24 a1=268dc521c761 a2=506f0c0646f4 a3=506f0c0646f4 body=70ac646b15de0be7 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=74af562e3bd31e7f/208 rsn=4/1/12 rates=82848b962430486c eapol=0
+277 type=0 subtype=5 len=244 retry=1 hdr=24 a1=268dc521c761 a2=506f0c0646f4 a3=506f0c0646f4 body=427658b012e627cd bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=74af562e3bd31e7f/208 rsn=4/1/12 rates=82848b962430486c eapol=0
+278 type=0 subtype=5 len=244 retry=1 hdr=24 a1=268dc521c761 a2=506f0c0646f4 a3=506f0c0646f4 body=ae67c3b264df120e bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=74af562e3bd31e7f/208 rsn=4/1/12 rates=82848b962430486c eapol=0
+279 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+280 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+281 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+282 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+283 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+284 type=2 subtype=8 len=110 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=aff2d41960b09bb1 eapol=0
+285 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+286 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+287 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+288 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+289 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+290 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+291 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+292 type=2 subtype=8 len=110 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=aff2d41960b09bb1 eapol=0
+293 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+294 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+295 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+296 type=1 subtype=11 len=16 retry=0
+297 type=1 subtype=12 len=10 retry=0
+298 type=2 subtype=8 len=110 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=aff2d41960b09bb1 eapol=0
+299 type=1 subtype=9 len=28 retry=0
+300 type=1 subtype=14 len=16 retry=0
+301 type=0 subtype=13 len=49 retry=0 hdr=24 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=98b7897436a84aa8 eapol=0
+302 type=1 subtype=13 len=10 retry=0
+303 type=2 subtype=8 len=110 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=7586a63c3a253178 eapol=0
+304 type=1 subtype=9 len=28 retry=0
+305 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+306 type=1 subtype=13 len=10 retry=0
+307 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=7a7597b965bf762d bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=88a07f2d88f66d1e/213 rsn=4/1/140 rates=82848b96 eapol=0
+308 type=2 subtype=8 len=102 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=88fbdb8373acf43f eapol=0
+309 type=1 subtype=9 len=28 retry=0
+310 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=cc295ae8c4fece8f bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=85a276705949fb75/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+311 type=2 subtype=8 len=665 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=78108d0dfa47d9f8 eapol=0
+312 type=1 subtype=9 len=28 retry=0
+313 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=1a7f13298cde9021 eapol=0
+314 type=2 subtype=8 len=665 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=78108d0dfa47d9f8 eapol=0
+315 type=1 subtype=9 len=28 retry=0
+316 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=c1a22c8713fb72cf bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+317 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=d428f13114296ca2 eapol=0
+318 type=1 subtype=12 len=10 retry=0
+319 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=1b7bb48ba386934c bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=85a276705949fb75/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+320 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+321 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+322 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+323 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+324 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+325 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+326 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+327 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+328 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+329 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+330 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+331 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+332 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+333 type=1 subtype=13 len=10 retry=0
+334 type=2 subtype=8 len=192 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=3333000000fb body=3ea171ca671ecd12 eapol=0
+335 type=2 subtype=8 len=172 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=01005e0000fb body=dcb4035866c759b2 eapol=0
+336 type=2 subtype=8 len=192 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=3333000000fb body=3ea171ca671ecd12 eapol=0
+337 type=2 subtype=8 len=172 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=01005e0000fb body=dcb4035866c759b2 eapol=0
+338 type=1 subtype=14 len=16 retry=0
+339 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+340 type=1 subtype=13 len=10 retry=0
+341 type=2 subtype=8 len=110 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=acbe8c8a49ec0964 eapol=0
+342 type=2 subtype=8 len=102 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=9779f0afc7c66908 eapol=0
+343 type=2 subtype=8 len=110 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=3745f2624f823916 eapol=0
+344 type=1 subtype=9 len=28 retry=0
+345 type=1 subtype=11 len=16 retry=0
+346 type=1 subtype=12 len=10 retry=0
+347 type=2 subtype=8 len=192 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=3333000000fb body=3ea171ca671ecd12 eapol=0
+348 type=2 subtype=8 len=172 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=01005e0000fb body=dcb4035866c759b2 eapol=0
+349 type=1 subtype=9 len=28 retry=0
+350 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=a2586157fb151291 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=c389cf6282256fef/213 rsn=4/1/140 rates=82848b96 eapol=0
+351 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+352 type=1 subtype=13 len=10 retry=0
+353 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=286529529076303b eapol=0
+354 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=da01292acef090cc eapol=0
+355 type=1 subtype=12 len=10 retry=0
+356 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+357 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+358 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+359 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+360 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+361 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+362 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+363 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+364 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+365 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+366 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+367 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+368 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+369 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+370 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+371 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+372 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+373 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+374 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+375 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+376 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=e6513c82b4f56792 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=85a276705949fb75/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+377 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+378 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+379 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+380 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+381 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+382 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+383 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+384 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+385 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+386 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+387 type=1 subtype=14 len=16 retry=0
+388 type=2 subtype=8 len=102 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=8ad6457b9d79bad7 eapol=0
+389 type=2 subtype=8 len=102 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=80e867d3e627999c eapol=0
+390 type=2 subtype=8 len=329 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=9c197aa763adf4c3 eapol=0
+391 type=2 subtype=8 len=634 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=5db26fa7f250951c eapol=0
+392 type=1 subtype=9 len=28 retry=0
+393 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=98cdf8117a898a66 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=32a325e726b4a908/213 rsn=4/1/140 rates=82848b96 eapol=0
+394 type=2 subtype=8 len=320 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=a1e91740864b5269 eapol=0
+395 type=1 subtype=9 len=28 retry=0
+396 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+397 type=1 subtype=13 len=10 retry=0
+398 type=2 subtype=8 len=102 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=37aa52b17329574b eapol=0
+399 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=3185a83107f5bc8b bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=85a276705949fb75/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+400 type=2 subtype=8 len=102 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=37aa52b17329574b eapol=0
+401 type=2 subtype=8 len=166 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=b3677a3ecb037adc eapol=0
+402 type=1 subtype=9 len=28 retry=0
+403 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=229c37d6b19e68d4 eapol=0
+404 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=85904eeb6cac7e55 bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+405 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=535722860c48f01d eapol=0
+406 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+407 type=1 subtype=13 len=10 retry=0
+408 type=2 subtype=8 len=146 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=333300000016 body=b0a9303da3aabe86 eapol=0
+409 type=2 subtype=8 len=106 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=333300000002 body=1c1ae14cf335678e eapol=0
+410 type=1 subtype=9 len=28 retry=0
+411 type=1 subtype=12 len=10 retry=0
+412 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=950ed69207499c8e bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=85a276705949fb75/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+413 type=1 subtype=14 len=16 retry=0
+414 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+415 type=1 subtype=13 len=10 retry=0
+416 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=c114ae2622ec8988 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=2e57aad18f80aeec/213 rsn=4/1/140 rates=82848b96 eapol=0
+417 type=2 subtype=8 len=102 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=1b032a29a4407d58 eapol=0
+418 type=2 subtype=8 len=102 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=1f168f7bf7c1212d eapol=0
+419 type=2 subtype=8 len=248 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=06d4259fa35907bd eapol=0
+420 type=2 subtype=8 len=102 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=b8f679cf2775e42c eapol=0
+421 type=1 subtype=9 len=28 retry=0
+422 type=2 subtype=8 len=102 retry=1 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=1b032a29a4407d58 eapol=0
+423 type=2 subtype=8 len=102 retry=1 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=1f168f7bf7c1212d eapol=0
+424 type=2 subtype=8 len=248 retry=1 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=06d4259fa35907bd eapol=0
+425 type=2 subtype=8 len=102 retry=1 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=b8f679cf2775e42c eapol=0
+426 type=1 subtype=9 len=28 retry=0
+427 type=2 subtype=8 len=336 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=b824a99e8afcdb22 eapol=0
+428 type=2 subtype=8 len=102 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=3c76f28b29d18d0c eapol=0
+429 type=2 subtype=8 len=102 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=f548dff09a675f91 eapol=0
+430 type=1 subtype=9 len=28 retry=0
+431 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+432 type=1 subtype=13 len=10 retry=0
+433 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=44b23c24524c807e eapol=0
+434 type=2 subtype=8 len=172 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=01005e0000fb body=347bf5691640a83a eapol=0
+435 type=2 subtype=8 len=192 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=3333000000fb body=b27fb675ac7b74b0 eapol=0
+436 type=1 subtype=9 len=28 retry=0
+437 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=5b3bdab583b971b9 eapol=0
+438 type=2 subtype=8 len=90 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=01005e000016 body=1bb27d6a29cb58c4 eapol=0
+439 type=1 subtype=9 len=28 retry=0
+440 type=1 subtype=12 len=10 retry=0
+441 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=2c5b0b3464d909ed bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=85a276705949fb75/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+442 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+443 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+444 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+445 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+446 type=1 subtype=12 len=10 retry=0
+447 type=1 subtype=14 len=16 retry=0
+448 type=2 subtype=8 len=110 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=6e75e2a98728386c eapol=0
+449 type=2 subtype=8 len=102 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=88f962e3559b1395 eapol=0
+450 type=2 subtype=8 len=305 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=dece8c3fc64901bb eapol=0
+451 type=2 subtype=8 len=102 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=a1f34197850fc1c2 eapol=0
+452 type=2 subtype=8 len=102 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=bb46114aa2b957ff eapol=0
+453 type=2 subtype=8 len=891 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=e31fe3d672eae5da eapol=0
+454 type=2 subtype=8 len=102 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=3c099aac737ebfa5 eapol=0
+455 type=2 subtype=8 len=110 retry=1 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=6e75e2a98728386c eapol=0
+456 type=2 subtype=8 len=102 retry=1 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=88f962e3559b1395 eapol=0
+457 type=2 subtype=8 len=305 retry=1 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=dece8c3fc64901bb eapol=0
+458 type=2 subtype=8 len=102 retry=1 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=a1f34197850fc1c2 eapol=0
+459 type=2 subtype=8 len=102 retry=1 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=bb46114aa2b957ff eapol=0
+460 type=2 subtype=8 len=891 retry=1 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=e31fe3d672eae5da eapol=0
+461 type=2 subtype=8 len=102 retry=1 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=3c099aac737ebfa5 eapol=0
+462 type=1 subtype=11 len=16 retry=0
+463 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=a9027114eece2b8c bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=88a07f2d88f66d1e/213 rsn=4/1/140 rates=82848b96 eapol=0
+464 type=1 subtype=11 len=16 retry=0
+465 type=1 subtype=12 len=10 retry=0
+466 type=2 subtype=8 len=110 retry=1 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=6e75e2a98728386c eapol=0
+467 type=2 subtype=8 len=102 retry=1 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=88f962e3559b1395 eapol=0
+468 type=2 subtype=8 len=305 retry=1 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=dece8c3fc64901bb eapol=0
+469 type=2 subtype=8 len=102 retry=1 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=a1f34197850fc1c2 eapol=0
+470 type=2 subtype=8 len=102 retry=1 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=bb46114aa2b957ff eapol=0
+471 type=2 subtype=8 len=891 retry=1 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=e31fe3d672eae5da eapol=0
+472 type=2 subtype=8 len=102 retry=1 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=3c099aac737ebfa5 eapol=0
+473 type=1 subtype=9 len=28 retry=0
+474 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+475 type=1 subtype=14 len=16 retry=0
+476 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+477 type=1 subtype=13 len=10 retry=0
+478 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=8b5cfba6e1593483 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=85a276705949fb75/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+479 type=2 subtype=8 len=102 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=f955dd3e2593bd2c eapol=0
+480 type=2 subtype=8 len=102 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=3f602ea16be080f5 eapol=0
+481 type=2 subtype=8 len=102 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=c231680d48a796ac eapol=0
+482 type=2 subtype=8 len=126 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=f2633bd780e756e6 eapol=0
+483 type=2 subtype=8 len=102 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=3026f47ac9be6f77 eapol=0
+484 type=2 subtype=8 len=166 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=75e1359d4c279ada eapol=0
+485 type=1 subtype=9 len=28 retry=0
+486 type=0 subtype=13 len=69 retry=0 hdr=24 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=e74689d66eb545b7 eapol=0
+487 type=1 subtype=13 len=10 retry=0
+488 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=60fd78247e148ff0 eapol=0
+489 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=f92c5785f6991e76 bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+490 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=733abd0d954150a0 eapol=0
+491 type=2 subtype=8 len=114 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=c7f5cf7bfad70bd0 eapol=0
+492 type=2 subtype=8 len=114 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=c7f5cf7bfad70bd0 eapol=0
+493 type=1 subtype=9 len=28 retry=0
+494 type=2 subtype=8 len=90 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=54c3d2ec5352c440 eapol=0
+495 type=1 subtype=9 len=28 retry=0
+496 type=1 subtype=12 len=10 retry=0
+497 type=2 subtype=8 len=126 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=333300000016 body=379579a3ddf3b712 eapol=0
+498 type=2 subtype=8 len=126 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=333300000016 body=379579a3ddf3b712 eapol=0
+499 type=1 subtype=11 len=16 retry=0
+500 type=1 subtype=11 len=16 retry=0
+501 type=1 subtype=11 len=16 retry=0
+502 type=1 subtype=12 len=10 retry=0
+503 type=2 subtype=8 len=126 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=333300000016 body=379579a3ddf3b712 eapol=0
+504 type=1 subtype=9 len=28 retry=0
+505 type=1 subtype=14 len=16 retry=0
+506 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=0b156da683557c0c bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=c389cf6282256fef/213 rsn=4/1/140 rates=82848b96 eapol=0
+507 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=cc503b27af098366 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=85a276705949fb75/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+508 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=e06f8a5cff56a3c9 eapol=0
+509 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+510 type=1 subtype=13 len=10 retry=0
+511 type=1 subtype=12 len=10 retry=0
+512 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=0433472a41441819 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=85a276705949fb75/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+513 type=2 subtype=8 len=110 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=059b233410515869 eapol=0
+514 type=2 subtype=8 len=518 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=01005e0000fb body=464f661388808b5e eapol=0
+515 type=2 subtype=8 len=538 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=3333000000fb body=aaf08fd63ec253b3 eapol=0
+516 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+517 type=2 subtype=8 len=110 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=059b233410515869 eapol=0
+518 type=2 subtype=8 len=518 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=01005e0000fb body=464f661388808b5e eapol=0
+519 type=2 subtype=8 len=538 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=3333000000fb body=aaf08fd63ec253b3 eapol=0
+520 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+521 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+522 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+523 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+524 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+525 type=1 subtype=11 len=16 retry=0
+526 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+527 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+528 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+529 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+530 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+531 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+532 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+533 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+534 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+535 type=1 subtype=14 len=16 retry=0
+536 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+537 type=1 subtype=13 len=10 retry=0
+538 type=2 subtype=8 len=102 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=f1a11961762136eb eapol=0
+539 type=1 subtype=9 len=28 retry=0
+540 type=1 subtype=11 len=16 retry=0
+541 type=1 subtype=12 len=10 retry=0
+542 type=2 subtype=8 len=110 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=059b233410515869 eapol=0
+543 type=2 subtype=8 len=518 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=01005e0000fb body=464f661388808b5e eapol=0
+544 type=1 subtype=9 len=28 retry=0
+545 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=cf3e7f267673d525 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=32a325e726b4a908/213 rsn=4/1/140 rates=82848b96 eapol=0
+546 type=1 subtype=11 len=16 retry=0
+547 type=1 subtype=12 len=10 retry=0
+548 type=2 subtype=8 len=538 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=3333000000fb body=aaf08fd63ec253b3 eapol=0
+549 type=2 subtype=8 len=595 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=dfc581399941d726 eapol=0
+550 type=1 subtype=9 len=28 retry=0
+551 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+552 type=1 subtype=13 len=10 retry=0
+553 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+554 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+555 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+556 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+557 type=1 subtype=13 len=10 retry=0
+558 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=63d13dbecc1786a3 eapol=0
+559 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=4ae354d0d853a789 bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+560 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=788fd8ef9111bef3 eapol=0
+561 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+562 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+563 type=1 subtype=13 len=10 retry=0
+564 type=2 subtype=8 len=126 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=219149489023c401 eapol=0
+565 type=1 subtype=9 len=28 retry=0
+566 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+567 type=1 subtype=13 len=10 retry=0
+568 type=1 subtype=12 len=10 retry=0
+569 type=1 subtype=14 len=16 retry=0
+570 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=24bb51be03967821 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=c389cf6282256fef/213 rsn=4/1/140 rates=82848b96 eapol=0
+571 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+572 type=1 subtype=13 len=10 retry=0
+573 type=2 subtype=8 len=110 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=5f65f9fbfafb8047 eapol=0
+574 type=2 subtype=8 len=215 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=01005e7ffffa body=3943ec422d2678f7 eapol=0
+575 type=2 subtype=8 len=215 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=01005e7ffffa body=e7d54134f5e963ec eapol=0
+576 type=2 subtype=8 len=215 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=01005e7ffffa body=65324526bde2520a eapol=0
+577 type=1 subtype=9 len=28 retry=0
+578 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=c286360f2822aa40 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=85a276705949fb75/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+579 type=2 subtype=8 len=120 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=12cd2a6eec3ae0fc eapol=0
+580 type=1 subtype=9 len=28 retry=0
+581 type=2 subtype=8 len=90 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=b5e954e0972a5a35 eapol=0
+582 type=1 subtype=9 len=28 retry=0
+583 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=5d51686577d9dc3c eapol=0
+584 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=e847557576dfac88 bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+585 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+586 type=1 subtype=13 len=10 retry=0
+587 type=2 subtype=8 len=102 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=d8bcd3b2e888d3da eapol=0
+588 type=1 subtype=9 len=28 retry=0
+589 type=1 subtype=12 len=10 retry=0
+590 type=1 subtype=14 len=16 retry=0
+591 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=74d17ed29ac98bdc bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=32a325e726b4a908/213 rsn=4/1/140 rates=82848b96 eapol=0
+592 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+593 type=1 subtype=13 len=10 retry=0
+594 type=2 subtype=8 len=164 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=2a05986ed028b65e eapol=0
+595 type=1 subtype=9 len=28 retry=0
+596 type=2 subtype=8 len=102 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=bb6effa72b0bf9b5 eapol=0
+597 type=2 subtype=8 len=637 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=1221ce3f67400813 eapol=0
+598 type=2 subtype=8 len=190 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=bf7868bd26d5577c eapol=0
+599 type=2 subtype=8 len=136 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=d6ef9c2ec566a4c4 eapol=0
+600 type=2 subtype=8 len=90 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=c1217912827fd5b2 eapol=0
+601 type=1 subtype=9 len=28 retry=0
+602 type=2 subtype=8 len=102 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=a53688b5d734cc7c eapol=0
+603 type=2 subtype=8 len=110 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=b4b95084abc5c577 eapol=0
+604 type=1 subtype=9 len=28 retry=0
+605 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=8ad314f7d7e11653 eapol=0
+606 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=08858d468e070916 eapol=0
+607 type=2 subtype=8 len=102 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=d924c556c33f9108 eapol=0
+608 type=1 subtype=9 len=28 retry=0
+609 type=1 subtype=12 len=10 retry=0
+610 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=a041ae0617d68cb3 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=85a276705949fb75/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+611 type=1 subtype=14 len=16 retry=0
+612 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=d09bb085d5ce1962 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=c389cf6282256fef/213 rsn=4/1/140 rates=82848b96 eapol=0
+613 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=331e8c3b360f9857 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=85a276705949fb75/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+614 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=81258d5a62c407ff eapol=0
+615 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+616 type=1 subtype=13 len=10 retry=0
+617 type=2 subtype=8 len=510 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=f3e507c5accb1ac4 eapol=0
+618 type=1 subtype=9 len=28 retry=0
+619 type=1 subtype=12 len=10 retry=0
+620 type=1 subtype=12 len=10 retry=0
+621 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+622 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+623 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+624 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+625 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+626 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+627 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+628 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+629 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+630 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+631 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+632 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+633 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+634 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+635 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+636 type=1 subtype=14 len=16 retry=0
+637 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=9b35f77a62205848 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=797c31c954386e24/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+638 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+639 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+640 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+641 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+642 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+643 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+644 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+645 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+646 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+647 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+648 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+649 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+650 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+651 type=1 subtype=13 len=10 retry=0
+652 type=1 subtype=14 len=16 retry=0
+653 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+654 type=1 subtype=13 len=10 retry=0
+655 type=2 subtype=8 len=110 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=6d9011bfae717fb0 eapol=0
+656 type=1 subtype=9 len=28 retry=0
+657 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+658 type=1 subtype=13 len=10 retry=0
+659 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=3b774a792372cdaf bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=32a325e726b4a908/213 rsn=4/1/140 rates=82848b96 eapol=0
+660 type=2 subtype=8 len=102 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=e973067c3e5bf0d9 eapol=0
+661 type=2 subtype=8 len=317 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=2332262e2c459a09 eapol=0
+662 type=2 subtype=8 len=102 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=e973067c3e5bf0d9 eapol=0
+663 type=2 subtype=8 len=317 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=2332262e2c459a09 eapol=0
+664 type=1 subtype=9 len=28 retry=0
+665 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+666 type=1 subtype=13 len=10 retry=0
+667 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=7b13e89798865a31 eapol=0
+668 type=2 subtype=8 len=146 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=333300000016 body=abf35ae832b40b18 eapol=0
+669 type=1 subtype=9 len=28 retry=0
+670 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=3721417720136681 eapol=0
+671 type=1 subtype=12 len=10 retry=0
+672 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=256f16aa5bbfe1b1 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=797c31c954386e24/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+673 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+674 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+675 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+676 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+677 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+678 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+679 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+680 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+681 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+682 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+683 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+684 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+685 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+686 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+687 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+688 type=1 subtype=13 len=10 retry=0
+689 type=1 subtype=14 len=16 retry=0
+690 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=0d5fb36be15f3298 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=ee31b3b7f604387d/213 rsn=4/1/140 rates=82848b96 eapol=0
+691 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+692 type=1 subtype=13 len=10 retry=0
+693 type=2 subtype=8 len=182 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=a9ac6ea141601943 eapol=0
+694 type=2 subtype=8 len=126 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=4c6604b9cd762183 eapol=0
+695 type=1 subtype=9 len=28 retry=0
+696 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+697 type=1 subtype=13 len=10 retry=0
+698 type=2 subtype=8 len=102 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=a6946d13277c63b2 eapol=0
+699 type=2 subtype=8 len=102 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=110b0a59cbe39921 eapol=0
+700 type=1 subtype=9 len=28 retry=0
+701 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=211a1b1b1bed036b eapol=0
+702 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=a4b71a5291ccd2e4 bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+703 type=1 subtype=12 len=10 retry=0
+704 type=2 subtype=8 len=126 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=6dd866e9ff5b4a14 eapol=0
+705 type=2 subtype=8 len=102 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=977d6fa1305d003b eapol=0
+706 type=2 subtype=8 len=126 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=6dd866e9ff5b4a14 eapol=0
+707 type=2 subtype=8 len=102 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=977d6fa1305d003b eapol=0
+708 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+709 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+710 type=1 subtype=11 len=16 retry=0
+711 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+712 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+713 type=1 subtype=11 len=16 retry=0
+714 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+715 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+716 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+717 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+718 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+719 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+720 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+721 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+722 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+723 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+724 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+725 type=1 subtype=11 len=16 retry=0
+726 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+727 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+728 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+729 type=1 subtype=11 len=16 retry=0
+730 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+731 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+732 type=1 subtype=13 len=10 retry=0
+733 type=1 subtype=14 len=16 retry=0
+734 type=2 subtype=8 len=102 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=86627673e83bc053 eapol=0
+735 type=2 subtype=8 len=1482 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=cfd072adaed26ad6 eapol=0
+736 type=2 subtype=8 len=1482 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=e332e07abd5356ca eapol=0
+737 type=2 subtype=8 len=622 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=2a04fc04d3742c98 eapol=0
+738 type=1 subtype=9 len=28 retry=0
+739 type=1 subtype=11 len=16 retry=0
+740 type=1 subtype=12 len=10 retry=0
+741 type=2 subtype=8 len=126 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=6dd866e9ff5b4a14 eapol=0
+742 type=2 subtype=8 len=102 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=977d6fa1305d003b eapol=0
+743 type=1 subtype=9 len=28 retry=0
+744 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=c1b2d98346e822b6 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=32a325e726b4a908/213 rsn=4/1/140 rates=82848b96 eapol=0
+745 type=2 subtype=8 len=102 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=d7103cc00f3e0493 eapol=0
+746 type=1 subtype=9 len=28 retry=0
+747 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+748 type=1 subtype=13 len=10 retry=0
+749 type=2 subtype=8 len=102 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=781390e89fb07822 eapol=0
+750 type=2 subtype=8 len=102 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=21fb8c1d2a191e1d eapol=0
+751 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=a684d015f28b23db bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=797c31c954386e24/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+752 type=1 subtype=11 len=16 retry=0
+753 type=1 subtype=12 len=10 retry=0
+754 type=2 subtype=8 len=102 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=781390e89fb07822 eapol=0
+755 type=2 subtype=8 len=102 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=21fb8c1d2a191e1d eapol=0
+756 type=1 subtype=9 len=28 retry=0
+757 type=2 subtype=8 len=108 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=aef86a2d624e5a61 eapol=0
+758 type=2 subtype=8 len=171 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=b369c16670a90435 eapol=0
+759 type=1 subtype=9 len=28 retry=0
+760 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=90e4d17ba84538e4 eapol=0
+761 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=fb446000cb85156f bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+762 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=f09b95f1f2d512b4 eapol=0
+763 type=1 subtype=12 len=10 retry=0
+764 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=8b1f16ed187b7e2d bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=797c31c954386e24/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+765 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+766 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+767 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+768 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+769 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+770 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+771 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+772 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+773 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+774 type=1 subtype=13 len=10 retry=0
+775 type=1 subtype=14 len=16 retry=0
+776 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=e8c8ddf55ab40c0b bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=c389cf6282256fef/213 rsn=4/1/140 rates=82848b96 eapol=0
+777 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+778 type=1 subtype=13 len=10 retry=0
+779 type=2 subtype=8 len=155 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=362fd4ca9cdc98c6 eapol=0
+780 type=2 subtype=8 len=155 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=fa56db8e08b00b67 eapol=0
+781 type=2 subtype=8 len=139 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=d5070f16d0f3c73f eapol=0
+782 type=2 subtype=8 len=1003 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=fe51f1dc7279a5dd eapol=0
+783 type=2 subtype=8 len=1275 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=eb331ce89536b04d eapol=0
+784 type=1 subtype=9 len=28 retry=0
+785 type=2 subtype=8 len=155 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=fa56db8e08b00b67 eapol=0
+786 type=2 subtype=8 len=139 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=d5070f16d0f3c73f eapol=0
+787 type=2 subtype=8 len=1003 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=fe51f1dc7279a5dd eapol=0
+788 type=2 subtype=8 len=1275 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=eb331ce89536b04d eapol=0
+789 type=1 subtype=9 len=28 retry=0
+790 type=2 subtype=8 len=1003 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=fe51f1dc7279a5dd eapol=0
+791 type=1 subtype=9 len=28 retry=0
+792 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+793 type=1 subtype=13 len=10 retry=0
+794 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=1629651184ae52ae eapol=0
+795 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=931efdf1cbbd0548 bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+796 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=2567ba4200c8333e eapol=0
+797 type=1 subtype=12 len=10 retry=0
+798 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+799 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+800 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+801 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+802 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+803 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+804 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+805 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+806 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+807 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+808 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+809 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+810 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+811 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+812 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+813 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+814 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+815 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+816 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+817 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+818 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+819 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+820 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+821 type=1 subtype=13 len=10 retry=0
+822 type=1 subtype=14 len=16 retry=0
+823 type=2 subtype=8 len=102 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=3bc33446a6481ac3 eapol=0
+824 type=2 subtype=8 len=281 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=6f25c44d6a37fbcb eapol=0
+825 type=2 subtype=8 len=176 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=3d287dcef86c4195 eapol=0
+826 type=1 subtype=9 len=28 retry=0
+827 type=2 subtype=8 len=90 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=6f6adb4af789480f eapol=0
+828 type=2 subtype=8 len=90 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=dc64a958a8cc936d eapol=0
+829 type=1 subtype=9 len=28 retry=0
+830 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=8379f47229ce7ec9 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=32a325e726b4a908/213 rsn=4/1/140 rates=82848b96 eapol=0
+831 type=2 subtype=8 len=102 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=77e0c776c8d00321 eapol=0
+832 type=2 subtype=8 len=139 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=a4f98553c208c902 eapol=0
+833 type=1 subtype=9 len=28 retry=0
+834 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+835 type=1 subtype=13 len=10 retry=0
+836 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=876c673300ff3ce9 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=797c31c954386e24/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+837 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=b86fbe713aadbf66 eapol=0
+838 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=93670227d54e91d0 eapol=0
+839 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+840 type=1 subtype=13 len=10 retry=0
+841 type=1 subtype=12 len=10 retry=0
+842 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=3560f41604a264c8 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=797c31c954386e24/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+843 type=1 subtype=14 len=16 retry=0
+844 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=6894db42b715d37d bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=ee31b3b7f604387d/213 rsn=4/1/140 rates=82848b96 eapol=0
+845 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+846 type=1 subtype=13 len=10 retry=0
+847 type=2 subtype=8 len=102 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=d0984634c1c7017c eapol=0
+848 type=2 subtype=8 len=133 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=fe6f0b1b4c27863d eapol=0
+849 type=2 subtype=8 len=102 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=242e4b2f2a6008e1 eapol=0
+850 type=2 subtype=8 len=137 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=55fd9eacffc376df eapol=0
+851 type=1 subtype=9 len=28 retry=0
+852 type=2 subtype=8 len=356 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=0a03ae8074bb9146 eapol=0
+853 type=1 subtype=9 len=28 retry=0
+854 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=61654c23c3abe6c2 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=797c31c954386e24/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+855 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=8a952c367ad0fa79 eapol=0
+856 type=2 subtype=8 len=102 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=ed3b64bddab41d55 eapol=0
+857 type=1 subtype=9 len=28 retry=0
+858 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=8ae55a7f159e2f93 bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+859 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=cddc96847c1d4d89 eapol=0
+860 type=1 subtype=12 len=10 retry=0
+861 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=99b84487b693d74b bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=797c31c954386e24/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+862 type=2 subtype=8 len=518 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=01005e0000fb body=65be81e7b07d2f6a eapol=0
+863 type=2 subtype=8 len=538 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=3333000000fb body=b220ea147a4e2de9 eapol=0
+864 type=2 subtype=8 len=518 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=01005e0000fb body=65be81e7b07d2f6a eapol=0
+865 type=2 subtype=8 len=538 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=3333000000fb body=b220ea147a4e2de9 eapol=0
+866 type=1 subtype=11 len=16 retry=0
+867 type=1 subtype=11 len=16 retry=0
+868 type=1 subtype=11 len=16 retry=0
+869 type=1 subtype=14 len=16 retry=0
+870 type=2 subtype=8 len=102 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=d876228368c811aa eapol=0
+871 type=1 subtype=9 len=28 retry=0
+872 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=7f9f0e9a27e2c4a6 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=88a07f2d88f66d1e/213 rsn=4/1/140 rates=82848b96 eapol=0
+873 type=1 subtype=11 len=16 retry=0
+874 type=1 subtype=12 len=10 retry=0
+875 type=2 subtype=8 len=518 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=01005e0000fb body=65be81e7b07d2f6a eapol=0
+876 type=2 subtype=8 len=538 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=3333000000fb body=b220ea147a4e2de9 eapol=0
+877 type=1 subtype=9 len=28 retry=0
+878 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+879 type=1 subtype=13 len=10 retry=0
+880 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=a1443bf6eb02687a eapol=0
+881 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=6164442b0c1cdba3 eapol=0
+882 type=1 subtype=12 len=10 retry=0
+883 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+884 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+885 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+886 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+887 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+888 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+889 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+890 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+891 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+892 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+893 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+894 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+895 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+896 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+897 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+898 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+899 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+900 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+901 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+902 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+903 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+904 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+905 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+906 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+907 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+908 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+909 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+910 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+911 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+912 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+913 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+914 type=1 subtype=13 len=10 retry=0
+915 type=1 subtype=14 len=16 retry=0
+916 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=ceb41deee65da111 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=c389cf6282256fef/213 rsn=4/1/140 rates=82848b96 eapol=0
+917 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=341597abbc5c1f96 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=797c31c954386e24/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+918 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=4dfa143089b36e6c eapol=0
+919 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=5bcf08d84a3f00f5 bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+920 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+921 type=1 subtype=13 len=10 retry=0
+922 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=4ae875015864825c eapol=0
+923 type=1 subtype=12 len=10 retry=0
+924 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=db7746ef9b1ffcdf bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=797c31c954386e24/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+925 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=233974fd6fac4911 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=88a07f2d88f66d1e/213 rsn=4/1/140 rates=82848b96 eapol=0
+926 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=3ed735a7b8f0946b bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=797c31c954386e24/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+927 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=253192efe981a755 eapol=0
+928 type=2 subtype=8 len=188 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=01005e0000fb body=bb052b933f6120dc eapol=0
+929 type=2 subtype=8 len=208 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=3333000000fb body=2e0a24c3650f149f eapol=0
+930 type=1 subtype=9 len=28 retry=0
+931 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+932 type=1 subtype=13 len=10 retry=0
+933 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+934 type=1 subtype=13 len=10 retry=0
+935 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=2347ea1219beb1e0 eapol=0
+936 type=1 subtype=12 len=10 retry=0
+937 type=1 subtype=14 len=16 retry=0
+938 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=5784c1c2d900e9d2 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=c389cf6282256fef/213 rsn=4/1/140 rates=82848b96 eapol=0
+939 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+940 type=1 subtype=13 len=10 retry=0
+941 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=d2391e0df62e8d13 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=797c31c954386e24/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+942 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+943 type=1 subtype=13 len=10 retry=0
+944 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=f35e863be86675ef eapol=0
+945 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=9b2477c6d43fdd2d bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+946 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=0bc71758d370f35f eapol=0
+947 type=1 subtype=12 len=10 retry=0
+948 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+949 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+950 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+951 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+952 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+953 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+954 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+955 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+956 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+957 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+958 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+959 type=1 subtype=13 len=10 retry=0
+960 type=1 subtype=14 len=16 retry=0
+961 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=01bb85bf919f028d bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=88a07f2d88f66d1e/213 rsn=4/1/140 rates=82848b96 eapol=0
+962 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=86c5c1b4ae316e81 eapol=0
+963 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=f61c26a5b55b00a4 bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+964 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+965 type=1 subtype=13 len=10 retry=0
+966 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=78a6ef03d88baf31 eapol=0
+967 type=1 subtype=12 len=10 retry=0
+968 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=50a73897ce2f7af7 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=797c31c954386e24/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+969 type=0 subtype=4 len=182 retry=0 hdr=24 a1=ffffffffffff a2=268dc521c761 a3=ffffffffffff body=5349609bebefd83b probereq=1/- eapol=0
+970 type=1 subtype=14 len=16 retry=0
+971 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+972 type=1 subtype=13 len=10 retry=0
+973 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=2dcc07a0fdd454df bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=c389cf6282256fef/213 rsn=4/1/140 rates=82848b96 eapol=0
+974 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=5080bb1dcfa644ae bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=797c31c954386e24/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+975 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=84bd450daa3c5fe7 eapol=0
+976 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=a821dabb94a962b9 bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+977 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=eab9093b5b1738b2 eapol=0
+978 type=1 subtype=12 len=10 retry=0
+979 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+980 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=1a7432773daabe01 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=797c31c954386e24/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+981 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+982 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+983 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+984 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+985 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+986 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+987 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+988 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+989 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+990 type=1 subtype=13 len=10 retry=0
+991 type=1 subtype=14 len=16 retry=0
+992 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=e62c41027abaf8b0 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=88a07f2d88f66d1e/213 rsn=4/1/140 rates=82848b96 eapol=0
+993 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=490abd8f1d8ea3e8 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=797c31c954386e24/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+994 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=5b85404bc7f74174 eapol=0
+995 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=8773ad0c12e55562 bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+996 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=934134ed3634cca4 eapol=0
+997 type=1 subtype=12 len=10 retry=0
+998 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=d8f8e1d534ee5101 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=797c31c954386e24/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+999 type=1 subtype=14 len=16 retry=0
+1000 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=10ed312cd303ff50 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=c389cf6282256fef/213 rsn=4/1/140 rates=82848b96 eapol=0
+1001 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=a141620675e05c1c bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=797c31c954386e24/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1002 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=30c7bae38af21dfd eapol=0
+1003 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=e6c062d309a8a9ef bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+1004 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=a2a7dc7f45cd0b8e eapol=0
+1005 type=1 subtype=12 len=10 retry=0
+1006 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=9db42e73484799aa bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=797c31c954386e24/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1007 type=1 subtype=14 len=16 retry=0
+1008 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=dbd8c37672e4dc9b bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=88a07f2d88f66d1e/213 rsn=4/1/140 rates=82848b96 eapol=0
+1009 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=b9ece5c59760f4df bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=797c31c954386e24/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1010 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=009cce5dd1ae8217 eapol=0
+1011 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=964a78ec4b8f0407 eapol=0
+1012 type=1 subtype=12 len=10 retry=0
+1013 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=e5b080c218b06da1 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=797c31c954386e24/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1014 type=1 subtype=14 len=16 retry=0
+1015 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=bda9d8a09b2cf9c8 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=23ed583658e7ca92/213 rsn=4/1/140 rates=82848b96 eapol=0
+1016 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=b94ee1e8eb472d7e bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=797c31c954386e24/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1017 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=dc59b25035d7459d bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+1018 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=1b7bbcc1c63b7499 eapol=0
+1019 type=1 subtype=12 len=10 retry=0
+1020 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=7ed33c63e0f70d49 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=797c31c954386e24/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1021 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1022 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1023 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1024 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1025 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1026 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1027 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1028 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1029 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1030 type=1 subtype=13 len=10 retry=0
+1031 type=1 subtype=14 len=16 retry=0
+1032 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=71d19e5ade8838f6 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=88a07f2d88f66d1e/213 rsn=4/1/140 rates=82848b96 eapol=0
+1033 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=97a151e6f7f0b3ee bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=797c31c954386e24/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1034 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=c9311d1e011243c3 eapol=0
+1035 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=1f29ece1eca5181a eapol=0
+1036 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1037 type=1 subtype=13 len=10 retry=0
+1038 type=1 subtype=12 len=10 retry=0
+1039 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=4ae90951929e10e6 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=797c31c954386e24/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1040 type=1 subtype=14 len=16 retry=0
+1041 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=12b3a0739b49a801 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=c389cf6282256fef/213 rsn=4/1/140 rates=82848b96 eapol=0
+1042 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=31079129725cfd12 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=797c31c954386e24/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1043 type=0 subtype=4 len=56 retry=0 hdr=24 a1=ffffffffffff a2=b48a0ade3cd2 a3=ffffffffffff body=8257eb475a84c614 probereq=1/426553706f74413944315f322e34 eapol=0
+1044 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=9a8cf53ee6828a5c eapol=0
+1045 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=505577a217a14f2c eapol=0
+1046 type=1 subtype=12 len=10 retry=0
+1047 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=5d74b1138d0e999b bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=797c31c954386e24/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1048 type=1 subtype=14 len=16 retry=0
+1049 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=197ccd7409ffdd21 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=88a07f2d88f66d1e/213 rsn=4/1/140 rates=82848b96 eapol=0
+1050 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=8f391e44acddc9e4 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=797c31c954386e24/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1051 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=02b4b8b044cbe3e5 eapol=0
+1052 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=05ea00a8ca20f977 bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+1053 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=b0eb8658aa95820a eapol=0
+1054 type=1 subtype=12 len=10 retry=0
+1055 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=374b599635055a02 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=797c31c954386e24/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1056 type=1 subtype=14 len=16 retry=0
+1057 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=b5b03f37606dc482 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=c389cf6282256fef/213 rsn=4/1/140 rates=82848b96 eapol=0
+1058 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=a2281713884fee5f bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=5bd4028fd2758f4f/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1059 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=5b6b9796618efb5f eapol=0
+1060 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=7fbfaad103bab381 bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+1061 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=4114d16ba7fd65af eapol=0
+1062 type=1 subtype=12 len=10 retry=0
+1063 type=1 subtype=14 len=16 retry=0
+1064 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=029760cbdcc1bf4c bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=88a07f2d88f66d1e/213 rsn=4/1/140 rates=82848b96 eapol=0
+1065 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=bd3329348881a20f eapol=0
+1066 type=1 subtype=12 len=10 retry=0
+1067 type=1 subtype=14 len=16 retry=0
+1068 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=77341ed62441100f bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=c389cf6282256fef/213 rsn=4/1/140 rates=82848b96 eapol=0
+1069 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=0b606f2147734b55 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=5bd4028fd2758f4f/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1070 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=3a5d8978e93540b2 eapol=0
+1071 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=06f58447d40e5ac5 bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+1072 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=f66ae25870c24d02 eapol=0
+1073 type=1 subtype=12 len=10 retry=0
+1074 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=fcf56d972b9adc01 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=5bd4028fd2758f4f/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1075 type=1 subtype=14 len=16 retry=0
+1076 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=d1330f9c42707b21 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=88a07f2d88f66d1e/213 rsn=4/1/140 rates=82848b96 eapol=0
+1077 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=61a777eee809341b eapol=0
+1078 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=ab06778a9d2f2159 bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+1079 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=722f21f20dafa694 eapol=0
+1080 type=1 subtype=12 len=10 retry=0
+1081 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=14928c0de7388864 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=5bd4028fd2758f4f/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1082 type=1 subtype=14 len=16 retry=0
+1083 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=37ba7cabf7187440 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=c389cf6282256fef/213 rsn=4/1/140 rates=82848b96 eapol=0
+1084 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=c66dca4ef36cc59c bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=5bd4028fd2758f4f/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1085 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=c94501e98679036d eapol=0
+1086 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=36d77e18dbb45095 bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+1087 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=0d5060a5e00d4c77 eapol=0
+1088 type=1 subtype=12 len=10 retry=0
+1089 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=56234560c0340109 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=5bd4028fd2758f4f/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1090 type=1 subtype=14 len=16 retry=0
+1091 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=d1ac861b892f347a bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=88a07f2d88f66d1e/213 rsn=4/1/140 rates=82848b96 eapol=0
+1092 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=73c8929fd4080038 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=5bd4028fd2758f4f/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1093 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=b04850ddd761161e eapol=0
+1094 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=ad66607fb38d1b75 bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+1095 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=7538a5f1230a4ab7 eapol=0
+1096 type=1 subtype=12 len=10 retry=0
+1097 type=1 subtype=14 len=16 retry=0
+1098 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=376b20c841d47bb5 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=c389cf6282256fef/213 rsn=4/1/140 rates=82848b96 eapol=0
+1099 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=5030b8558d88b066 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=5bd4028fd2758f4f/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1100 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=e0b566db75b2a4b4 bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+1101 type=2 subtype=8 len=518 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=01005e0000fb body=a1572bf7584d6337 eapol=0
+1102 type=2 subtype=8 len=538 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=3333000000fb body=90ce3b9578f97edf eapol=0
+1103 type=1 subtype=9 len=28 retry=0
+1104 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1105 type=1 subtype=13 len=10 retry=0
+1106 type=1 subtype=12 len=10 retry=0
+1107 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1108 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1109 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1110 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1111 type=1 subtype=13 len=10 retry=0
+1112 type=1 subtype=14 len=16 retry=0
+1113 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=88ebba07928e3606 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=88a07f2d88f66d1e/213 rsn=4/1/140 rates=82848b96 eapol=0
+1114 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=d7404136ef5fb384 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=5bd4028fd2758f4f/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1115 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=dd329736d6e572da eapol=0
+1116 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=4200dde19624318a eapol=0
+1117 type=1 subtype=12 len=10 retry=0
+1118 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=dacdc38daf3851cb bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=5bd4028fd2758f4f/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1119 type=1 subtype=14 len=16 retry=0
+1120 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=2921ff466408b96f bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=c389cf6282256fef/213 rsn=4/1/140 rates=82848b96 eapol=0
+1121 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=81f6ce298088cbaf bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=5bd4028fd2758f4f/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1122 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=d2b1b0aa9d217943 eapol=0
+1123 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=1091ecaf6d5dcdf3 eapol=0
+1124 type=1 subtype=12 len=10 retry=0
+1125 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=f672fe52450b095e bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=5bd4028fd2758f4f/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1126 type=1 subtype=14 len=16 retry=0
+1127 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=f5349143c0acd731 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=88a07f2d88f66d1e/213 rsn=4/1/140 rates=82848b96 eapol=0
+1128 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=75789693a5be33ca bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=5bd4028fd2758f4f/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1129 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=1e95b87019dfab25 eapol=0
+1130 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1131 type=1 subtype=13 len=10 retry=0
+1132 type=1 subtype=9 len=28 retry=0
+1133 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=bcc41ec1b69887e5 eapol=0
+1134 type=1 subtype=12 len=10 retry=0
+1135 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1136 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1137 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1138 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1139 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1140 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1141 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1142 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1143 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1144 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1145 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1146 type=1 subtype=13 len=10 retry=0
+1147 type=1 subtype=14 len=16 retry=0
+1148 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=caa411befe5bb743 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=c389cf6282256fef/213 rsn=4/1/140 rates=82848b96 eapol=0
+1149 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=4bd1e441be333930 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=7b4df9c0135a6b6b/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1150 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=87075c2b312d4166 eapol=0
+1151 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=e539f336da8d6317 bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+1152 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=2d09af9e905a5a3f eapol=0
+1153 type=1 subtype=12 len=10 retry=0
+1154 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=954a2c78bf417a89 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=7b4df9c0135a6b6b/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1155 type=1 subtype=14 len=16 retry=0
+1156 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=d62462a4f0f40df4 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=88a07f2d88f66d1e/213 rsn=4/1/140 rates=82848b96 eapol=0
+1157 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=d4e7a70fdc336f1f bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=7b4df9c0135a6b6b/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1158 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=61f96400eca15758 eapol=0
+1159 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=2f97bd173c042f46 bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+1160 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=97c765a0362059c9 eapol=0
+1161 type=1 subtype=12 len=10 retry=0
+1162 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=dc84a29182679e8f bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=7b4df9c0135a6b6b/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1163 type=1 subtype=14 len=16 retry=0
+1164 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=36addd9a69bf4794 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=c389cf6282256fef/213 rsn=4/1/140 rates=82848b96 eapol=0
+1165 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=2a22902893468a49 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=7b4df9c0135a6b6b/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1166 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=911d910987f38751 eapol=0
+1167 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=4452be1b546f86d3 bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+1168 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=b6664cf49a6622d2 eapol=0
+1169 type=1 subtype=12 len=10 retry=0
+1170 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=b1a6b234866d1cdb bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=7b4df9c0135a6b6b/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1171 type=1 subtype=14 len=16 retry=0
+1172 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=1da1c38c801c499f bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=88a07f2d88f66d1e/213 rsn=4/1/140 rates=82848b96 eapol=0
+1173 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=f20f23bc1cd68800 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=7b4df9c0135a6b6b/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1174 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=bb3b2de4a4630244 bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+1175 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=bd78ae2dc0f2309b eapol=0
+1176 type=1 subtype=12 len=10 retry=0
+1177 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=4e6b1d4f651cf156 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=7b4df9c0135a6b6b/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1178 type=1 subtype=14 len=16 retry=0
+1179 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=480ba15bafdef1b0 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=c389cf6282256fef/213 rsn=4/1/140 rates=82848b96 eapol=0
+1180 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=a7e16c09a541eb9d eapol=0
+1181 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=0487e931b14f35af bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+1182 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=8faeea218eeda24d eapol=0
+1183 type=1 subtype=12 len=10 retry=0
+1184 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=9c827a8b8f945a96 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=7b4df9c0135a6b6b/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1185 type=1 subtype=14 len=16 retry=0
+1186 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=72da13a32100668a bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=88a07f2d88f66d1e/213 rsn=4/1/140 rates=82848b96 eapol=0
+1187 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=f4670e1e440f5808 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=7b4df9c0135a6b6b/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1188 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=bcd0fe84f6a59eae eapol=0
+1189 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=5dd52a127a6128de eapol=0
+1190 type=1 subtype=12 len=10 retry=0
+1191 type=1 subtype=14 len=16 retry=0
+1192 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=7c1aa83a2896d765 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=c389cf6282256fef/213 rsn=4/1/140 rates=82848b96 eapol=0
+1193 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=ddafb2b875a7f4ed bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=7b4df9c0135a6b6b/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1194 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=8441663660019b20 eapol=0
+1195 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=3bb9325302a6b1fb bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+1196 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=3ca904205d77f27d eapol=0
+1197 type=1 subtype=12 len=10 retry=0
+1198 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=36f4729783a29952 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=7b4df9c0135a6b6b/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1199 type=1 subtype=14 len=16 retry=0
+1200 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=de72c05a271cf965 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=88a07f2d88f66d1e/213 rsn=4/1/140 rates=82848b96 eapol=0
+1201 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=fbffde95a5d98961 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=7b4df9c0135a6b6b/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1202 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=8f7af57c85abedf9 eapol=0
+1203 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=bf828f96d27f27fc bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+1204 type=1 subtype=12 len=10 retry=0
+1205 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=1d1b2b2ad97e4b8b bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=7b4df9c0135a6b6b/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1206 type=1 subtype=14 len=16 retry=0
+1207 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=c1c5c8b0c8ed2bc0 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=ee31b3b7f604387d/213 rsn=4/1/140 rates=82848b96 eapol=0
+1208 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1209 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1210 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1211 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1212 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1213 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1214 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1215 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1216 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1217 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1218 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1219 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1220 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1221 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1222 type=2 subtype=8 len=78 retry=0 hdr=26 a1=268dc521c761 a2=46d79b714e81 a3=46d79b714e81 body=acc94fed0643ea86 eapol=0
+1223 type=1 subtype=13 len=10 retry=0
+1224 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1225 type=1 subtype=13 len=10 retry=0
+1226 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=8492b9b6be226883 eapol=0
+1227 type=1 subtype=12 len=10 retry=0
+1228 type=2 subtype=12 len=26 retry=0 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1229 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1230 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1231 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=e5f00227399a9e8d bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=7b4df9c0135a6b6b/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1232 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1233 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1234 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1235 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1236 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1237 type=2 subtype=12 len=26 retry=1 hdr=26 a1=46d79b714e81 a2=268dc521c761 a3=46d79b714e81 body=0000000000000000 eapol=0
+1238 type=1 subtype=13 len=10 retry=0
+1239 type=1 subtype=14 len=16 retry=0
+1240 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=aa6a73a4415c03c8 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=88a07f2d88f66d1e/213 rsn=4/1/140 rates=82848b96 eapol=0
+1241 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=4b233d416b93398e bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=7b4df9c0135a6b6b/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1242 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=3258968c6f9750cc eapol=0
+1243 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=2c9c9eadb84e6bc6 bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+1244 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=2c787fab2971a855 eapol=0
+1245 type=1 subtype=12 len=10 retry=0
+1246 type=1 subtype=14 len=16 retry=0
+1247 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=f64b74dcbf1f29b3 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=c389cf6282256fef/213 rsn=4/1/140 rates=82848b96 eapol=0
+1248 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=ff67bd55f83aef43 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=576a24eb3e6afcf9/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1249 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=aca880e92a386f16 eapol=0
+1250 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=4096f7427da2e6f7 bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+1251 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=6955387b2a2e6fa6 eapol=0
+1252 type=1 subtype=12 len=10 retry=0
+1253 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=de4848cb2171cf26 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=576a24eb3e6afcf9/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1254 type=1 subtype=14 len=16 retry=0
+1255 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=684ce9e53bd7c113 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=88a07f2d88f66d1e/213 rsn=4/1/140 rates=82848b96 eapol=0
+1256 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=69debf056a488e55 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=576a24eb3e6afcf9/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1257 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=5e42c63c2e5f510f eapol=0
+1258 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=c68778fa958751bd bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+1259 type=1 subtype=12 len=10 retry=0
+1260 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=e26dbb54d309ee71 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=576a24eb3e6afcf9/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1261 type=1 subtype=14 len=16 retry=0
+1262 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=1557101f017106c4 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=c389cf6282256fef/213 rsn=4/1/140 rates=82848b96 eapol=0
+1263 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=099826cc405f04ab bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=576a24eb3e6afcf9/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1264 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=4827ea9fead3b101 eapol=0
+1265 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=5eb8f15fbfe1ff91 eapol=0
+1266 type=1 subtype=12 len=10 retry=0
+1267 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=f50a30e25278d711 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=576a24eb3e6afcf9/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1268 type=1 subtype=14 len=16 retry=0
+1269 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=fef843deba0a49af bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=88a07f2d88f66d1e/213 rsn=4/1/140 rates=82848b96 eapol=0
+1270 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=058f0735e8f6c1b9 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=576a24eb3e6afcf9/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1271 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=81b00e756dfbeffb eapol=0
+1272 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=7997cbb1218d2225 bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+1273 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=f86be8ae7739b5cb eapol=0
+1274 type=1 subtype=12 len=10 retry=0
+1275 type=1 subtype=14 len=16 retry=0
+1276 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=bce61700568e9f39 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=c389cf6282256fef/213 rsn=4/1/140 rates=82848b96 eapol=0
+1277 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=1def613ddb53b01e bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=576a24eb3e6afcf9/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1278 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=4525df758bce0e34 eapol=0
+1279 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=f5e5d25e7c5a6b0e bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+1280 type=1 subtype=12 len=10 retry=0
+1281 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=45305d7a09eb367d bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=576a24eb3e6afcf9/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1282 type=1 subtype=14 len=16 retry=0
+1283 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=b5f517dba64b43f8 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=88a07f2d88f66d1e/213 rsn=4/1/140 rates=82848b96 eapol=0
+1284 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=551b9159c0178800 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=576a24eb3e6afcf9/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1285 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=640a056a826f4e0e eapol=0
+1286 type=1 subtype=12 len=10 retry=0
+1287 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=3f24e9bc27d6c6f7 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=576a24eb3e6afcf9/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1288 type=1 subtype=14 len=16 retry=0
+1289 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=bd18eba4b6a7991a bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=c389cf6282256fef/213 rsn=4/1/140 rates=82848b96 eapol=0
+1290 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=2d49fc6c1c626a3e bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=576a24eb3e6afcf9/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1291 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=63c0c776756d1d17 eapol=0
+1292 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=5d799485e42a9544 bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+1293 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=230aa22b8ac86560 eapol=0
+1294 type=1 subtype=12 len=10 retry=0
+1295 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=06d98d78aa99e26f bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=576a24eb3e6afcf9/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1296 type=1 subtype=14 len=16 retry=0
+1297 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=d2270500a6e257e0 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=88a07f2d88f66d1e/213 rsn=4/1/140 rates=82848b96 eapol=0
+1298 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=797b840e9806a6da bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=576a24eb3e6afcf9/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1299 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=13c15a547f6b0c09 eapol=0
+1300 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=ae975bf07210ec59 eapol=0
+1301 type=1 subtype=12 len=10 retry=0
+1302 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=763cc20e54d364ee bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=576a24eb3e6afcf9/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1303 type=1 subtype=14 len=16 retry=0
+1304 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=42825fbf77ce1547 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=c389cf6282256fef/213 rsn=4/1/140 rates=82848b96 eapol=0
+1305 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=39080d9c11790e50 eapol=0
+1306 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=307d0451a9142219 bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+1307 type=1 subtype=12 len=10 retry=0
+1308 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=9f672be6590c490e bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=576a24eb3e6afcf9/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1309 type=1 subtype=14 len=16 retry=0
+1310 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=c798cf70b5b84198 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=88a07f2d88f66d1e/213 rsn=4/1/140 rates=82848b96 eapol=0
+1311 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=3f43003cd0d21042 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=4ff94d94b5b3aea7/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1312 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=ef0b68a3f495e85c eapol=0
+1313 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=7e03d2868541a20c eapol=0
+1314 type=1 subtype=12 len=10 retry=0
+1315 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=af4fa6c2b9d630d6 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=4ff94d94b5b3aea7/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1316 type=1 subtype=14 len=16 retry=0
+1317 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=b2201ba2141f9b71 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=c389cf6282256fef/213 rsn=4/1/140 rates=82848b96 eapol=0
+1318 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=2f2c4a45fbf63976 eapol=0
+1319 type=1 subtype=12 len=10 retry=0
+1320 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=d296738752da192f bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=4ff94d94b5b3aea7/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1321 type=1 subtype=14 len=16 retry=0
+1322 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=731e884dedc325e3 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=88a07f2d88f66d1e/213 rsn=4/1/140 rates=82848b96 eapol=0
+1323 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=c21da4ad7d0cb545 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=4ff94d94b5b3aea7/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1324 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=02133109d386475f eapol=0
+1325 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=5bd5cca86e64a60f eapol=0
+1326 type=1 subtype=12 len=10 retry=0
+1327 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=aa5e918a02128dab bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=4ff94d94b5b3aea7/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1328 type=1 subtype=14 len=16 retry=0
+1329 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=6cc3a70a0adf47b4 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=c389cf6282256fef/213 rsn=4/1/140 rates=82848b96 eapol=0
+1330 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=89ad982ca34bf9b1 eapol=0
+1331 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=b0d07d2cf602e826 eapol=0
+1332 type=1 subtype=12 len=10 retry=0
+1333 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=db4ef0efe044932d bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=4ff94d94b5b3aea7/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1334 type=1 subtype=14 len=16 retry=0
+1335 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=6fe7e5ac3c974c9e bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=88a07f2d88f66d1e/213 rsn=4/1/140 rates=82848b96 eapol=0
+1336 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=3f4352bef4103432 eapol=0
+1337 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=dd34200128b6cda9 bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+1338 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=2d410d63fb39390c eapol=0
+1339 type=1 subtype=12 len=10 retry=0
+1340 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=0a514bd8834daef2 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=4ff94d94b5b3aea7/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1341 type=1 subtype=14 len=16 retry=0
+1342 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=31693d30247f0569 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=c389cf6282256fef/213 rsn=4/1/140 rates=82848b96 eapol=0
+1343 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=c318be096a96a4da bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=4ff94d94b5b3aea7/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1344 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=7ae7c8eaa09ee3a4 eapol=0
+1345 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=18d6bb657fa6f294 eapol=0
+1346 type=1 subtype=12 len=10 retry=0
+1347 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=b406d6b06210b937 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=4ff94d94b5b3aea7/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1348 type=1 subtype=14 len=16 retry=0
+1349 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=bba639da8e2f0409 bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=88a07f2d88f66d1e/213 rsn=4/1/140 rates=82848b96 eapol=0
+1350 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=8a8cd00c7f13d6d5 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=4ff94d94b5b3aea7/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1351 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=340169d70b8dd2be eapol=0
+1352 type=1 subtype=12 len=10 retry=0
+1353 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=3269c273a21826f1 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=4ff94d94b5b3aea7/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1354 type=1 subtype=14 len=16 retry=0
+1355 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=0b01af6e7a23aaca bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=c389cf6282256fef/213 rsn=4/1/140 rates=82848b96 eapol=0
+1356 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=e201e14b24d82c33 bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=4ff94d94b5b3aea7/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1357 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=3a6d6c8ee7c06a07 eapol=0
+1358 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=2050a06d5b522bad bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+1359 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=7a1e6f372de53e37 eapol=0
+1360 type=1 subtype=12 len=10 retry=0
+1361 type=0 subtype=8 len=250 retry=0 hdr=24 a1=ffffffffffff a2=506f0c0646f4 a3=506f0c0646f4 body=4ae78e334a73af7b bss=1 bssid=506f0c0646f4 ssid=43656c6c636f6d2d776966695f34364637 hidden=0 channel=1 wps=0 enc=400400108 tags=4ff94d94b5b3aea7/214 rsn=4/1/12 rates=82848b962430486c eapol=0
+1362 type=1 subtype=14 len=16 retry=0
+1363 type=0 subtype=8 len=249 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=2345bb29caf6154c bss=1 bssid=46d79b714e81 ssid=4b616c69204e6574776f726b hidden=0 channel=1 wps=0 enc=400400108 tags=88a07f2d88f66d1e/213 rsn=4/1/140 rates=82848b96 eapol=0
+1364 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=a6d4ba8ad0df5a30 eapol=0
+1365 type=0 subtype=8 len=224 retry=0 hdr=24 a1=ffffffffffff a2=80c5481b45c8 a3=80c5481b45c8 body=ed679c1c1c2bd91b bss=1 bssid=80c5481b45c8 ssid=426553706f74413138345f322e34 hidden=0 channel=1 wps=0 enc=400400108 tags=08d600b44f790bc9/188 rsn=4/1/0 rates=82848b961224486c eapol=0
+1366 type=0 subtype=13 len=42 retry=0 hdr=24 a1=ffffffffffff a2=46d79b714e81 a3=46d79b714e81 body=217a5b0582af0c49 eapol=0
+1367 type=1 subtype=12 len=10 retry=0

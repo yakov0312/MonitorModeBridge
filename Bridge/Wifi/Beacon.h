@@ -1,4 +1,4 @@
-// C++ replacement for libwifi: beacon frames.
+// Beacon frames.
 
 #pragma once
 
@@ -14,7 +14,7 @@ public:
 	BssFixedParameters fixed;
 	Tags tags;
 
-	// libwifi_create_beacon: SSID + DS Parameter Set tags, default interval
+	// SSID + DS Parameter Set tags, default interval
 	// (100 TU), ESS capability, current time as the timestamp
 	static Beacon create(const MacAddress& receiver, const MacAddress& transmitter,
 		const MacAddress& bssid, std::string_view ssid, uint8_t channel);
@@ -26,7 +26,7 @@ public:
 	[[nodiscard]] std::vector<uint8_t> build() const;
 
 	static std::optional<Beacon> parse(const Frame& frame);
-	// Security, SSID, channel etc. (libwifi_parse_beacon)
+	// Security, SSID, channel etc.
 	static std::optional<Bss> parseBss(const Frame& frame);
 };
 

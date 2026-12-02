@@ -13,7 +13,7 @@ using F = Wpa::Flag;
 /* FLAGS */
 /*-------*/
 
-// libwifi's bit layout is "base + suite type", so the suite -> flag mapping
+// The bit layout is "base + suite type", so the suite -> flag mapping
 // is arithmetic: group ciphers start at bit 4, pairwise at 18, AKMs at 32
 // (bit 38 skipped). The names below are indexed the same way.
 namespace

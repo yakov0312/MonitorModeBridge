@@ -1,0 +1,49 @@
+# Matches the hand-written style in Bridge/ and Loader/:
+# tabs (width 4), braces on their own line, `Type* name` / `Type& name`,
+# access specifiers flush with `class`, single-statement ifs without braces.
+Language: Cpp
+BasedOnStyle: LLVM
+Standard: c++23
+
+UseTab: ForContinuationAndIndentation
+IndentWidth: 4
+TabWidth: 4
+ContinuationIndentWidth: 4
+ColumnLimit: 120
+
+BreakBeforeBraces: Allman
+BraceWrapping:
+  BeforeLambdaBody: false
+AccessModifierOffset: -4
+IndentCaseLabels: true
+IndentExternBlock: Indent
+NamespaceIndentation: All
+
+PointerAlignment: Left
+ReferenceAlignment: Left
+Cpp11BracedListStyle: true
+SpaceBeforeParens: ControlStatements
+
+AlignAfterOpenBracket: DontAlign
+AlignOperands: DontAlign
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+AllowShortFunctionsOnASingleLine: None
+AllowShortBlocksOnASingleLine: Never
+AllowShortLambdasOnASingleLine: Inline
+AllowShortCaseLabelsOnASingleLine: false
+
+BreakConstructorInitializers: AfterColon
+PackConstructorInitializers: BinPack
+ConstructorInitializerIndentWidth: 4
+
+AlwaysBreakTemplateDeclarations: Yes
+SortIncludes: Never
+IncludeBlocks: Preserve
+ReflowComments: false
+MaxEmptyLinesToKeep: 1
+KeepEmptyLinesAtTheStartOfBlocks: false
+FixNamespaceComments: false
+AlignTrailingComments:
+  Kind: Leave
+AlignConsecutiveDeclarations: None

@@ -28,7 +28,7 @@ std::optional<Bss> Bss::parse(const Frame& frame)
 
 	ByteReader r(frame.body());
 	const auto fixed = BssFixedParameters::read(r);
-	// libwifi also required at least one tag header after the fixed part
+	// A beacon / probe response always has at least one tag (the SSID)
 	if (!r.ok() || r.remaining() < TAG_HEADER_LENGTH)
 		return std::nullopt;
 

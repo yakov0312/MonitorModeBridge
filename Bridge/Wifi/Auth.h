@@ -1,4 +1,4 @@
-// C++ replacement for libwifi: authentication, deauthentication and
+// Authentication, deauthentication and
 // disassociation frames.
 
 #pragma once
@@ -24,7 +24,7 @@ public:
 	// tags (elements()); for SAE they are the commit/confirm fields.
 	std::vector<uint8_t> payload;
 
-	// libwifi_create_auth
+	// Open System request by default
 	static Auth create(const MacAddress& receiver, const MacAddress& transmitter, const MacAddress& bssid,
 		AuthAlgorithm algorithm = AuthAlgorithm::Open, uint16_t transactionSequence = SEQUENCE_REQUEST,
 		StatusCode status = StatusCode::Success);
@@ -47,7 +47,7 @@ public:
 		ReasonCode reason = ReasonCode::UnspecifiedFailure;
 		Tags tags;
 
-		// libwifi_create_deauth / libwifi_create_disassoc
+		// Deauthentication, or disassociation with disassociation = true
 		static Deauth create(const MacAddress& receiver, const MacAddress& transmitter, const MacAddress& bssid,
 			ReasonCode reason, bool disassociation = false);
 

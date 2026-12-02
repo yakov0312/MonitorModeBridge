@@ -1,6 +1,6 @@
-// C++ replacement for libwifi: a received 802.11 frame.
+// A received 802.11 frame.
 //
-// Unlike libwifi_frame this owns its bytes: copy it, move it, keep it in a
+// It owns its bytes: copy it, move it, keep it in a
 // queue, and nothing has to be freed. Parsing costs one allocation (the
 // copy of the captured bytes); the radiotap header is kept raw and only
 // decoded when radiotap() is called.

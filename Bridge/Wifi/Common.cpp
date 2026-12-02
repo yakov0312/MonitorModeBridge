@@ -85,6 +85,11 @@ void ByteWriter::be16(const uint16_t value)
 	bytes(bigEndian<2>(value));
 }
 
+void ByteWriter::be32(const uint32_t value)
+{
+	bytes(bigEndian<4>(value));
+}
+
 void ByteWriter::be64(const uint64_t value)
 {
 	bytes(bigEndian<8>(value));
@@ -152,6 +157,16 @@ uint16_t ByteReader::be16()
 		return 0;
 	const uint16_t value = m_data[m_offset] << 8 | m_data[m_offset + 1];
 	m_offset += 2;
+	return value;
+}
+
+uint32_t ByteReader::be32()
+{
+	if (!take(4))
+		return 0;
+	uint32_t value = 0;
+	for (int i = 0; i < 4; i++)
+		value = value << 8 | m_data[m_offset++];
 	return value;
 }
 

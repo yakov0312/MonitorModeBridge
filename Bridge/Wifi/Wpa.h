@@ -1,4 +1,4 @@
-// C++ replacement for libwifi: WPA/RSN security information and EAPOL-Key.
+// WPA/RSN security information and EAPOL-Key.
 
 #pragma once
 
@@ -85,8 +85,7 @@ public:
 	};
 
 	/*----------------------------------------------*/
-	/* SECURITY FLAGS (same bit layout as libwifi's  */
-	/* libwifi_bss.encryption_info)                  */
+	/* SECURITY FLAGS (Bss::encryptionInfo bits)     */
 	/*----------------------------------------------*/
 
 	struct Flag
@@ -131,7 +130,7 @@ public:
 		static constexpr uint64_t AkmFt8021x = 1ULL << 35;
 		static constexpr uint64_t AkmFtPsk = 1ULL << 36;
 		static constexpr uint64_t Akm8021xSha256 = 1ULL << 37;
-		// bit 38 is unused, as in libwifi
+		// bit 38 is unused
 		static constexpr uint64_t AkmPskSha256 = 1ULL << 39;
 		static constexpr uint64_t AkmTdls = 1ULL << 40;
 		static constexpr uint64_t AkmSae = 1ULL << 41;
@@ -154,7 +153,7 @@ public:
 		static constexpr uint64_t AuthSae = 1ULL << 57;
 		static constexpr uint64_t AuthVendor = 1ULL << 58;
 
-		// Not in libwifi
+		// Newer AKMs (WPA3 on WiFi 7)
 		static constexpr uint64_t AkmSaeExtKey = 1ULL << 59;
 		static constexpr uint64_t AkmFtSaeExtKey = 1ULL << 60;
 	};
@@ -177,13 +176,13 @@ public:
 		static constexpr uint16_t Ocvc = 1 << 14;
 	};
 
-	// Flag bit for one suite value (0 if libwifi had no bit for it)
+	// Flag bit for one suite value (0 if there is no bit for it)
 	static uint64_t groupCipherFlag(uint8_t suiteType);
 	static uint64_t pairwiseCipherFlag(uint8_t suiteType);
 	// Also sets the WPA2 or WPA3 bit the AKM implies
 	static uint64_t akmFlag(uint8_t suiteType);
 
-	// Comma separated names, as libwifi_get_security_type & co. printed them
+	// Comma separated names, for printing
 	static std::string securityTypes(uint64_t flags);
 	static std::string groupCiphers(uint64_t flags);
 	static std::string pairwiseCiphers(uint64_t flags);
@@ -195,7 +194,7 @@ public:
 
 	using Pmkid = std::array<uint8_t, 16>;
 	// Inline lists, no heap. 8 suites is more than any AP advertises; extra
-	// ones are skipped (libwifi kept 6).
+	// ones are skipped.
 	using SuiteList = StaticVector<Suite, 8>;
 	using PmkidList = StaticVector<Pmkid, 4>;
 
@@ -283,7 +282,7 @@ public:
 		static constexpr uint16_t Smk = 0x2000;
 	};
 
-	// Values match libwifi's HANDSHAKE_M1.. so old comparisons still work
+	// Bit values, so several messages can be combined in a mask
 	enum class HandshakeMessage : uint8_t
 	{
 		M1 = 1,
@@ -336,9 +335,9 @@ public:
 			uint16_t sequence) const;
 	};
 
-	// Data frame that carries EAPOL (libwifi_check_wpa_handshake)
+	// Data frame that carries EAPOL
 	static bool isEapol(const Frame& frame);
-	// libwifi_check_wpa_message
+	// Which handshake message a data frame carries
 	static HandshakeMessage message(const Frame& frame);
 };
 

@@ -5,7 +5,7 @@ project(MonitorModeBridge LANGUAGES C CXX)
 # ---------------------------------------------------------------------------
 # Global settings
 # ---------------------------------------------------------------------------
-set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD 23)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 
@@ -26,15 +26,11 @@ pkg_check_modules(LIBNL REQUIRED IMPORTED_TARGET libnl-3.0 libnl-genl-3.0 libnl-
 pkg_check_modules(LIBPCAP REQUIRED IMPORTED_TARGET libpcap)
 
 # ---------------------------------------------------------------------------
-# Bundled dependencies (Libs/): libwifi and OpenSSL, headers + shared libs
+# Bundled dependencies (Libs/): OpenSSL headers + shared libs
 # ---------------------------------------------------------------------------
-add_library(libwifi SHARED IMPORTED)
-set_target_properties(libwifi PROPERTIES
-        IMPORTED_LOCATION "${CMAKE_SOURCE_DIR}/Libs/libwifi.so"
-        INTERFACE_INCLUDE_DIRECTORIES "${CMAKE_SOURCE_DIR}/Libs"
-)
-
-add_library(libcrypto SHARED IMPORTED)
+add_library(libcrypto SHARED IMPORTED
+        Bridge/rename/ApConnection.cpp
+        Bridge/rename/ApConnection.h)
 set_target_properties(libcrypto PROPERTIES
         IMPORTED_LOCATION "${CMAKE_SOURCE_DIR}/Libs/libcrypto.so"
         INTERFACE_INCLUDE_DIRECTORIES "${CMAKE_SOURCE_DIR}/Libs"
@@ -59,7 +55,7 @@ add_library(MonitorModeBridge SHARED
         ${BRIDGE_HEADERS}
 )
 
-# PUBLIC: headers of the bridge include libwifi/OpenSSL/libnl headers, so
+# PUBLIC: headers of the bridge include OpenSSL/libnl headers, so
 # whatever links the bridge (Loader) gets these include paths too.
 target_include_directories(MonitorModeBridge PUBLIC
         ${CMAKE_SOURCE_DIR}/Bridge
@@ -67,7 +63,6 @@ target_include_directories(MonitorModeBridge PUBLIC
 
 target_link_libraries(MonitorModeBridge
         PUBLIC
-            libwifi
             libcrypto
             PkgConfig::LIBNL
             PkgConfig::LIBPCAP
@@ -92,35 +87,27 @@ target_link_libraries(Loader PRIVATE
 )
 
 # ---------------------------------------------------------------------------
-# Tests (off by default): checks the C++ Wifi classes against libwifi,
-# built here from its sources in Libs/libwifi.
+# Tests (off by default): checks the Wifi classes against what libwifi
+# produced (recorded in Tests/), and the network stack built on them.
 #   cmake -B build -DMMB_BUILD_TESTS=ON && cmake --build build
-#   ./build/WifiTests WifiConnectionSniff.pcapng
+#   ./build/WifiTests            (uses WifiConnectionSniff.pcapng)
 # ---------------------------------------------------------------------------
-option(MMB_BUILD_TESTS "Build the libwifi comparison tests" OFF)
+option(MMB_BUILD_TESTS "Build the tests" OFF)
 
 if(MMB_BUILD_TESTS)
-    file(GLOB_RECURSE LIBWIFI_SOURCES CONFIGURE_DEPENDS
-            "${CMAKE_SOURCE_DIR}/Libs/libwifi/*.c"
+    file(GLOB_RECURSE WIFI_SOURCES CONFIGURE_DEPENDS
+            "${CMAKE_SOURCE_DIR}/Bridge/Wifi/*.cpp"
+            "${CMAKE_SOURCE_DIR}/Bridge/Protocols/*.cpp"
     )
-    add_library(libwifi_reference STATIC ${LIBWIFI_SOURCES})
-    target_include_directories(libwifi_reference PUBLIC ${CMAKE_SOURCE_DIR}/Libs)
-    target_compile_options(libwifi_reference PRIVATE -w)
-
     add_executable(WifiTests
             ${CMAKE_SOURCE_DIR}/Tests/WifiTests.cpp
-            ${CMAKE_SOURCE_DIR}/Bridge/Wifi/Common.cpp
-            ${CMAKE_SOURCE_DIR}/Bridge/Wifi/Tags.cpp
-            ${CMAKE_SOURCE_DIR}/Bridge/Wifi/Radiotap.cpp
-            ${CMAKE_SOURCE_DIR}/Bridge/Wifi/Frame.cpp
-            ${CMAKE_SOURCE_DIR}/Bridge/Wifi/Wpa.cpp
-            ${CMAKE_SOURCE_DIR}/Bridge/Wifi/Bss.cpp
-            ${CMAKE_SOURCE_DIR}/Bridge/Wifi/Beacon.cpp
-            ${CMAKE_SOURCE_DIR}/Bridge/Wifi/Probe.cpp
-            ${CMAKE_SOURCE_DIR}/Bridge/Wifi/Auth.cpp
-            ${CMAKE_SOURCE_DIR}/Bridge/Wifi/Assoc.cpp
+            ${WIFI_SOURCES}
             ${CMAKE_SOURCE_DIR}/Bridge/Constants/WifiDefenitions.cpp
     )
     target_include_directories(WifiTests PRIVATE ${CMAKE_SOURCE_DIR}/Bridge)
-    target_link_libraries(WifiTests PRIVATE libwifi_reference PkgConfig::LIBPCAP)
+    target_compile_definitions(WifiTests PRIVATE MMB_SOURCE_DIR="${CMAKE_SOURCE_DIR}")
+    target_link_libraries(WifiTests PRIVATE libcrypto PkgConfig::LIBPCAP)
+
+    enable_testing()
+    add_test(NAME WifiTests COMMAND WifiTests)
 endif()
