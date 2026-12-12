@@ -3,7 +3,7 @@
 #pragma once
 
 #include "Ipv4Address.h"
-#include "Wifi/Common.h"
+#include "Wifi/Core/Common.h"
 
 #include <vector>
 

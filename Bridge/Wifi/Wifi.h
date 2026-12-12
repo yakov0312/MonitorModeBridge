@@ -2,6 +2,7 @@
 //
 //   Wifi::Frame         a received frame
 //   Wifi::Radiotap      radiotap header parse/build
+//   Wifi::MacHeaderView typed view of a built frame's header (no copy)
 //   Wifi::Tags          tagged parameters (information elements)
 //   Wifi::Bss           what an AP announces
 //   Wifi::Beacon        beacon frames
@@ -18,19 +19,20 @@
 
 #pragma once
 
-#include "Common.h"
-#include "Radiotap.h"
-#include "Frame.h"
-#include "Tags.h"
-#include "Wpa.h"
-#include "Bss.h"
-#include "Beacon.h"
-#include "Probe.h"
-#include "Auth.h"
-#include "Assoc.h"
-#include "Control.h"
-#include "Action.h"
-#include "Atim.h"
-#include "TimingAdvertisement.h"
-#include "Data.h"
-#include "Ccmp.h"
+#include "Wifi/Core/Common.h"
+#include "Wifi/Core/Radiotap.h"
+#include "Wifi/Core/Frame.h"
+#include "Wifi/Core/MacHeaderView.h"
+#include "Wifi/Core/Tags.h"
+#include "Wifi/Security/Wpa.h"
+#include "Wifi/Management/Bss.h"
+#include "Wifi/Management/Beacon.h"
+#include "Wifi/Management/Probe.h"
+#include "Wifi/Management/Auth.h"
+#include "Wifi/Management/Assoc.h"
+#include "Wifi/Control/Control.h"
+#include "Wifi/Management/Action.h"
+#include "Wifi/Management/Atim.h"
+#include "Wifi/Management/TimingAdvertisement.h"
+#include "Wifi/Data/Data.h"
+#include "Wifi/Security/Ccmp.h"

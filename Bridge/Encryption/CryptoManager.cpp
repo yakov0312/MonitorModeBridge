@@ -1,7 +1,7 @@
 // Created by yakov on 6/16/25.
 
 #include "CryptoManager.h"
-#include "Wifi/Wpa.h"
+#include "Wifi/Security/Wpa.h"
 
 #include <algorithm>
 #include <cstddef>

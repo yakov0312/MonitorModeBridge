@@ -53,4 +53,9 @@ bool sameSubnet(const Ipv4Address& a, const Ipv4Address& b, const Ipv4Address& m
 	return (toUint32(a) & toUint32(mask)) == (toUint32(b) & toUint32(mask));
 }
 
+Ipv4Address subnetBroadcast(const Ipv4Address& address, const Ipv4Address& mask)
+{
+	return fromUint32(toUint32(address) | ~toUint32(mask));
+}
+
 } // namespace Network

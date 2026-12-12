@@ -6,7 +6,7 @@
 // nl80211 context
 #include <netlink/netlink.h>
 
-#include "Wifi/Common.h"
+#include "Wifi/Core/Common.h"
 
 // Name of the monitor interface the bridge creates (and deletes on exit).
 constexpr const char* MONITOR_INTERFACE = "mmb0";

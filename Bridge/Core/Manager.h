@@ -7,23 +7,24 @@
 
 #include "Interface/InterfaceHandler.h"
 #include "Connection/ApConnection.h"
-#include "Stack/FrameDispatcher.h"
+#include "Stack/Link/FrameDispatcher.h"
 
 class Manager
 {
 public:
+	Manager(Manager const&) = delete;
+	Manager& operator=(Manager const&) = delete;
+
 	static Manager& getManager();
 
 	void connectToNetwork(const std::string& ssid, const std::string& password);
 
 private:
 	Manager();
-	Manager(Manager const&) = delete;
-	Manager& operator=(Manager const&) = delete;
 
-	Wifi::MacAddress createMacAddress() const;
+	[[nodiscard]] static Wifi::MacAddress createMacAddress();
 
 	InterfaceHandler& m_network;
 
-	std::unordered_map<ConnectionId, std::unique_ptr<ApConnection>, ConnectionIdHash> m_connections;
+	std::unordered_map<Wifi::MacAddress, std::unique_ptr<ApConnection>, Wifi::MacAddressHash> m_connections;
 };

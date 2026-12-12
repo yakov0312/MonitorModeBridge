@@ -1,4 +1,5 @@
 #include "InterfaceHandler.h"
+#include "Core/Log.h"
 #include "pcap.h"
 
 #include <atomic>
@@ -7,6 +8,7 @@
 #include <cstring>
 #include <filesystem>
 #include <fstream>
+#include <format>
 #include <iostream>
 
 #include <fcntl.h>
@@ -66,7 +68,7 @@ InterfaceHandler::InterfaceHandler() :
 		initializeInterface();
 		if (!setInterfaceChannel(1))
 			throw std::runtime_error("Failed to set channel 1 on interface " + m_interfaceName);
-		setFilters();
+		//setFilters();
 		return;
 	}
 
@@ -99,7 +101,7 @@ InterfaceHandler::InterfaceHandler() :
 			throw std::runtime_error("Failed to set channel 1 on interface " + m_interfaceName);
 
 		// Attach packet filtering rules (BPF)
-		setFilters();
+		//setFilters();
 	}
 	catch (...)
 	{
@@ -123,7 +125,7 @@ InterfaceHandler::~InterfaceHandler()
 // Initialize Netlink communication with kernel (nl80211)
 void InterfaceHandler::initNL()
 {
-	std::cout << "Initializing Netlink communication with kernel" << std::endl;
+	Log::info("Interface", "initializing Netlink communication with the kernel");
 
 	// Route socket
 	m_nl.rtSock = nl_socket_alloc();
@@ -153,7 +155,7 @@ void InterfaceHandler::initNL()
 // Locate the card's managed interface (skips monitor interfaces, ours included)
 void InterfaceHandler::findWirelessInterface()
 {
-	std::cout << "Locating wireless interface from system" << std::endl;
+	Log::info("Interface", "locating the wireless interface");
 
 	for (const auto& e : std::filesystem::directory_iterator("/sys/class/net"))
 	{
@@ -173,7 +175,7 @@ void InterfaceHandler::findWirelessInterface()
 				"Failed to resolve interface index from name. Interface may have disappeared or name is invalid.");
 
 		m_managedName = iface;
-		std::cout << "Found wireless interface " << iface << " (phy" << m_wiphy << ")" << std::endl;
+		Log::info("Interface", std::format("found wireless interface {} (phy{})", iface, m_wiphy));
 		return;
 	}
 
@@ -190,7 +192,7 @@ void InterfaceHandler::findWirelessInterface()
  */
 void InterfaceHandler::createMonitorInterface()
 {
-	std::cout << "Creating monitor interface " << MONITOR_INTERFACE << std::endl;
+	Log::info("Interface", std::format("creating monitor interface {}", MONITOR_INTERFACE));
 
 	// Remove a leftover interface from a previous run
 	if (const uint32_t old = if_nametoindex(MONITOR_INTERFACE))
@@ -219,8 +221,8 @@ void InterfaceHandler::createMonitorInterface()
 	if (!setInterfaceState(m_interfaceIndex, true))
 		throw std::runtime_error("Failed to bring interface UP: " + m_interfaceName);
 
-	std::cout << "Monitor interface " << m_interfaceName << " on phy" << m_wiphy
-			  << (m_hardwareAck ? " (active monitor: hardware ACK)" : " (plain monitor: software ACK)") << std::endl;
+	Log::info("Interface", std::format("monitor interface {} on phy{} ({})", m_interfaceName, m_wiphy,
+		m_hardwareAck ? "active monitor: hardware ACK" : "plain monitor: software ACK"));
 }
 
 void InterfaceHandler::useInterfaceInPlace()
@@ -240,11 +242,11 @@ void InterfaceHandler::useInterfaceInPlace()
 		// The flags it was created with can't be read back, so go by what
 		// the driver supports (MMB_SOFTWARE_ACK=1 overrides).
 		m_hardwareAck = phySupportsActiveMonitor();
-		std::cout << "Using existing monitor interface " << m_interfaceName << " as-is" << std::endl;
+		Log::info("Interface", std::format("using the existing monitor interface {} as-is", m_interfaceName));
 	}
 	else
 	{
-		std::cout << "Switching " << m_interfaceName << " to monitor mode in place" << std::endl;
+		Log::info("Interface", std::format("switching {} to monitor mode in place", m_interfaceName));
 
 		// Undo our changes if the switch fails half way
 		auto giveBack = [this]
@@ -274,13 +276,13 @@ void InterfaceHandler::useInterfaceInPlace()
 	if (const char* env = std::getenv("MMB_SOFTWARE_ACK"); env && env[0] == '1')
 		m_hardwareAck = false;
 
-	std::cout << "Monitor interface " << m_interfaceName << " on phy" << m_wiphy
-			  << (m_hardwareAck ? " (hardware ACK)" : " (software ACK)") << "\n"
-			  << "It stays in monitor mode after exit. To give it back to NetworkManager:\n"
-			  << "  sudo ip link set " << m_interfaceName << " down\n"
-			  << "  sudo iw dev " << m_interfaceName << " set type managed\n"
-			  << "  sudo ip link set " << m_interfaceName << " up\n"
-			  << "  sudo nmcli device set " << m_interfaceName << " managed yes" << std::endl;
+	Log::info("Interface", std::format("monitor interface {} on phy{} ({} ACK)", m_interfaceName, m_wiphy,
+		m_hardwareAck ? "hardware" : "software"));
+	Log::info("Interface", std::format("it stays in monitor mode after exit. To give it back to NetworkManager:\n"
+		"  sudo ip link set {0} down\n"
+		"  sudo iw dev {0} set type managed\n"
+		"  sudo ip link set {0} up\n"
+		"  sudo nmcli device set {0} managed yes", m_interfaceName));
 }
 
 // Switch an existing interface to monitor (flags [active] control otherbss)
@@ -407,7 +409,7 @@ bool InterfaceHandler::sendAndWait(nl_msg* msg) const
 // Open AF_PACKET socket, bind to interface, and fetch MAC address
 void InterfaceHandler::initializeInterface()
 {
-	std::cout << "Opening AF_PACKET socket, binding to interface, and fetching MAC address" << std::endl;
+	Log::info("Interface", "opening the AF_PACKET socket, binding it, reading the MAC address");
 
 	openRawSocket();
 
@@ -499,13 +501,13 @@ void InterfaceHandler::resolveErrors()
 // Attach BPF filter to socket
 void InterfaceHandler::setFilters() const
 {
-	std::cout << "Attaching BPF filter to socket" << std::endl;
+	Log::info("Interface", "attaching the BPF filter to the socket");
 
 	char buf[18];
 	snprintf(buf, sizeof(buf), "%02x:%02x:%02x:%02x:%02x:%02x", m_interfaceMac[0], m_interfaceMac[1], m_interfaceMac[2],
 		m_interfaceMac[3], m_interfaceMac[4], m_interfaceMac[5]);
 
-	std::cout << "Mac: " << buf << std::endl;
+	Log::info("Interface", std::format("interface MAC {}", buf));
 
 	const std::string macStr = buf;
 	const std::string filter = "wlan addr1 " + macStr + " and not wlan type ctl";
@@ -609,7 +611,7 @@ bool InterfaceHandler::runCommand(const std::vector<std::string>& args)
 // Delete mmb0 and give the managed interface back to NetworkManager
 void InterfaceHandler::restore()
 {
-	std::cout << "Restoring managed mode" << std::endl;
+	Log::info("Interface", "restoring managed mode");
 
 	bool ok = true;
 	if (m_interfaceIndex)
@@ -620,16 +622,10 @@ void InterfaceHandler::restore()
 
 	if (!ok)
 	{
-		std::cerr << "Failed to restore the interface automatically.\n"
-					 "Manual recovery:\n"
-					 "  sudo iw dev "
-				  << MONITOR_INTERFACE
-				  << " del\n"
-					 "  sudo ip link set "
-				  << m_managedName
-				  << " up\n"
-					 "  sudo nmcli device set "
-				  << m_managedName << " managed yes\n";
+		Log::error("Interface", std::format("failed to restore the interface automatically. Manual recovery:\n"
+			"  sudo iw dev {} del\n"
+			"  sudo ip link set {} up\n"
+			"  sudo nmcli device set {} managed yes", MONITOR_INTERFACE, m_managedName, m_managedName));
 	}
 }
 

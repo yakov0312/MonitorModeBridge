@@ -1,11 +1,41 @@
 //
 // Created by yakov on 6/17/25.
 //
+#include <atomic>
+#include <chrono>
+#include <csignal>
 #include <iostream>
 #include <string>
+#include <thread>
 #include <vector>
 #include <Core/Manager.h>
 #include "exception"
+
+namespace
+{
+	constexpr auto STOP_CHECK_INTERVAL = std::chrono::milliseconds(200);
+
+	std::atomic<bool> stopRequested = false;
+
+	void requestStop(int)
+	{
+		stopRequested = true;
+	}
+
+	// Blocks until Ctrl+C / SIGTERM, then returns so the destructors close the connection cleanly
+	void waitForStopSignal()
+	{
+		struct sigaction action{};
+		action.sa_handler = requestStop;
+		sigemptyset(&action.sa_mask);
+		sigaction(SIGINT, &action, nullptr);
+		sigaction(SIGTERM, &action, nullptr);
+
+		std::cout << "connected, press Ctrl+C to disconnect" << std::endl;
+		while (!stopRequested)
+			std::this_thread::sleep_for(STOP_CHECK_INTERVAL);
+	}
+}
 
 static void usage(const char* prog)
 {
@@ -42,7 +72,8 @@ int main(int argc, char* argv[])
 	try
 	{
 		Manager& m = Manager::getManager();
-		m.connectToNetwork(BasicNetworkInfo(positional[0], positional.size() == 2 ? positional[1] : ""));
+		m.connectToNetwork(positional[0], positional.size() == 2 ? positional[1] : "");
+		waitForStopSignal();
 	}
 	catch(const std::exception& e)
 	{

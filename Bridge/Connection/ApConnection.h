@@ -3,13 +3,14 @@
 #pragma once
 
 #include "Joining/ApJoiner.h"
-#include "Stack/ArpManager.h"
-#include "Stack/DhcpManager.h"
-#include "Stack/IpLayer.h"
-#include "Stack/SecureWifiLink.h"
-#include "Wifi/Common.h"
+#include "Stack/Link/ArpManager.h"
+#include "Stack/Application/DhcpManager.h"
+#include "Stack/Network/IpLayer.h"
+#include "Stack/Link/SecureWifiLink.h"
+#include "Wifi/Core/Common.h"
 #include "Radio/Radio.h"
-#include "Stack/FrameDispatcher.h"
+#include "Stack/Link/FrameDispatcher.h"
+#include "Stack/Transport/UdpLayer.h"
 
 class ApConnection
 {
@@ -22,11 +23,14 @@ public:
 
 private:
 
-    ApJoiner m_apJoiner;
+    // Built in this order: each layer only uses the ones above it in this list
+    Wifi::Bss m_networkBss;
     SecureWifiLink m_wifiLink;
-    IpLayer m_ipLayer;
-    DhcpManager m_dhcpManager;
+    ApJoiner m_apJoiner;
     ArpManager m_arpManager;
+    IpLayer m_ipLayer;
+    UdpLayer m_udpLayer;
+    DhcpManager m_dhcpManager;
 
     Radio& m_radio;
 

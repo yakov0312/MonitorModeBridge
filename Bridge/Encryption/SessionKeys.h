@@ -3,7 +3,7 @@
 
 #pragma once
 
-#include "Wifi/Wpa.h"
+#include "Wifi/Security/Wpa.h"
 
 #include <cstdint>
 #include <vector>

@@ -3,7 +3,7 @@
 #pragma once
 
 #include "../Interface/InterfaceHandler.h"
-#include "Wifi/Frame.h"
+#include "Wifi/Core/Frame.h"
 
 #include <atomic>
 #include <condition_variable>
@@ -27,16 +27,12 @@ public:
 
 	// Receive related
 	bool waitForPacket(uint16_t timeout, uint8_t key); // In ms
-	void toggleSniffing();
-
-	std::optional<Wifi::Frame> getPacket(uint8_t key);
+	void runIfNot();
+	void stop();
 
 	// Send related
 	// Puts a radiotap header in front of the 802.11 frame and sends it. frame is not changed.
 	void sendPacket(std::span<const uint8_t> frame) const;
-
-	// Queue related
-	void emptyQueue(uint8_t key);
 
 	// Maintain connection
 	[[nodiscard]] std::optional<Wifi::MacAddress> getSender(const Wifi::Frame& frame) const;
@@ -69,13 +65,8 @@ private:
 	std::atomic<bool> m_isSniffing;
 	std::thread m_sniffer;
 
-	std::condition_variable m_cv;
-	std::mutex m_mutex;
-	std::unordered_map<uint8_t, std::queue<Wifi::Frame>> m_packets;
-
 	InterfaceHandler& m_interfaceHandler;
 	int m_socket;
-	Wifi::MacAddress m_deviceMac;
 	bool m_hardwareAck;
 
 	std::atomic<uint64_t> m_rxToUs{0};

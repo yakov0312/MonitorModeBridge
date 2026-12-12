@@ -4,7 +4,7 @@
 #pragma once
 
 #include "Protocols/Network/Ipv4Address.h"
-#include "Wifi/Common.h"
+#include "Wifi/Core/Common.h"
 
 #include <vector>
 

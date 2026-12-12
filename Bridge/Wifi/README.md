@@ -4,6 +4,14 @@
 
 It allocates once per received frame (see Performance).
 
+| Folder | Files |
+|---|---|
+| `Core/` | `Common`, `Frame`, `MacHeaderView`, `Radiotap`, `Tags` |
+| `Management/` | `Bss`, `Beacon`, `Probe`, `Auth`, `Assoc`, `Action`, `Atim`, `TimingAdvertisement` |
+| `Control/` | `Control` |
+| `Data/` | `Data` |
+| `Security/` | `Wpa`, `Ccmp` |
+
 | Class | What |
 |---|---|
 | `Frame` | received frame (radiotap kept raw, FCS cut off) |

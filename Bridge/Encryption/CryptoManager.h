@@ -3,7 +3,7 @@
 #pragma once
 
 #include "../Constants/WifiDefenitions.h"
-#include "Wifi/Common.h"
+#include "Wifi/Core/Common.h"
 
 #include <array>
 #include <span>

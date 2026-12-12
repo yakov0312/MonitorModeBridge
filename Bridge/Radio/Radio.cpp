@@ -1,13 +1,15 @@
 // Created by yakov on 8/1/25.
 
 #include "Radio.h"
-#include "Wifi/Wpa.h"
+#include "Wifi/Security/Wpa.h"
 
-#include <iostream>
+#include <format>
 #include <mutex>
 #include <sys/ioctl.h>
 
 #include "Constants/WifiDefenitions.h"
+#include "Core/Log.h"
+#include "Stack/Link/FrameDispatcher.h"
 
 constexpr uint8_t RADIOTAP_HEADER_MIN_LENGTH = 12;
 constexpr uint8_t CHANNEL_FREQ_OFFSET = 10;
@@ -21,7 +23,7 @@ Radio& Radio::getInstance()
 
 Radio::Radio() :
 	m_isSniffing(false), m_interfaceHandler(InterfaceHandler::getInstance()),
-	m_socket(m_interfaceHandler.getSocket()), m_deviceMac(m_interfaceHandler.getInterfaceMac()),
+	m_socket(m_interfaceHandler.getSocket()),
 	m_hardwareAck(m_interfaceHandler.hasHardwareAck()), m_maxQueuedPackets(MAX_QUEUED_PACKETS)
 {
 }
@@ -30,22 +32,10 @@ Radio::Radio() :
 Radio::~Radio()
 {
 	// A joinable std::thread in a destructor calls std::terminate
-	if (m_isSniffing)
-		toggleSniffing();
-	else if (m_sniffer.joinable())
-		m_sniffer.join();
+	stop();
 }
 
-bool Radio::waitForPacket(const uint16_t timeout, uint8_t key)
-{
-	std::unique_lock lock(m_mutex);
-
-	return m_cv.wait_for(lock, std::chrono::milliseconds(timeout), [this, key] {
-		return !m_packets[key].empty();
-	});
-}
-
-void Radio::toggleSniffing()
+void Radio::runIfNot()
 {
 	if (!m_isSniffing)
 	{
@@ -56,11 +46,15 @@ void Radio::toggleSniffing()
 		m_isSniffing = true;
 		auto startLoop = [this]()
 		{
+			// Every log line from this thread shows "rx": the receivers / callbacks run here
+			Log::setThreadName("rx");
+			Log::info("Radio", "receive thread started");
+
 			constexpr sched_param sch = { .sched_priority = 98 };
 
 			// Real-time priority helps, but is not required (needs CAP_SYS_NICE)
 			if (pthread_setschedparam(pthread_self(), SCHED_FIFO, &sch) != 0)
-				std::cerr << "Warning: could not set real-time priority for the receive thread" << std::endl;
+				Log::warning("Radio", "could not set real-time priority for the receive thread");
 
 			uint8_t buffer[MAX_PACKET_SIZE];
 
@@ -71,7 +65,7 @@ void Radio::toggleSniffing()
 				{
 					if (errno == EINTR || errno == EAGAIN || errno == EWOULDBLOCK)
 						continue; // Interrupted by signal or timeout
-					std::cerr << "Recv failed with code " << errno << std::endl;
+					Log::error("Radio", std::format("recv failed with errno {}, receive thread stops", errno));
 					m_isSniffing = false;
 					break;
 				}
@@ -83,37 +77,23 @@ void Radio::toggleSniffing()
 				}
 				catch (const std::exception& e)
 				{
-					std::cerr << "Packet handling failed: " << e.what() << std::endl;
+					Log::error("Radio", std::format("frame handling failed: {}", e.what()));
 				}
 			}
 		};
 
 		m_sniffer = std::thread(startLoop);
-		return;
 	}
-
-	m_isSniffing = false;
-	if (m_sniffer.joinable())
-		m_sniffer.join();
 }
 
-std::optional<Wifi::Frame> Radio::getPacket(const uint8_t key)
+void Radio::stop()
 {
-	std::lock_guard lock(m_mutex);
-
-	const auto it = m_packets.find(key);
-	if (it == m_packets.end())
-		return std::nullopt;
-
-	auto& queue = it->second;
-	if (!queue.empty())
+	m_isSniffing = false;
+	if (m_sniffer.joinable())
 	{
-		auto frame = queue.front();
-		queue.pop();
-		return frame;
+		m_sniffer.join();
+		Log::info("Radio", "receive thread stopped");
 	}
-
-	return std::nullopt;
 }
 
 void Radio::parsePackets(const u_char* packet, const size_t size)
@@ -144,13 +124,7 @@ void Radio::parsePackets(const u_char* packet, const size_t size)
 	else
 		key = frameKey(frame.type(), frame.subtype());
 
-	std::lock_guard lock(m_mutex);
-	auto& queue = m_packets[key];
-	if (queue.size() >= m_maxQueuedPackets)
-		queue.pop();
-
-	queue.push(std::move(frame));
-	m_cv.notify_all();
+	FrameDispatcher::getInstance().dispatchFrame(frame);
 }
 
 void Radio::sendPacket(const std::span<const uint8_t> frame) const
@@ -164,21 +138,10 @@ void Radio::sendPacket(const std::span<const uint8_t> frame) const
 		throw std::runtime_error("Cannot reach the specified network");
 }
 
-void Radio::emptyQueue(const uint8_t key)
-{
-	std::lock_guard lock(m_mutex);
-	const auto it = m_packets.find(key);
-	if (it == m_packets.end())
-		return;
-
-	auto& queue = it->second;
-	while (!queue.empty())
-		queue.pop();
-}
 
 std::optional<Wifi::MacAddress> Radio::getSender(const Wifi::Frame& frame) const
 {
-	if (frame.type() == Wifi::FrameType::Control || frame.receiver() != m_deviceMac)
+	if (frame.type() == Wifi::FrameType::Control)
 		return std::nullopt;
 
 	return frame.transmitter();
