@@ -11,6 +11,7 @@
 #pragma once
 
 #include "Protocols/Link/Arp.h"
+#include "Stack/Link/SecureWifiLink.h"
 
 #include <chrono>
 #include <condition_variable>
@@ -18,12 +19,13 @@
 #include <optional>
 #include <unordered_map>
 
-class SecureWifiLink;
 
 class ArpManager
 {
 public:
 	explicit ArpManager(SecureWifiLink& wifiLink);
+	// Registers an ARP receiver on the link in the ctor, removes it in the dtor
+	~ArpManager();
 
 	// Our IP (after DHCP): from now on we answer ARP requests for it. 0.0.0.0: no address, answer nothing.
 	void setStationIp(const Network::Ipv4Address& stationIp);
@@ -51,6 +53,7 @@ private:
 	static constexpr uint32_t MAX_REQUEST_ATTEMPTS = 3;                    // requests sent by resolveMac() before giving up
 
 	SecureWifiLink& m_wifiLink;
+	SecureWifiLink::ReceiverId m_packetReceiverId = 0; // our ARP receiver on the link
 	Network::Ipv4Address m_stationIp{};
 
 	mutable std::mutex m_cacheMutex;

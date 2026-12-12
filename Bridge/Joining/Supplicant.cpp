@@ -1,6 +1,6 @@
 // Created by yakov on 6/13/25.
 
-#include "Joining/ApJoiner.h"
+#include "Joining/Supplicant.h"
 
 #include <cstring>
 #include <format>
@@ -16,10 +16,10 @@
 
 namespace
 {
-	constexpr std::string_view LOG_COMPONENT = "ApJoiner";
+	constexpr std::string_view LOG_COMPONENT = "Supplicant";
 }
 
-ApJoiner::ApJoiner(SecureWifiLink& link, const Wifi::Bss& bss, const std::string& password) :
+Supplicant::Supplicant(SecureWifiLink& link, const Wifi::Bss& bss, const std::string& password) :
 	m_bssid(bss.bssid), m_stationMac(link.stationMac()), m_ssid(bss.ssid), m_password(password),
 	m_supportedRates(bss.supportedRates()), m_aid(0), m_securityType(0), m_groupSuite(0), m_akmSuite(0),
 	m_pairSuite(0), m_sNonce{}, m_eapolFrame{}, m_eapolSequence(0x100), m_state(None),
@@ -39,7 +39,7 @@ ApJoiner::ApJoiner(SecureWifiLink& link, const Wifi::Bss& bss, const std::string
 		});
 }
 
-ApJoiner::~ApJoiner()
+Supplicant::~Supplicant()
 {
 	// First: once these return, no receiver is running or will run again
 	m_link.unregisterPacketReceiver(Link::EtherType::Eapol, m_eapolReceiverId);
@@ -48,7 +48,7 @@ ApJoiner::~ApJoiner()
 	// TODO: deauth if we joined
 }
 
-void ApJoiner::connect()
+void Supplicant::connect()
 {
 	Log::info(LOG_COMPONENT, std::format("joining '{}' (BSSID {}) as {}", m_ssid, Wifi::macToString(m_bssid),
 		Wifi::macToString(m_stationMac)));
@@ -63,7 +63,7 @@ void ApJoiner::connect()
 	printRxStats();
 }
 
-void ApJoiner::printRxStats() const
+void Supplicant::printRxStats() const
 {
 	const auto [toUs, retries] = m_radio.getRxStats();
 	const uint64_t retryPercent = toUs > 0 ? 100 * retries / toUs : 0;
@@ -71,7 +71,7 @@ void ApJoiner::printRxStats() const
 		retryPercent, m_interfaceHandler.hasHardwareAck() ? "hardware" : "software"));
 }
 
-void ApJoiner::setSecurity(const Wifi::Bss& bss)
+void Supplicant::setSecurity(const Wifi::Bss& bss)
 {
 	using Flag = Wifi::Wpa::Flag;
 	using Akm = Wifi::Wpa::AkmSuite;
@@ -152,7 +152,7 @@ void ApJoiner::setSecurity(const Wifi::Bss& bss)
 /* WAIT FOR ONE ANSWER FROM THE AP  */
 /*----------------------------------*/
 
-bool ApJoiner::sendAndWait(const std::span<uint8_t> request, const ApState expectedState, const uint8_t attempts)
+bool Supplicant::sendAndWait(const std::span<uint8_t> request, const ApState expectedState, const uint8_t attempts)
 {
 	auto predicate = [this, expectedState]()
 	{
@@ -184,7 +184,7 @@ bool ApJoiner::sendAndWait(const std::span<uint8_t> request, const ApState expec
 	return false;
 }
 
-void ApJoiner::handleManagementFrame(const Wifi::Frame& frame)
+void Supplicant::handleManagementFrame(const Wifi::Frame& frame)
 {
 	if (frame.transmitter() != m_bssid)
 		return; // not our AP
@@ -213,7 +213,7 @@ void ApJoiner::handleManagementFrame(const Wifi::Frame& frame)
 	}
 }
 
-void ApJoiner::onAuth(const Wifi::Frame& frame)
+void Supplicant::onAuth(const Wifi::Frame& frame)
 {
 	const std::optional<Wifi::Auth> auth = Wifi::Auth::parse(frame);
 	if (!auth)
@@ -246,7 +246,7 @@ void ApJoiner::onAuth(const Wifi::Frame& frame)
 	m_stateCv.notify_all();
 }
 
-void ApJoiner::onAssocResponse(const Wifi::Frame& frame)
+void Supplicant::onAssocResponse(const Wifi::Frame& frame)
 {
 	const std::optional<Wifi::Assoc::Response> assoc = Wifi::Assoc::Response::parse(frame);
 	if (!assoc)
@@ -263,7 +263,7 @@ void ApJoiner::onAssocResponse(const Wifi::Frame& frame)
 	changeState((assoc->succeeded()) ? Associated : Failed);
 }
 
-void ApJoiner::onKickedOut(const Wifi::Frame& frame)
+void Supplicant::onKickedOut(const Wifi::Frame& frame)
 {
 	const char* kind = frame.is(Wifi::ManagementSubtype::Deauth) ? "Deauth" : "Disassoc";
 	if (const std::optional<Wifi::Auth::Deauth> deauth = Wifi::Auth::Deauth::parse(frame))
@@ -276,14 +276,14 @@ void ApJoiner::onKickedOut(const Wifi::Frame& frame)
 	//todo implement it more correctly
 }
 
-void ApJoiner::onAction(const Wifi::Frame& frame)
+void Supplicant::onAction(const Wifi::Frame& frame)
 {
 	// TODO: SA Query request: answer it (PMF)
 	// TODO: Block Ack request: refuse it
 	// TODO: ignore the other categories
 }
 
-void ApJoiner::onBeacon(const Wifi::Frame& frame)
+void Supplicant::onBeacon(const Wifi::Frame& frame)
 {
 	// todo: implement it, not relevant for now.
 	// TODO: while connected: note the AP is still there (beacon loss), watch for channel switch
@@ -293,7 +293,7 @@ void ApJoiner::onBeacon(const Wifi::Frame& frame)
 /* AUTHENTICATE TO THE NETWORK */
 /*-----------------------------*/
 
-void ApJoiner::authenticate()
+void Supplicant::authenticate()
 {
 	const Wifi::Auth authReq = Wifi::Auth::create(m_bssid, m_stationMac, m_bssid);
 	std::vector<uint8_t> request = authReq.build();
@@ -306,7 +306,7 @@ void ApJoiner::authenticate()
 /* ASSOCIATE TO THE NETWORK */
 /*--------------------------*/
 
-void ApJoiner::associate()
+void Supplicant::associate()
 {
 	Wifi::Assoc::Request assocReq = Wifi::Assoc::Request::create(m_bssid, m_stationMac, m_bssid, m_ssid, InterfaceHandler::getInterfaceChannel());
 
@@ -334,7 +334,7 @@ void ApJoiner::associate()
 /* PERFORM THE HANDSHAKE AND EXCHANGE KEYS */
 /*-----------------------------------------*/
 
-void ApJoiner::waitForHandshake()
+void Supplicant::waitForHandshake()
 {
 	// The AP resends M1 / M3 about once a second, a few times: this covers all its retries
 	constexpr auto HANDSHAKE_TIMEOUT = std::chrono::seconds(5);
@@ -357,7 +357,7 @@ void ApJoiner::waitForHandshake()
 		throw std::runtime_error("4-way handshake failed, or the AP disconnected us");
 }
 
-void ApJoiner::handleEapolPacket(Link::EtherType, const Wifi::MacAddress& senderMac, const std::span<const uint8_t> packet)
+void Supplicant::handleEapolPacket(Link::EtherType, const Wifi::MacAddress& senderMac, const std::span<const uint8_t> packet)
 {
 	using Wifi::Wpa;
 
@@ -438,7 +438,7 @@ void ApJoiner::handleEapolPacket(Link::EtherType, const Wifi::MacAddress& sender
 	}
 }
 
-void ApJoiner::handleM1(const Wifi::Wpa::EapolKey& m1)
+void Supplicant::handleM1(const Wifi::Wpa::EapolKey& m1)
 {
 	changeState(Handshake);
 
@@ -481,7 +481,7 @@ void ApJoiner::handleM1(const Wifi::Wpa::EapolKey& m1)
 	Log::info(LOG_COMPONENT, "EAPOL Message 2 sent");
 }
 
-void ApJoiner::handleM3(const Wifi::Wpa::EapolKey& m3)
+void Supplicant::handleM3(const Wifi::Wpa::EapolKey& m3)
 {
 	// TODO: ignore M3 before M1, check its MIC
 	// TODO: the AP resends M3 when our M4 got lost: answer it again
@@ -514,7 +514,7 @@ void ApJoiner::handleM3(const Wifi::Wpa::EapolKey& m3)
 	changeState(Joined);
 }
 
-bool ApJoiner::changeState(const ApState to)
+bool Supplicant::changeState(const ApState to)
 {
 	ApState from;
 	{
@@ -533,7 +533,7 @@ bool ApJoiner::changeState(const ApState to)
 	return true;
 }
 
-void ApJoiner::finishJoin()
+void Supplicant::finishJoin()
 {
 	std::unique_lock lock(m_stateMutex);
 	if (m_stateCv.wait_for(lock, std::chrono::milliseconds(MAX_WAITING_TIME)) == std::cv_status::timeout)
@@ -546,7 +546,7 @@ void ApJoiner::finishJoin()
 		throw std::runtime_error("make you msg claude");
 }
 
-SessionKeys ApJoiner::sessionKeys() const
+SessionKeys Supplicant::sessionKeys() const
 {
 	SessionKeys keys;
 	if (m_securityType == NONE_SECURITY)

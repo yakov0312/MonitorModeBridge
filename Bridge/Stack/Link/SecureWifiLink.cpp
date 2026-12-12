@@ -4,6 +4,7 @@
 
 #include "Core/Log.h"
 #include "Radio/Radio.h"
+#include "Stack/Link/FrameDispatcher.h"
 #include "Wifi/Core/MacHeaderView.h"
 #include "Wifi/Security/Ccmp.h"
 #include "Wifi/Data/Data.h"
@@ -19,6 +20,15 @@ SecureWifiLink::SecureWifiLink(Radio& radio, const Wifi::MacAddress& accessPoint
 {
 	Log::info(LOG_COMPONENT, std::format("link {} <-> AP {}", Wifi::macToString(m_stationMac),
 		Wifi::macToString(m_accessPointMac)));
+
+	// Last: once registered, the receive thread can route frames to this link
+	FrameDispatcher::getInstance().registerLink({m_accessPointMac, m_stationMac}, *this);
+}
+
+SecureWifiLink::~SecureWifiLink()
+{
+	// First: once this returns, no frame is dispatched to this link anymore
+	FrameDispatcher::getInstance().unregisterLink({m_accessPointMac, m_stationMac});
 }
 
 void SecureWifiLink::setKeys(const SessionKeys& keys)

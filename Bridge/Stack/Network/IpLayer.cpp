@@ -12,6 +12,16 @@
 
 IpLayer::IpLayer(SecureWifiLink& wifiLink, ArpManager& arpManager) : m_wifiLink(wifiLink), m_arpManager(arpManager)
 {
+	m_packetReceiverId = m_wifiLink.registerPacketReceiver(Link::EtherType::Ipv4,
+		[this](Link::EtherType, const Wifi::MacAddress& senderMac, const std::span<const uint8_t> packet)
+		{
+			handleIpv4Packet(packet, senderMac);
+		});
+}
+
+IpLayer::~IpLayer()
+{
+	m_wifiLink.unregisterPacketReceiver(Link::EtherType::Ipv4, m_packetReceiverId);
 }
 
 void IpLayer::setConfig(const std::optional<IpConfig>& config)

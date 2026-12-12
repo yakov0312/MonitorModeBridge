@@ -6,6 +6,16 @@
 
 UdpLayer::UdpLayer(IpLayer& ipLayer) : m_ipLayer(ipLayer)
 {
+	m_protocolReceiverId = m_ipLayer.registerProtocolReceiver(Network::IpProtocol::Udp,
+		[this](const Network::Ipv4& ipv4Packet, const Wifi::MacAddress& senderMac)
+		{
+			handleUdpPacket(ipv4Packet, senderMac);
+		});
+}
+
+UdpLayer::~UdpLayer()
+{
+	m_ipLayer.unregisterProtocolReceiver(Network::IpProtocol::Udp, m_protocolReceiverId);
 }
 
 void UdpLayer::handleUdpPacket(const Network::Ipv4& ipv4Packet, const Wifi::MacAddress& senderMac)

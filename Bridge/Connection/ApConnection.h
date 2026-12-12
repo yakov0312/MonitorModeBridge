@@ -2,14 +2,13 @@
 
 #pragma once
 
-#include "Joining/ApJoiner.h"
+#include "Joining/Supplicant.h"
 #include "Stack/Link/ArpManager.h"
 #include "Stack/Application/DhcpManager.h"
 #include "Stack/Network/IpLayer.h"
 #include "Stack/Link/SecureWifiLink.h"
 #include "Wifi/Core/Common.h"
 #include "Radio/Radio.h"
-#include "Stack/Link/FrameDispatcher.h"
 #include "Stack/Transport/UdpLayer.h"
 
 class ApConnection
@@ -26,7 +25,7 @@ private:
     // Built in this order: each layer only uses the ones above it in this list
     Wifi::Bss m_networkBss;
     SecureWifiLink m_wifiLink;
-    ApJoiner m_apJoiner;
+    Supplicant m_supplicant;
     ArpManager m_arpManager;
     IpLayer m_ipLayer;
     UdpLayer m_udpLayer;
@@ -37,6 +36,4 @@ private:
     std::string m_ssid;
     std::string m_password;
     Wifi::MacAddress m_mac;
-	ConnectionId m_connectionId;
-
 };

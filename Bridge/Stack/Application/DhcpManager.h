@@ -9,6 +9,7 @@
 
 #include "Protocols/Application/Dhcp.h"
 #include "Protocols/Transport/Udp.h"
+#include "Stack/Transport/UdpLayer.h"
 
 #include <chrono>
 #include <condition_variable>
@@ -17,7 +18,6 @@
 #include <optional>
 #include <vector>
 
-class UdpLayer;
 
 class DhcpManager
 {
@@ -52,6 +52,8 @@ public:
 
 	// stationMac: the MAC we ask an address for (the DHCP "client hardware address")
 	DhcpManager(UdpLayer& udpLayer, const Wifi::MacAddress& stationMac);
+	// Registers a receiver for the DHCP client port on UdpLayer in the ctor, removes it in the dtor
+	~DhcpManager();
 
 	// Set once, before anything is received or requested (not thread safe)
 	void setLeaseChangedCallback(LeaseChangedCallback leaseChangedCallback);
@@ -83,6 +85,7 @@ private:
 	static Lease leaseFromAck(const Application::Dhcp& ack);
 
 	UdpLayer& m_udpLayer;
+	UdpLayer::ReceiverId m_portReceiverId = 0; // our receiver for the DHCP client port on UdpLayer
 	const Wifi::MacAddress m_stationMac;
 	LeaseChangedCallback m_leaseChangedCallback;
 

@@ -1,13 +1,13 @@
 // Log: one line per event, safe from any thread, lines never mix:
 //
-//   14:02:11.532 INFO  rx   [ApJoiner] state Associated -> Handshake
+//   14:02:11.532 INFO  rx   [Supplicant] state Associated -> Handshake
 //   time         level thread component message
 //
 // The thread column shows names set with setThreadName ("rx" = Radio's
 // receive thread), so callbacks and the code waiting for them are easy to tell apart.
 //
 // Build the message with std::format at the call site:
-//   Log::info("ApJoiner", std::format("Auth refused, status {}", status));
+//   Log::info("Supplicant", std::format("Auth refused, status {}", status));
 //
 // Info shows the flow (states, steps, results). Debug adds every frame decision
 // (ignored, replayed, dropped). Start with MMB_LOG_LEVEL=debug in the environment

@@ -28,9 +28,7 @@ pkg_check_modules(LIBPCAP REQUIRED IMPORTED_TARGET libpcap)
 # ---------------------------------------------------------------------------
 # Bundled dependencies (Libs/): OpenSSL headers + shared libs
 # ---------------------------------------------------------------------------
-add_library(libcrypto SHARED IMPORTED
-        Bridge/rename/ApConnection.cpp
-        Bridge/rename/ApConnection.h)
+add_library(libcrypto SHARED IMPORTED)
 set_target_properties(libcrypto PROPERTIES
         IMPORTED_LOCATION "${CMAKE_SOURCE_DIR}/Libs/libcrypto.so"
         INTERFACE_INCLUDE_DIRECTORIES "${CMAKE_SOURCE_DIR}/Libs"

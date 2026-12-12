@@ -10,6 +10,7 @@
 
 #include "Protocols/Network/Ipv4.h"
 #include "Protocols/Transport/Udp.h"
+#include "Stack/Network/IpLayer.h"
 #include "Wifi/Core/Common.h"
 
 #include <functional>
@@ -17,8 +18,6 @@
 #include <span>
 #include <unordered_map>
 #include <vector>
-
-class IpLayer;
 
 class UdpLayer
 {
@@ -30,6 +29,8 @@ public:
 	using ReceiverId = uint32_t;
 
 	explicit UdpLayer(IpLayer& ipLayer);
+	// Registers a UDP receiver on IpLayer in the ctor, removes it in the dtor
+	~UdpLayer();
 
 	// Receiving: every IPv4 packet carrying UDP (register this with IpLayer for IpProtocol::Udp).
 	// Runs on the receive thread: never waits.
@@ -55,6 +56,7 @@ private:
 	};
 
 	IpLayer& m_ipLayer;
+	IpLayer::ReceiverId m_protocolReceiverId = 0; // our UDP receiver on IpLayer
 
 	// shared: delivering (receive thread), exclusive: register / unregister
 	std::shared_mutex m_receiversMutex;

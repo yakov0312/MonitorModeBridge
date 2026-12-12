@@ -16,6 +16,16 @@ namespace
 DhcpManager::DhcpManager(UdpLayer& udpLayer, const Wifi::MacAddress& stationMac) :
 	m_udpLayer(udpLayer), m_stationMac(stationMac)
 {
+	m_portReceiverId = m_udpLayer.registerPortReceiver(Application::Dhcp::CLIENT_PORT,
+		[this](const Transport::Udp& udpDatagram, const Network::Ipv4&, const Wifi::MacAddress&)
+		{
+			handleDhcpReply(udpDatagram);
+		});
+}
+
+DhcpManager::~DhcpManager()
+{
+	m_udpLayer.unregisterPortReceiver(Application::Dhcp::CLIENT_PORT, m_portReceiverId);
 }
 
 void DhcpManager::setLeaseChangedCallback(LeaseChangedCallback leaseChangedCallback)

@@ -1,4 +1,4 @@
-// The keys a connection uses after the 4-way handshake: ApJoiner hands them
+// The keys a connection uses after the 4-way handshake: Supplicant hands them
 // out, SecureWifiLink encrypts and decrypts with them.
 
 #pragma once

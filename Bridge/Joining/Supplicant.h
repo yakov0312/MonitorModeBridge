@@ -1,6 +1,6 @@
 // Created by yakov on 6/13/25.
 //
-// ApJoiner: joins one AP that NetworkResolver already found:
+// Supplicant: joins one AP that NetworkResolver already found:
 // Authentication -> Association -> 4-way handshake.
 //
 // Gets its frames from the connection's SecureWifiLink, never from Radio:
@@ -62,16 +62,16 @@ constexpr const char* stateName(const ApState state)
 	return "Unknown";
 }
 
-class ApJoiner
+class Supplicant
 {
 public:
 	// bss: the AP from NetworkResolver. The radio must already be on its channel.
-	ApJoiner(SecureWifiLink& link, const Wifi::Bss& bss, const std::string& password);
-	~ApJoiner();
+	Supplicant(SecureWifiLink& link, const Wifi::Bss& bss, const std::string& password);
+	~Supplicant();
 
 	// The receivers hold this
-	ApJoiner(const ApJoiner&) = delete;
-	ApJoiner& operator=(const ApJoiner&) = delete;
+	Supplicant(const Supplicant&) = delete;
+	Supplicant& operator=(const Supplicant&) = delete;
 
 	// Blocks until joined. Throws when the AP refuses, doesn't answer, or kicks us out.
 	void connect();

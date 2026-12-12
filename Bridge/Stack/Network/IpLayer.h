@@ -11,6 +11,7 @@
 #pragma once
 
 #include "Protocols/Network/Ipv4.h"
+#include "Stack/Link/SecureWifiLink.h"
 #include "Wifi/Core/Common.h"
 
 #include <atomic>
@@ -22,7 +23,6 @@
 #include <unordered_map>
 #include <vector>
 
-class SecureWifiLink;
 class ArpManager;
 
 // Our IPv4 settings on this network (from DHCP, or set by hand for a static IP)
@@ -42,6 +42,8 @@ public:
 	using ReceiverId = uint32_t;
 
 	IpLayer(SecureWifiLink& wifiLink, ArpManager& arpManager);
+	// Registers an IPv4 receiver on the link in the ctor, removes it in the dtor
+	~IpLayer();
 
 	// Our settings. nullopt: no address (before DHCP, or the lease was lost).
 	void setConfig(const std::optional<IpConfig>& config);
@@ -92,6 +94,7 @@ private:
 	void sendIpv4To(Network::Ipv4 ipv4Packet, const Wifi::MacAddress& destinationMac);
 
 	SecureWifiLink& m_wifiLink;
+	SecureWifiLink::ReceiverId m_packetReceiverId = 0; // our IPv4 receiver on the link
 	ArpManager& m_arpManager;
 
 	mutable std::mutex m_configMutex;

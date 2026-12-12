@@ -39,6 +39,8 @@ public:
 	using ReceiverId = uint32_t;
 
 	SecureWifiLink(Radio& radio, const Wifi::MacAddress& accessPointMac, const Wifi::MacAddress& stationMac);
+	// Registers with / unregisters from FrameDispatcher, which only keeps a pointer: it must not outlive this
+	~SecureWifiLink();
 
 	void setKeys(const SessionKeys& keys);
 

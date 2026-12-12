@@ -4,6 +4,16 @@
 
 ArpManager::ArpManager(SecureWifiLink& wifiLink) : m_wifiLink(wifiLink)
 {
+	m_packetReceiverId = m_wifiLink.registerPacketReceiver(Link::EtherType::Arp,
+		[this](Link::EtherType, const Wifi::MacAddress&, const std::span<const uint8_t> packet)
+		{
+			handleArpPacket(packet);
+		});
+}
+
+ArpManager::~ArpManager()
+{
+	m_wifiLink.unregisterPacketReceiver(Link::EtherType::Arp, m_packetReceiverId);
 }
 
 void ArpManager::setStationIp(const Network::Ipv4Address& stationIp)
