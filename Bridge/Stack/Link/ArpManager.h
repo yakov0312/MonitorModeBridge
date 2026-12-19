@@ -13,6 +13,7 @@
 #include "Protocols/Link/Arp.h"
 #include "Stack/Link/SecureWifiLink.h"
 
+#include <atomic>
 #include <chrono>
 #include <condition_variable>
 #include <mutex>
@@ -41,6 +42,8 @@ public:
 	// Gratuitous ARP: tell everyone "our IP is at our MAC" (after DHCP)
 	void announceStationIp() const;
 
+	void setListenOnly(bool listenOnly);
+
 private:
 	struct CachedMac
 	{
@@ -59,4 +62,6 @@ private:
 	mutable std::mutex m_cacheMutex;
 	std::condition_variable m_macLearned; // resolveMac() waits here for replies
 	std::unordered_map<uint32_t, CachedMac> m_macByIp; // key: Network::toUint32(ip)
+
+	std::atomic<bool> m_listenOnly = false;
 };

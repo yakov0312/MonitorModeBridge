@@ -11,6 +11,7 @@
 #include "Protocols/Transport/Udp.h"
 #include "Stack/Transport/UdpLayer.h"
 
+#include <atomic>
 #include <chrono>
 #include <condition_variable>
 #include <functional>
@@ -74,6 +75,8 @@ public:
 	[[nodiscard]] State currentState() const;
 	[[nodiscard]] std::optional<Lease> currentLease() const;
 
+	void setListenOnly(bool listenOnly);
+
 private:
 	void sendDiscover() const;
 	void sendRequest(const Network::Ipv4Address& requestedIp, const Network::Ipv4Address& dhcpServerIp) const;
@@ -95,4 +98,6 @@ private:
 	uint32_t m_transactionId = 0; // new random value per exchange, replies must carry it
 	std::optional<Application::Dhcp> m_receivedOffer;
 	std::optional<Lease> m_currentLease;
+
+	std::atomic<bool> m_listenOnly = false;
 };

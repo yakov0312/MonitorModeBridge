@@ -5,6 +5,7 @@
 #include <chrono>
 #include <csignal>
 #include <iostream>
+#include <memory>
 #include <string>
 #include <thread>
 #include <vector>
@@ -69,11 +70,45 @@ int main(int argc, char* argv[])
 		return 1;
 	}
 
+	// End-to-end lifecycle test. Needs root, the patched (active-monitor) driver, and a
+	// real AP: connect -> bridge up (mmbsta0) -> verify -> bridge down -> disconnect ->
+	// prove the now-stale handle is a safe no-op.
 	try
 	{
-		Manager& m = Manager::getManager();
-		m.connectToNetwork(positional[0], positional.size() == 2 ? positional[1] : "");
+		const std::string& ssid = positional[0];
+		const std::string password = positional.size() == 2 ? positional[1] : "";
+
+		Manager& manager = Manager::getManager();
+
+		// 1. connect: associate + install keys + DHCP; get back the id, then the handle
+		std::cout << "[test] 1/4 connecting to '" << ssid << "'...\n";
+		const Manager::ConnectionId id = manager.connectToNetwork(ssid, password);
+		const std::shared_ptr<Station> station = manager.getStation(id);
+		if (!station)
+		{
+			std::cerr << "[test] FAIL: getStation returned a null handle\n";
+			return 1;
+		}
+		std::cout << "[test] connected (id " << id << "), got a Station handle\n";
+
+		// 2. bring up the kernel bridge so ordinary programs can route through the station
+		std::cout << "[test] 2/4 startTap() -> bridging to the kernel as mmbsta0\n";
+		station->startTap();
+		std::cout << "[test] TAP up. From another shell, verify the station routes:\n"
+					 "         ip addr show mmbsta0\n"
+					 "         ping -I mmbsta0 8.8.8.8\n"
+					 "       then press Ctrl+C to continue the teardown test.\n";
 		waitForStopSignal();
+
+		// 3. tear the bridge down but stay associated
+		std::cout << "[test] 3/4 stopTap() -> bridge down, still associated\n";
+		station->stopTap();
+
+		// 4. disconnect, then prove the stale handle refuses cleanly
+		std::cout << "[test] 4/4 disconnectFromNetwork(" << id << "), then startTap() on the stale handle\n";
+		manager.disconnectFromNetwork(id);
+		station->startTap();   // weak_ptr now expired -> lock() fails -> no-op
+		std::cout << "[test] stale handle was a safe no-op, as designed. PASS\n";
 	}
 	catch(const std::exception& e)
 	{

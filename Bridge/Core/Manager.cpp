@@ -4,18 +4,48 @@
 
 #include <random>
 
-#include "../Constants/WifiDefenitions.h"
-
 Manager& Manager::getManager()
 {
 	static Manager instance;
 	return instance;
 }
 
-void Manager::connectToNetwork(const std::string& ssid, const std::string& password)
+Manager::ConnectionId Manager::connectToNetwork(const std::string& ssid, const std::string& password)
 {
 	Wifi::MacAddress mac = createMacAddress();
-	m_connections.insert({mac, std::make_unique<ApConnection>(mac, ssid, password)});
+	while (m_usedMacs.contains(mac))
+		mac = createMacAddress();
+
+	auto apConnection = std::make_shared<ApConnection>(mac, ssid, password);
+	const auto station = std::make_shared<Station>(apConnection);
+
+	Connection connection{apConnection, station, mac};
+	ConnectionId connectionId = m_connectionIdCounter++;
+	m_connections.insert({connectionId, connection});
+	m_usedMacs.insert(mac);
+
+	return connectionId;
+}
+
+void Manager::disconnectFromNetwork(const ConnectionId connectionId)
+{
+	const auto it = m_connections.find(connectionId);
+	if (it == m_connections.end())
+		return;
+
+	const Wifi::MacAddress mac = it->second.mac;
+
+	m_connections.erase(it);
+	m_usedMacs.erase(mac);
+}
+
+std::shared_ptr<Station> Manager::getStation(const ConnectionId id)
+{
+	const auto it = m_connections.find(id);
+	if (it == m_connections.end())
+		return nullptr;
+	
+	return it->second.station;
 }
 
 Manager::Manager() : m_network(InterfaceHandler::getInstance())

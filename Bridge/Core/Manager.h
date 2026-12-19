@@ -4,20 +4,34 @@
 
 #include <memory>
 #include <unordered_map>
+#include <unordered_set>
 
 #include "Interface/InterfaceHandler.h"
 #include "Connection/ApConnection.h"
+#include "Connection/Station.h"
 #include "Stack/Link/FrameDispatcher.h"
+
+struct Connection
+{
+	std::shared_ptr<ApConnection> connection;
+	std::shared_ptr<Station> station;
+	Wifi::MacAddress mac;
+};
 
 class Manager
 {
 public:
+	using ConnectionId = uint64_t;
+
 	Manager(Manager const&) = delete;
 	Manager& operator=(Manager const&) = delete;
 
 	static Manager& getManager();
 
-	void connectToNetwork(const std::string& ssid, const std::string& password);
+	ConnectionId connectToNetwork(const std::string& ssid, const std::string& password);
+	void disconnectFromNetwork(ConnectionId connectionId);
+
+	std::shared_ptr<Station> getStation(ConnectionId id);   // lock map once, hand back the handle
 
 private:
 	Manager();
@@ -26,5 +40,8 @@ private:
 
 	InterfaceHandler& m_network;
 
-	std::unordered_map<Wifi::MacAddress, std::unique_ptr<ApConnection>, Wifi::MacAddressHash> m_connections;
+	ConnectionId m_connectionIdCounter = 0;
+	std::unordered_map<ConnectionId, Connection> m_connections;
+
+	std::unordered_set<Wifi::MacAddress, Wifi::MacAddressHash> m_usedMacs;
 };

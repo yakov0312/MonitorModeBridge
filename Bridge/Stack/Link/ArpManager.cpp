@@ -36,7 +36,7 @@ void ArpManager::handleArpPacket(const std::span<const uint8_t> arpPacket)
 	m_macLearned.notify_all();
 
 	lock.lock();
-	if (arp->isRequest() && m_stationIp != Network::ANY_ADDRESS && arp->targetIp == m_stationIp)
+	if (!m_listenOnly && arp->isRequest() && m_stationIp != Network::ANY_ADDRESS && arp->targetIp == m_stationIp)
 	{
 		const auto reply = arp->reply(m_wifiLink.stationMac());
 
@@ -64,6 +64,8 @@ std::optional<Wifi::MacAddress> ArpManager::resolveMac(const Network::Ipv4Addres
 	if (mac)
 		return mac;
 
+	if (m_listenOnly) // Not allowed to send arp packets.
+		return std::nullopt;
 
 	Link::Arp request;
 
@@ -107,6 +109,8 @@ std::optional<Wifi::MacAddress> ArpManager::resolveMac(const Network::Ipv4Addres
 
 void ArpManager::announceStationIp() const
 {
+	if (m_listenOnly) // Not allowed to send packets
+		return;
 
 	Link::Arp announce;
 
@@ -116,4 +120,9 @@ void ArpManager::announceStationIp() const
 	}
 
 	m_wifiLink.sendPacket(Link::EtherType::Arp, Wifi::BROADCAST, announce.build());
+}
+
+void ArpManager::setListenOnly(const bool listenOnly)
+{
+	m_listenOnly = listenOnly;
 }

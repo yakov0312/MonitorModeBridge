@@ -40,6 +40,10 @@ public:
 	// to NetworkManager. Safe to call more than once.
 	static void setInterfaceToManaged();
 
+	// Run a command (argv form) with stdout/stderr silenced; true on exit 0.
+	// Used for nmcli, which NetworkManager has no netlink API for.
+	static bool runCommand(const std::vector<std::string>& args);
+
 	// Getters
 	[[nodiscard]] Wifi::MacAddress getInterfaceMac() const;
 	[[nodiscard]] std::string getInterfaceName() const;
@@ -71,7 +75,6 @@ private:
 	[[nodiscard]] bool sendAndWait(nl_msg* msg) const;
 
 	static bool isMonitorMode(const std::string& iface);
-	static bool runCommand(const std::vector<std::string>& args);
 	static void handleSignal(int sig);
 
 	struct nl80211_ctx

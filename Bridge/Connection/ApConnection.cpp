@@ -20,6 +20,7 @@ ApConnection::ApConnection(const Wifi::MacAddress& mac, const std::string& ssid,
     m_ipLayer(m_wifiLink, m_arpManager),
     m_udpLayer(m_ipLayer),
     m_dhcpManager(m_udpLayer, mac), // initialize dhcp manager(does not request an ip)
+    m_tapDevice(m_wifiLink), // initialize the tap device(does not create the device)
     m_radio(Radio::getInstance()),
     m_ssid(ssid), m_password(password), m_mac(mac)
 {
@@ -69,5 +70,37 @@ void ApConnection::stop()
     // The layers tear their own wiring down in their destructors (reverse construction order:
     // DHCP, UDP, IP, ARP, supplicant, link), so there is nothing to unregister here.
     Log::info(LOG_COMPONENT, std::format("stopping the connection to '{}'", m_ssid));
+}
+
+void ApConnection::enableTap()
+{
+    if (m_tapEnabled) // already bridged to the kernel
+        return;
+
+    m_tapDevice.createDevice();
+
+    const std::optional<DhcpManager::Lease> lease = m_dhcpManager.currentLease();
+    if (lease)
+        m_tapDevice.setDeviceIp(*lease);
+
+    m_tapDevice.bringDeviceUp();
+
+    //m_dhcpManager.setListenOnly(true); repush the lease when renewed using the callback.
+    m_arpManager.setListenOnly(true);
+
+    m_tapEnabled = true;
+}
+
+void ApConnection::disableTap()
+{
+    if (!m_tapEnabled)
+        return;
+
+    //m_dhcpManager.setListenOnly(false);
+    m_arpManager.setListenOnly(false);
+
+    m_tapDevice.bringDeviceDown();
+
+    m_tapEnabled = false;
 }
 

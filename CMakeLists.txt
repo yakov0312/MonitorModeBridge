@@ -28,7 +28,11 @@ pkg_check_modules(LIBPCAP REQUIRED IMPORTED_TARGET libpcap)
 # ---------------------------------------------------------------------------
 # Bundled dependencies (Libs/): OpenSSL headers + shared libs
 # ---------------------------------------------------------------------------
-add_library(libcrypto SHARED IMPORTED)
+add_library(libcrypto SHARED IMPORTED
+        Bridge/Drivers/TAP/Tap.cpp
+        Bridge/Drivers/TAP/Tap.h
+        Bridge/Drivers/TUN/Tun.cpp
+        Bridge/Drivers/TUN/Tun.h)
 set_target_properties(libcrypto PROPERTIES
         IMPORTED_LOCATION "${CMAKE_SOURCE_DIR}/Libs/libcrypto.so"
         INTERFACE_INCLUDE_DIRECTORIES "${CMAKE_SOURCE_DIR}/Libs"

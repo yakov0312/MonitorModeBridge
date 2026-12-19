@@ -35,6 +35,9 @@ void DhcpManager::setLeaseChangedCallback(LeaseChangedCallback leaseChangedCallb
 
 std::optional<DhcpManager::Lease> DhcpManager::requestAddress(const std::chrono::milliseconds timeout)
 {
+	if (m_listenOnly) // Not allowed to send packets
+		return std::nullopt;
+
 	using Clock = std::chrono::steady_clock;
 	constexpr std::chrono::seconds FIRST_RETRY_INTERVAL{2};
 	constexpr std::chrono::seconds MAX_RETRY_INTERVAL{16};
@@ -170,6 +173,9 @@ void DhcpManager::handleDhcpReply(const Transport::Udp& udpDatagram)
 
 void DhcpManager::renewLeaseIfNeeded()
 {
+	if (m_listenOnly) // Not allowed to send packets
+		return;
+
 	Application::Dhcp renewRequest;
 	Network::Ipv4Address destinationIp;
 	bool leaseExpired = false;
@@ -231,6 +237,9 @@ void DhcpManager::renewLeaseIfNeeded()
 
 void DhcpManager::releaseAddress()
 {
+	if (m_listenOnly) // Not allowed to send packets, so we hold on to the lease for now to release it later.
+		return;
+
 	Application::Dhcp release;
 	Lease releasedLease;
 	{
@@ -266,6 +275,11 @@ std::optional<DhcpManager::Lease> DhcpManager::currentLease() const
 {
 	std::lock_guard lock(m_stateMutex);
 	return m_currentLease;
+}
+
+void DhcpManager::setListenOnly(const bool listenOnly)
+{
+	m_listenOnly = listenOnly;
 }
 
 void DhcpManager::sendDiscover() const
