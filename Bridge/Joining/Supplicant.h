@@ -24,7 +24,7 @@
 #include <Constants/WifiDefenitions.h>
 #include <Encryption/CryptoManager.h>
 #include <Encryption/SessionKeys.h>
-#include <Interface/InterfaceHandler.h>
+#include <Interface/WifiDevice.h>
 #include <Radio/Radio.h>
 
 #include <condition_variable>
@@ -147,7 +147,7 @@ private:
 	SecureWifiLink& m_link;
 	SecureWifiLink::ReceiverId m_eapolReceiverId;
 
-	InterfaceHandler& m_interfaceHandler;
+	WifiDevice& m_interfaceHandler;
 	Radio& m_radio;
 	CryptoManager m_cryptoManager;
 };

@@ -1,6 +1,5 @@
-#include "InterfaceHandler.h"
+#include "WifiDevice.h"
 #include "Core/Log.h"
-#include "pcap.h"
 
 #include <atomic>
 #include <csignal>
@@ -9,13 +8,10 @@
 #include <filesystem>
 #include <fstream>
 #include <format>
-#include <iostream>
 
 #include <fcntl.h>
-#include <ifaddrs.h>
 #include <spawn.h>
 #include <unistd.h>
-#include <linux/filter.h>
 #include <linux/if_ether.h>
 #include <linux/if_packet.h>
 #include <sys/socket.h>
@@ -34,49 +30,51 @@ extern char** environ;
 
 constexpr int ARPHRD_RADIOTAP_TYPE = 803; // ARPHRD_IEEE80211_RADIOTAP
 
-uint16_t InterfaceHandler::m_channel = 0;
-std::string InterfaceHandler::s_requestedInterface;
+std::string WifiDevice::s_requestedInterface;
 
 // The live instance, for cleanup from atexit/signal handlers
-static InterfaceHandler* s_active = nullptr;
+static WifiDevice* s_active = nullptr;
 static std::atomic<bool> s_restored{false};
 
 // Created on first use, so loading the library does not touch the card and
 // setup errors reach the caller instead of terminating during static init.
-void InterfaceHandler::useInterface(const std::string& name)
+void WifiDevice::useInterface(const std::string& name)
 {
 	s_requestedInterface = name;
 }
 
-InterfaceHandler& InterfaceHandler::getInstance()
+WifiDevice& WifiDevice::getInstance()
 {
-	static InterfaceHandler instance;
+	static WifiDevice instance;
 	return instance;
 }
 
-// Main initialization flow
-InterfaceHandler::InterfaceHandler() :
-	m_socket(-1), m_interfaceMac{}, m_interfaceIndex(0), m_hardwareAck(false), m_managedIndex(0), m_wiphy(0)
+WifiDevice::WifiDevice() :
+	m_socket(-1), m_channel(0), m_primaryIndex(0), m_hardwareAck(false), m_primaryOwned(false),
+	m_primaryReusable(false), m_primaryFree(true), m_restoreManaged(false), m_managedIndex(0), m_wiphy(0)
 {
-	// Initialize nl80211 communication with kernel Wi-Fi subsystem
 	initNL();
+	setupSession();
+}
 
-	// --iface: work on the given interface and leave it as it is on exit
-	if (!s_requestedInterface.empty())
-	{
-		useInterfaceInPlace();
-		initializeInterface();
-		if (!setInterfaceChannel(1))
-			throw std::runtime_error("Failed to set channel 1 on interface " + m_interfaceName);
-		//setFilters();
-		return;
-	}
+WifiDevice::~WifiDevice()
+{
+	closeSocket();
+	setInterfaceToManaged();
+	s_active = nullptr;
 
-	// Detect the card's managed interface (e.g. wlan0)
-	findWirelessInterface();
+	if (m_nl.genericSock)
+		nl_socket_free(m_nl.genericSock);
+	if (m_nl.rtSock)
+		nl_socket_free(m_nl.rtSock);
+}
 
-	// Ensure safe cleanup on exit or crash signals. Registered before we
-	// change anything, so a failure half way still gives the card back.
+// One-time card setup. The sniffer interface must exist here (not lazily on the
+// first station) because discovery/Radio start sniffing before anyone connects.
+void WifiDevice::setupSession()
+{
+	// Register cleanup before we change anything, so a half-way failure or a
+	// crash still gives the card back.
 	s_active = this;
 	s_restored = false;
 	static bool handlersInstalled = false;
@@ -90,18 +88,24 @@ InterfaceHandler::InterfaceHandler() :
 		handlersInstalled = true;
 	}
 
+	// --iface: adopt the given interface and leave it as it is on exit.
+	if (!s_requestedInterface.empty())
+	{
+		useInterfaceInPlace();
+		openSocket();
+		if (!requestChannel(1))
+			throw std::runtime_error("Failed to set channel 1 on interface " + m_primaryName);
+		return;
+	}
+
+	findWirelessInterface();
+
 	try
 	{
-		createMonitorInterface();
-
-		// Open raw socket and retrieve interface MAC
-		initializeInterface();
-
-		if (!setInterfaceChannel(1))
-			throw std::runtime_error("Failed to set channel 1 on interface " + m_interfaceName);
-
-		// Attach packet filtering rules (BPF)
-		//setFilters();
+		createPrimaryInterface();
+		openSocket();
+		if (!requestChannel(1))
+			throw std::runtime_error("Failed to set channel 1 on interface " + m_primaryName);
 	}
 	catch (...)
 	{
@@ -110,24 +114,11 @@ InterfaceHandler::InterfaceHandler() :
 	}
 }
 
-InterfaceHandler::~InterfaceHandler()
-{
-	closeSocket();
-	setInterfaceToManaged();
-	s_active = nullptr;
-
-	if (m_nl.genericSock)
-		nl_socket_free(m_nl.genericSock);
-	if (m_nl.rtSock)
-		nl_socket_free(m_nl.rtSock);
-}
-
-// Initialize Netlink communication with kernel (nl80211)
-void InterfaceHandler::initNL()
+// Initialize Netlink communication with kernel (route + nl80211)
+void WifiDevice::initNL()
 {
 	Log::info("Interface", "initializing Netlink communication with the kernel");
 
-	// Route socket
 	m_nl.rtSock = nl_socket_alloc();
 	if (!m_nl.rtSock)
 		throw std::runtime_error("Failed to open netlink socket (nl_socket_alloc). Possible cause: memory pressure or "
@@ -136,7 +127,6 @@ void InterfaceHandler::initNL()
 	if (nl_connect(m_nl.rtSock, NETLINK_ROUTE))
 		throw std::runtime_error("Failed to connect to route Netlink (nl_connect).");
 
-	// Generic socket
 	m_nl.genericSock = nl_socket_alloc();
 	if (!m_nl.genericSock)
 		throw std::runtime_error("Failed to allocate Netlink socket (nl_socket_alloc). Possible cause: memory pressure "
@@ -153,7 +143,7 @@ void InterfaceHandler::initNL()
 }
 
 // Locate the card's managed interface (skips monitor interfaces, ours included)
-void InterfaceHandler::findWirelessInterface()
+void WifiDevice::findWirelessInterface()
 {
 	Log::info("Interface", "locating the wireless interface");
 
@@ -184,13 +174,12 @@ void InterfaceHandler::findWirelessInterface()
 }
 
 /*
- * Create our own monitor interface (mmb0) next to the managed one:
- *   type monitor, flags active control otherbss
- * "active" makes the card ACK frames sent to the interface's MAC in hardware.
- * Drivers without active monitor support get a plain monitor interface and
- * the bridge falls back to sending ACKs itself.
+ * Create the primary monitor interface (mmb0) next to the managed one:
+ *   type monitor, flags [active] control otherbss
+ * "active" makes the card ACK frames to the interface's MAC in hardware. This is
+ * the sniffer the socket binds to, and the first reusable station slot.
  */
-void InterfaceHandler::createMonitorInterface()
+void WifiDevice::createPrimaryInterface()
 {
 	Log::info("Interface", std::format("creating monitor interface {}", MONITOR_INTERFACE));
 
@@ -204,8 +193,8 @@ void InterfaceHandler::createMonitorInterface()
 	if (!setInterfaceState(m_managedIndex, false))
 		throw std::runtime_error("Failed to bring interface DOWN: " + m_managedName);
 
-	m_hardwareAck = newMonitorInterface(true);
-	if (!m_hardwareAck && !newMonitorInterface(false))
+	m_hardwareAck = newMonitorInterface(true, MONITOR_INTERFACE);
+	if (!m_hardwareAck && !newMonitorInterface(false, MONITOR_INTERFACE))
 		throw std::runtime_error(
 			"Failed to create monitor interface via nl80211. Driver may not support monitor mode.");
 
@@ -213,80 +202,98 @@ void InterfaceHandler::createMonitorInterface()
 	if (const char* env = std::getenv("MMB_SOFTWARE_ACK"); env && env[0] == '1')
 		m_hardwareAck = false;
 
-	m_interfaceName = MONITOR_INTERFACE;
-	m_interfaceIndex = if_nametoindex(MONITOR_INTERFACE);
-	if (!m_interfaceIndex)
+	m_primaryName = MONITOR_INTERFACE;
+	m_primaryIndex = if_nametoindex(MONITOR_INTERFACE);
+	if (!m_primaryIndex)
 		throw std::runtime_error(std::string("Monitor interface ") + MONITOR_INTERFACE + " disappeared");
 
-	if (!setInterfaceState(m_interfaceIndex, true))
-		throw std::runtime_error("Failed to bring interface UP: " + m_interfaceName);
+	if (!setInterfaceState(m_primaryIndex, true))
+		throw std::runtime_error("Failed to bring interface UP: " + m_primaryName);
 
-	Log::info("Interface", std::format("monitor interface {} on phy{} ({})", m_interfaceName, m_wiphy,
+	m_primaryOwned = true;
+	m_primaryReusable = true;  // we made it, so its MAC may be reassigned to a station
+	m_primaryFree = true;
+
+	Log::info("Interface", std::format("monitor interface {} on phy{} ({})", m_primaryName, m_wiphy,
 		m_hardwareAck ? "active monitor: hardware ACK" : "plain monitor: software ACK"));
 }
 
-void InterfaceHandler::useInterfaceInPlace()
+void WifiDevice::useInterfaceInPlace()
 {
-	m_interfaceName = s_requestedInterface;
-	m_interfaceIndex = if_nametoindex(m_interfaceName.c_str());
-	if (!m_interfaceIndex)
-		throw std::runtime_error("No such interface: " + m_interfaceName);
+	m_primaryName = s_requestedInterface;
+	m_primaryIndex = if_nametoindex(m_primaryName.c_str());
+	if (!m_primaryIndex)
+		throw std::runtime_error("No such interface: " + m_primaryName);
 
-	std::ifstream indexFile("/sys/class/net/" + m_interfaceName + "/phy80211/index");
+	std::ifstream indexFile("/sys/class/net/" + m_primaryName + "/phy80211/index");
 	if (!(indexFile >> m_wiphy))
-		throw std::runtime_error(m_interfaceName + " is not a wireless interface");
+		throw std::runtime_error(m_primaryName + " is not a wireless interface");
 
-	if (isMonitorMode(m_interfaceName))
+	if (isMonitorMode(m_primaryName))
 	{
 		// Don't touch it: a capture running on it would stop on down/up.
 		// The flags it was created with can't be read back, so go by what
 		// the driver supports (MMB_SOFTWARE_ACK=1 overrides).
 		m_hardwareAck = phySupportsActiveMonitor();
-		Log::info("Interface", std::format("using the existing monitor interface {} as-is", m_interfaceName));
+		Log::info("Interface", std::format("using the existing monitor interface {} as-is", m_primaryName));
 	}
 	else
 	{
-		Log::info("Interface", std::format("switching {} to monitor mode in place", m_interfaceName));
+		Log::info("Interface", std::format("switching {} to monitor mode in place", m_primaryName));
 
 		// Undo our changes if the switch fails half way
 		auto giveBack = [this]
 		{
-			(void)setInterfaceState(m_interfaceIndex, true);
-			runCommand({"nmcli", "device", "set", m_interfaceName, "managed", "yes"});
+			(void)setInterfaceState(m_primaryIndex, true);
+			runCommand({"nmcli", "device", "set", m_primaryName, "managed", "yes"});
 		};
 
-		runCommand({"nmcli", "device", "set", m_interfaceName, "managed", "no"});
-		if (!setInterfaceState(m_interfaceIndex, false))
+		runCommand({"nmcli", "device", "set", m_primaryName, "managed", "no"});
+		if (!setInterfaceState(m_primaryIndex, false))
 		{
 			giveBack();
-			throw std::runtime_error("Failed to bring interface DOWN: " + m_interfaceName + " (run as root)");
+			throw std::runtime_error("Failed to bring interface DOWN: " + m_primaryName + " (run as root)");
 		}
 
-		m_hardwareAck = setMonitorMode(m_interfaceIndex, true);
-		if (!m_hardwareAck && !setMonitorMode(m_interfaceIndex, false))
+		m_hardwareAck = setMonitorMode(m_primaryIndex, true);
+		if (!m_hardwareAck && !setMonitorMode(m_primaryIndex, false))
 		{
 			giveBack();
-			throw std::runtime_error("Failed to switch " + m_interfaceName + " to monitor mode via nl80211");
+			throw std::runtime_error("Failed to switch " + m_primaryName + " to monitor mode via nl80211");
 		}
 
-		if (!setInterfaceState(m_interfaceIndex, true))
-			throw std::runtime_error("Failed to bring interface UP: " + m_interfaceName);
+		if (!setInterfaceState(m_primaryIndex, true))
+			throw std::runtime_error("Failed to bring interface UP: " + m_primaryName);
+
+		// We changed this interface from managed to monitor, so restore it on exit.
+		m_restoreManaged = true;
 	}
 
 	if (const char* env = std::getenv("MMB_SOFTWARE_ACK"); env && env[0] == '1')
 		m_hardwareAck = false;
 
-	Log::info("Interface", std::format("monitor interface {} on phy{} ({} ACK)", m_interfaceName, m_wiphy,
+	// An adopted interface is left alone on exit and never repurposed as a
+	// station (that would disturb a running capture), so it is not reusable.
+	m_primaryOwned = false;
+	m_primaryReusable = false;
+	m_primaryFree = false;
+
+	Log::info("Interface", std::format("monitor interface {} on phy{} ({} ACK)", m_primaryName, m_wiphy,
 		m_hardwareAck ? "hardware" : "software"));
-	Log::info("Interface", std::format("it stays in monitor mode after exit. To give it back to NetworkManager:\n"
-		"  sudo ip link set {0} down\n"
-		"  sudo iw dev {0} set type managed\n"
-		"  sudo ip link set {0} up\n"
-		"  sudo nmcli device set {0} managed yes", m_interfaceName));
+	if (m_restoreManaged)
+		Log::info("Interface",
+			std::format("{} was switched to monitor; it will be restored to managed on exit", m_primaryName));
+	else
+		Log::info("Interface", std::format("{0} was already in monitor mode and is left as-is on exit. To hand it "
+			"back to NetworkManager manually:\n"
+			"  sudo ip link set {0} down\n"
+			"  sudo iw dev {0} set type managed\n"
+			"  sudo ip link set {0} up\n"
+			"  sudo nmcli device set {0} managed yes", m_primaryName));
 }
 
 // Switch an existing interface to monitor (flags [active] control otherbss)
-bool InterfaceHandler::setMonitorMode(const uint32_t ifindex, const bool active) const
+bool WifiDevice::setMonitorMode(const uint32_t ifindex, const bool active) const
 {
 	nl_msg* msg = nlmsg_alloc();
 	if (!msg)
@@ -302,6 +309,20 @@ bool InterfaceHandler::setMonitorMode(const uint32_t ifindex, const bool active)
 	nla_put_flag(msg, NL80211_MNTR_FLAG_CONTROL);
 	nla_put_flag(msg, NL80211_MNTR_FLAG_OTHER_BSS);
 	nla_nest_end(msg, flags);
+
+	return sendAndWait(msg);
+}
+
+// Switch an interface back to managed (STATION) mode. Link must be DOWN.
+bool WifiDevice::setManagedMode(const uint32_t ifindex) const
+{
+	nl_msg* msg = nlmsg_alloc();
+	if (!msg)
+		return false;
+
+	genlmsg_put(msg, NL_AUTO_PORT, NL_AUTO_SEQ, m_nl.family, 0, 0, NL80211_CMD_SET_INTERFACE, 0);
+	nla_put_u32(msg, NL80211_ATTR_IFINDEX, ifindex);
+	nla_put_u32(msg, NL80211_ATTR_IFTYPE, NL80211_IFTYPE_STATION);
 
 	return sendAndWait(msg);
 }
@@ -331,7 +352,7 @@ static int errorHandler(sockaddr_nl*, nlmsgerr*, void* arg)
 }
 
 // Does the driver advertise NL80211_FEATURE_ACTIVE_MONITOR?
-bool InterfaceHandler::phySupportsActiveMonitor() const
+bool WifiDevice::phySupportsActiveMonitor() const
 {
 	nl_msg* msg = nlmsg_alloc();
 	nl_cb* cb = nl_cb_alloc(NL_CB_DEFAULT);
@@ -362,7 +383,7 @@ bool InterfaceHandler::phySupportsActiveMonitor() const
 	return features & NL80211_FEATURE_ACTIVE_MONITOR;
 }
 
-bool InterfaceHandler::newMonitorInterface(const bool active) const
+bool WifiDevice::newMonitorInterface(const bool active, const std::string& name) const
 {
 	nl_msg* msg = nlmsg_alloc();
 	if (!msg)
@@ -370,7 +391,7 @@ bool InterfaceHandler::newMonitorInterface(const bool active) const
 
 	genlmsg_put(msg, NL_AUTO_PORT, NL_AUTO_SEQ, m_nl.family, 0, 0, NL80211_CMD_NEW_INTERFACE, 0);
 	nla_put_u32(msg, NL80211_ATTR_WIPHY, m_wiphy);
-	nla_put_string(msg, NL80211_ATTR_IFNAME, MONITOR_INTERFACE);
+	nla_put_string(msg, NL80211_ATTR_IFNAME, name.c_str());
 	nla_put_u32(msg, NL80211_ATTR_IFTYPE, NL80211_IFTYPE_MONITOR);
 
 	nlattr* flags = nla_nest_start(msg, NL80211_ATTR_MNTR_FLAGS);
@@ -383,7 +404,7 @@ bool InterfaceHandler::newMonitorInterface(const bool active) const
 	return sendAndWait(msg);
 }
 
-bool InterfaceHandler::deleteInterface(const uint32_t ifindex) const
+bool WifiDevice::deleteInterface(const uint32_t ifindex) const
 {
 	nl_msg* msg = nlmsg_alloc();
 	if (!msg)
@@ -396,7 +417,7 @@ bool InterfaceHandler::deleteInterface(const uint32_t ifindex) const
 }
 
 // Send an nl80211 request and wait for the kernel's ACK. Frees msg.
-bool InterfaceHandler::sendAndWait(nl_msg* msg) const
+bool WifiDevice::sendAndWait(nl_msg* msg) const
 {
 	bool res = false;
 	if (nl_send_auto(m_nl.genericSock, msg) >= 0)
@@ -406,17 +427,117 @@ bool InterfaceHandler::sendAndWait(nl_msg* msg) const
 	return res;
 }
 
-// Open AF_PACKET socket, bind to interface, and fetch MAC address
-void InterfaceHandler::initializeInterface()
+// Set an interface's MAC via rtnetlink. The interface must be DOWN (the kernel
+// rejects a MAC change on an up link), so callers bracket this with down/up.
+bool WifiDevice::setInterfaceMac(const Wifi::MacAddress& mac, const uint32_t ifindex) const
 {
-	Log::info("Interface", "opening the AF_PACKET socket, binding it, reading the MAC address");
+	rtnl_link* link = rtnl_link_alloc();
+	if (!link)
+		return false;
 
-	openRawSocket();
+	nl_addr* addr = nl_addr_build(AF_LLC, mac.data(), 6);
+	if (!addr)
+	{
+		rtnl_link_put(link);
+		return false;
+	}
+
+	rtnl_link_set_addr(link, addr);
+	rtnl_link_set_ifindex(link, static_cast<int>(ifindex));
+	const int err = rtnl_link_change(m_nl.rtSock, link, link, 0);
+
+	rtnl_link_put(link);
+	nl_addr_put(addr);
+
+	return err >= 0;
+}
+
+// --- Stations -------------------------------------------------------------
+
+bool WifiDevice::addStation(const Wifi::MacAddress& mac)
+{
+	// Already reachable?
+	if ((!m_primaryFree && m_primaryStation == mac) || m_stations.contains(mac))
+		return true;
+
+	// Reuse the primary slot first: it is a station masked as the sniffer, so a
+	// single connection does not burn an extra OMAC. Reassigning its MAC needs a
+	// brief down/up; the socket survives (bound to the ifindex).
+	if (m_primaryReusable && m_primaryFree)
+	{
+		if (!setInterfaceState(m_primaryIndex, false))
+			return false;
+		if (!setInterfaceMac(mac, m_primaryIndex))
+		{
+			(void)setInterfaceState(m_primaryIndex, true);
+			return false;
+		}
+		if (!setInterfaceState(m_primaryIndex, true))
+			return false;
+
+		m_primaryFree = false;
+		m_primaryStation = mac;
+		return true;
+	}
+
+	// Otherwise allocate a fresh vif. Fails (false) when the card is out of slots.
+	return createStationVif(mac);
+}
+
+bool WifiDevice::createStationVif(const Wifi::MacAddress& mac)
+{
+	const std::string name = "mmb" + std::to_string(m_vifCounter++);
+
+	if (!newMonitorInterface(m_hardwareAck, name))
+		return false;  // out of OMAC slots (ENOSPC) or driver refusal
+
+	const uint32_t index = if_nametoindex(name.c_str());
+	if (index == 0)
+		return false;
+
+	if (!setInterfaceMac(mac, index) || !setInterfaceState(index, true))
+	{
+		(void)deleteInterface(index);
+		return false;
+	}
+
+	m_stations[mac] = {index, name};
+	return true;
+}
+
+void WifiDevice::removeStation(const Wifi::MacAddress& mac)
+{
+	// The primary is also the sniffer: free its station role but never delete it.
+	if (!m_primaryFree && m_primaryStation == mac)
+	{
+		m_primaryFree = true;
+		m_primaryStation = {};
+		return;
+	}
+
+	const auto it = m_stations.find(mac);
+	if (it == m_stations.end())
+		return;
+
+	const uint32_t index = it->second.index;
+	m_stations.erase(it);
+	(void)deleteInterface(index);
+}
+
+// Open AF_PACKET socket and bind it to the primary (sniffer) interface.
+void WifiDevice::openSocket()
+{
+	Log::info("Interface", "opening the AF_PACKET socket and binding it to the sniffer interface");
+
+	m_socket = socket(AF_PACKET, SOCK_RAW, htons(ETH_P_ALL));
+	if (m_socket < 0)
+		throw std::runtime_error(
+			"Failed to create raw socket (AF_PACKET). Requires root privileges or CAP_NET_RAW capability.");
 
 	sockaddr_ll sll{};
 	sll.sll_family = AF_PACKET;
 	sll.sll_protocol = htons(ETH_P_ALL);
-	sll.sll_ifindex = static_cast<int>(m_interfaceIndex);
+	sll.sll_ifindex = static_cast<int>(m_primaryIndex);
 
 	if (bind(m_socket, reinterpret_cast<sockaddr*>(&sll), sizeof(sll)) < 0)
 	{
@@ -424,44 +545,9 @@ void InterfaceHandler::initializeInterface()
 		throw std::runtime_error("Failed to bind AF_PACKET socket. Possible causes: insufficient privileges (run as "
 								 "root) or interface is down.");
 	}
-
-	ifaddrs* addrs = nullptr;
-	if (getifaddrs(&addrs) < 0)
-		throw std::runtime_error("getifaddrs failed. System networking stack issue or insufficient permissions.");
-
-	bool found = false;
-
-	for (const auto* addr = addrs; addr && !found; addr = addr->ifa_next)
-	{
-		if (addr->ifa_addr && addr->ifa_addr->sa_family == AF_PACKET)
-		{
-			if (m_interfaceName == addr->ifa_name)
-			{
-				const auto* sock = reinterpret_cast<sockaddr_ll*>(addr->ifa_addr);
-				m_interfaceMac = Wifi::toMac(sock->sll_addr);
-				found = true;
-			}
-		}
-	}
-
-	freeifaddrs(addrs);
-
-	if (!found)
-		throw std::runtime_error(
-			"Failed to resolve MAC address for interface. Interface name mismatch or link-layer info unavailable.");
 }
 
-// Create raw socket
-void InterfaceHandler::openRawSocket()
-{
-	m_socket = socket(AF_PACKET, SOCK_RAW, htons(ETH_P_ALL));
-	if (m_socket < 0)
-		throw std::runtime_error(
-			"Failed to create raw socket (AF_PACKET). Requires root privileges or CAP_NET_RAW capability.");
-}
-
-// Close socket safely
-void InterfaceHandler::closeSocket()
+void WifiDevice::closeSocket()
 {
 	if (m_socket >= 0)
 	{
@@ -470,8 +556,11 @@ void InterfaceHandler::closeSocket()
 	}
 }
 
-bool InterfaceHandler::setInterfaceChannel(const uint16_t channel) const
+// --- Channel (radio-wide) -------------------------------------------------
+
+bool WifiDevice::requestChannel(const uint16_t channel)
 {
+	// TODO: this is where multi-station channel-switch arbitration will live.
 	if (m_channel == channel)
 		return true;
 
@@ -480,7 +569,7 @@ bool InterfaceHandler::setInterfaceChannel(const uint16_t channel) const
 		return false;
 
 	genlmsg_put(msg, NL_AUTO_PORT, NL_AUTO_SEQ, m_nl.family, 0, 0, NL80211_CMD_SET_WIPHY, 0);
-	nla_put_u32(msg, NL80211_ATTR_IFINDEX, m_interfaceIndex);
+	nla_put_u32(msg, NL80211_ATTR_IFINDEX, m_primaryIndex);
 	nla_put_u32(msg, NL80211_ATTR_WIPHY_FREQ, 2412 + 5 * (channel - 1));
 
 	if (!sendAndWait(msg))
@@ -490,59 +579,12 @@ bool InterfaceHandler::setInterfaceChannel(const uint16_t channel) const
 	return true;
 }
 
-// Recover from errors by reinitializing interface and filters
-void InterfaceHandler::resolveErrors()
+uint16_t WifiDevice::channel() const
 {
-	closeSocket();
-	initializeInterface();
-	setFilters();
+	return m_channel;
 }
 
-// Attach BPF filter to socket
-void InterfaceHandler::setFilters() const
-{
-	Log::info("Interface", "attaching the BPF filter to the socket");
-
-	char buf[18];
-	snprintf(buf, sizeof(buf), "%02x:%02x:%02x:%02x:%02x:%02x", m_interfaceMac[0], m_interfaceMac[1], m_interfaceMac[2],
-		m_interfaceMac[3], m_interfaceMac[4], m_interfaceMac[5]);
-
-	Log::info("Interface", std::format("interface MAC {}", buf));
-
-	const std::string macStr = buf;
-	const std::string filter = "wlan addr1 " + macStr + " and not wlan type ctl";
-
-	pcap_t* h = pcap_open_dead(DLT_IEEE802_11_RADIO, 65535);
-	if (!h)
-		throw std::runtime_error(
-			"Failed to create BPF compilation context. libpcap installation issue or unsupported link type.");
-
-	bpf_program fp{};
-
-	if (pcap_compile(h, &fp, filter.c_str(), 1, PCAP_NETMASK_UNKNOWN) == PCAP_ERROR)
-	{
-		pcap_close(h);
-		throw std::runtime_error("BPF compilation failed. Likely invalid filter syntax or unsupported 802.11 fields "
-								 "for current libpcap version.");
-	}
-
-	sock_fprog prog{};
-	prog.len = fp.bf_len;
-	prog.filter = reinterpret_cast<sock_filter*>(fp.bf_insns);
-
-	if (setsockopt(m_socket, SOL_SOCKET, SO_ATTACH_FILTER, &prog, sizeof(prog)) < 0)
-	{
-		pcap_freecode(&fp);
-		pcap_close(h);
-		throw std::runtime_error(
-			"Failed to attach BPF filter to socket. Kernel rejected filter or socket type is incompatible.");
-	}
-
-	pcap_freecode(&fp);
-	pcap_close(h);
-}
-
-bool InterfaceHandler::setInterfaceState(const uint32_t ifindex, const bool up) const
+bool WifiDevice::setInterfaceState(const uint32_t ifindex, const bool up) const
 {
 	rtnl_link* link = nullptr;
 	int err = rtnl_link_get_kernel(m_nl.rtSock, static_cast<int>(ifindex), nullptr, &link);
@@ -575,7 +617,7 @@ bool InterfaceHandler::setInterfaceState(const uint32_t ifindex, const bool up) 
  * extensions (SIOCGIWMODE) are not available on kernels built without
  * CONFIG_CFG80211_WEXT, e.g. Fedora.
  */
-bool InterfaceHandler::isMonitorMode(const std::string& iface)
+bool WifiDevice::isMonitorMode(const std::string& iface)
 {
 	std::ifstream typeFile("/sys/class/net/" + iface + "/type");
 	int type = 0;
@@ -583,7 +625,7 @@ bool InterfaceHandler::isMonitorMode(const std::string& iface)
 }
 
 // Run a command without a shell. Returns true on exit status 0.
-bool InterfaceHandler::runCommand(const std::vector<std::string>& args)
+bool WifiDevice::runCommand(const std::vector<std::string>& args)
 {
 	std::vector<char*> argv;
 	for (const auto& arg : args)
@@ -608,17 +650,56 @@ bool InterfaceHandler::runCommand(const std::vector<std::string>& args)
 	return WIFEXITED(status) && WEXITSTATUS(status) == 0;
 }
 
-// Delete mmb0 and give the managed interface back to NetworkManager
-void InterfaceHandler::restore()
+// Delete every vif we created and give the managed interface back to NetworkManager.
+void WifiDevice::restore()
 {
 	Log::info("Interface", "restoring managed mode");
 
+	// Tear down the extra station vifs (the primary is handled below).
+	for (const auto& [mac, vif] : m_stations)
+		(void)deleteInterface(vif.index);
+	m_stations.clear();
+
+	// Safety net: delete any monitor vif we created (mmbN) still present on our
+	// phy, in case a per-station delete failed or the bookkeeping got out of sync.
+	// The adopted --iface interface is never named mmb*, so it is never caught here.
+	try
+	{
+		for (const auto& e : std::filesystem::directory_iterator("/sys/class/net"))
+		{
+			const std::string iface = e.path().filename();
+			if (iface.rfind("mmb", 0) != 0)
+				continue;
+			std::ifstream indexFile("/sys/class/net/" + iface + "/phy80211/index");
+			uint32_t phy = 0;
+			if ((indexFile >> phy) && phy == m_wiphy)
+				if (const uint32_t ix = if_nametoindex(iface.c_str()))
+					(void)deleteInterface(ix);
+		}
+	}
+	catch (...)
+	{
+	}
+
 	bool ok = true;
-	if (m_interfaceIndex)
-		ok = deleteInterface(m_interfaceIndex) && ok;
+	if (m_primaryOwned && m_primaryIndex)
+	{
+		// We created the primary (mmb0): remove it.
+		ok = deleteInterface(m_primaryIndex) && ok;
+	}
+	else if (m_restoreManaged && m_primaryIndex)
+	{
+		// --iface: we switched an adopted interface to monitor; put it back so the
+		// user's wifi works again instead of being left in monitor mode.
+		(void)setInterfaceState(m_primaryIndex, false);
+		ok = setManagedMode(m_primaryIndex) && ok;
+		(void)setInterfaceState(m_primaryIndex, true);
+		runCommand({"nmcli", "device", "set", m_primaryName, "managed", "yes"});
+	}
 	if (m_managedIndex)
 		ok = setInterfaceState(m_managedIndex, true) && ok;
-	runCommand({"nmcli", "device", "set", m_managedName, "managed", "yes"});
+	if (!m_managedName.empty())
+		runCommand({"nmcli", "device", "set", m_managedName, "managed", "yes"});
 
 	if (!ok)
 	{
@@ -629,13 +710,13 @@ void InterfaceHandler::restore()
 	}
 }
 
-void InterfaceHandler::setInterfaceToManaged()
+void WifiDevice::setInterfaceToManaged()
 {
 	if (s_active && !s_restored.exchange(true))
 		s_active->restore();
 }
 
-void InterfaceHandler::handleSignal(const int sig)
+void WifiDevice::handleSignal(const int sig)
 {
 	setInterfaceToManaged();
 	// Default action (terminate / core dump) instead of returning into the
@@ -645,23 +726,12 @@ void InterfaceHandler::handleSignal(const int sig)
 }
 
 // Getters
-Wifi::MacAddress InterfaceHandler::getInterfaceMac() const
-{
-	return m_interfaceMac;
-}
-std::string InterfaceHandler::getInterfaceName() const
-{
-	return m_interfaceName;
-}
-int InterfaceHandler::getSocket() const
+int WifiDevice::getSocket() const
 {
 	return m_socket;
 }
-uint16_t InterfaceHandler::getInterfaceChannel()
-{
-	return m_channel;
-}
-bool InterfaceHandler::hasHardwareAck() const
+
+bool WifiDevice::hasHardwareAck() const
 {
 	return m_hardwareAck;
 }

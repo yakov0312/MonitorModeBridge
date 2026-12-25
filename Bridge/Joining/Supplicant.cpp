@@ -23,7 +23,7 @@ Supplicant::Supplicant(SecureWifiLink& link, const Wifi::Bss& bss, const std::st
 	m_bssid(bss.bssid), m_stationMac(link.stationMac()), m_ssid(bss.ssid), m_password(password),
 	m_supportedRates(bss.supportedRates()), m_aid(0), m_securityType(0), m_groupSuite(0), m_akmSuite(0),
 	m_pairSuite(0), m_sNonce{}, m_eapolFrame{}, m_eapolSequence(0x100), m_state(None),
-	m_link(link), m_eapolReceiverId(0), m_interfaceHandler(InterfaceHandler::getInstance()),
+	m_link(link), m_eapolReceiverId(0), m_interfaceHandler(WifiDevice::getInstance()),
 	m_radio(Radio::getInstance()), m_cryptoManager()
 {
 
@@ -308,7 +308,7 @@ void Supplicant::authenticate()
 
 void Supplicant::associate()
 {
-	Wifi::Assoc::Request assocReq = Wifi::Assoc::Request::create(m_bssid, m_stationMac, m_bssid, m_ssid, InterfaceHandler::getInterfaceChannel());
+	Wifi::Assoc::Request assocReq = Wifi::Assoc::Request::create(m_bssid, m_stationMac, m_bssid, m_ssid, m_interfaceHandler.channel());
 
 	// Only legacy rates, on purpose: without HT/VHT capabilities the AP
 	// treats us as an 802.11a/g station and never sends A-MPDUs. Those would

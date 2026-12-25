@@ -59,7 +59,7 @@ void ApConnection::start()
     m_wifiLink.setKeys(m_supplicant.sessionKeys());
 
     Log::info(LOG_COMPONENT, "step 3/3: requesting an address (DHCP)");
-    if (m_dhcpManager.requestAddress(std::chrono::milliseconds(1000)))
+    if (m_dhcpManager.requestAddress(std::chrono::milliseconds(10000)))
         Log::info(LOG_COMPONENT, std::format("connected to '{}'", m_ssid));
     else
         Log::error(LOG_COMPONENT, "no address from DHCP: joined, but no IP");

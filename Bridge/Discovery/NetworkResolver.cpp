@@ -9,7 +9,7 @@
 
 #include "Constants/WifiDefenitions.h"
 #include "Core/Log.h"
-#include "Interface/InterfaceHandler.h"
+#include "Interface/WifiDevice.h"
 #include "Radio/Radio.h"
 #include "Stack/Link/FrameDispatcher.h"
 #include "Wifi/Management/Probe.h"
@@ -42,7 +42,7 @@ namespace
 }
 
 NetworkResolver::NetworkResolver(const Wifi::MacAddress& probeMac) : m_probeMac(probeMac),
-	m_radio(Radio::getInstance()), m_interfaceHandler(InterfaceHandler::getInstance())
+	m_radio(Radio::getInstance()), m_interfaceHandler(WifiDevice::getInstance())
 {
 }
 
@@ -78,7 +78,7 @@ Wifi::Bss NetworkResolver::resolve(const std::string& ssid)
 	// Iterate over all the channels and probe for the network
 	for (uint8_t channel = 1; channel <= CHANNELS; channel++)
 	{
-		if (!m_interfaceHandler.setInterfaceChannel(channel))
+		if (!m_interfaceHandler.requestChannel(channel))
 		{
 			Log::warning(LOG_COMPONENT, std::format("cannot switch to channel {}, skipped", channel));
 			continue;
@@ -103,7 +103,7 @@ Wifi::Bss NetworkResolver::resolve(const std::string& ssid)
 			if (found->channel != 0 && found->channel != channel)
 			{
 				Log::info(LOG_COMPONENT, std::format("heard it on channel {}, moving to its channel {}", channel, found->channel));
-				if (!m_interfaceHandler.setInterfaceChannel(found->channel))
+				if (!m_interfaceHandler.requestChannel(found->channel))
 					throw std::runtime_error("Cannot set interface channel to the network's channel");
 			}
 

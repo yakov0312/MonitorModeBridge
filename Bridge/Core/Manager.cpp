@@ -16,6 +16,11 @@ Manager::ConnectionId Manager::connectToNetwork(const std::string& ssid, const s
 	while (m_usedMacs.contains(mac))
 		mac = createMacAddress();
 
+	// Make the MAC reachable on the radio (hardware ACK). Fails when the card
+	// has no free station slot left, so there is no point building a connection.
+	if (!m_network.addStation(mac))
+		return INVALID_CONNECTION;
+
 	auto apConnection = std::make_shared<ApConnection>(mac, ssid, password);
 	const auto station = std::make_shared<Station>(apConnection);
 
@@ -35,6 +40,7 @@ void Manager::disconnectFromNetwork(const ConnectionId connectionId)
 
 	const Wifi::MacAddress mac = it->second.mac;
 
+	m_network.removeStation(mac);
 	m_connections.erase(it);
 	m_usedMacs.erase(mac);
 }
@@ -48,7 +54,7 @@ std::shared_ptr<Station> Manager::getStation(const ConnectionId id)
 	return it->second.station;
 }
 
-Manager::Manager() : m_network(InterfaceHandler::getInstance())
+Manager::Manager() : m_network(WifiDevice::getInstance())
 {
 	Radio::getInstance().runIfNot();
 }

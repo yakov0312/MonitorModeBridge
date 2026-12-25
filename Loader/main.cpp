@@ -42,9 +42,9 @@ static void usage(const char* prog)
 {
 	std::cerr << "usage: " << prog << " [--iface <name>] <ssid> [password]\n"
 		"  --iface <name>  use this interface instead of a temporary mmb0.\n"
-		"                  A managed interface is switched to monitor mode in place,\n"
-		"                  one already in monitor mode is used as-is. It is left in\n"
-		"                  monitor mode on exit so you can capture it (Wireshark).\n";
+		"                  A managed interface is switched to monitor mode and restored\n"
+		"                  to managed on exit; one already in monitor mode is used as-is\n"
+		"                  and left untouched on exit (for capture, e.g. Wireshark).\n";
 }
 
 int main(int argc, char* argv[])
@@ -54,7 +54,7 @@ int main(int argc, char* argv[])
 	{
 		const std::string arg = argv[i];
 		if (arg == "--iface" && i + 1 < argc)
-			InterfaceHandler::useInterface(argv[++i]);
+			WifiDevice::useInterface(argv[++i]);
 		else if (arg == "-h" || arg == "--help" || arg.rfind("--", 0) == 0)
 		{
 			usage(argv[0]);

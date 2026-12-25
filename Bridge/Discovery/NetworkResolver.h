@@ -13,7 +13,7 @@
 #include "Wifi/Management/Bss.h"
 
 class Radio;
-class InterfaceHandler;
+class WifiDevice;
 
 class NetworkResolver
 {
@@ -27,5 +27,5 @@ public:
 private:
 	Wifi::MacAddress m_probeMac;
 	Radio& m_radio;
-	InterfaceHandler& m_interfaceHandler;
+	WifiDevice& m_interfaceHandler;
 };

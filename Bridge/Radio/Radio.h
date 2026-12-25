@@ -2,7 +2,7 @@
 
 #pragma once
 
-#include "../Interface/InterfaceHandler.h"
+#include "../Interface/WifiDevice.h"
 #include "Wifi/Core/Frame.h"
 
 #include <atomic>
@@ -65,7 +65,7 @@ private:
 	std::atomic<bool> m_isSniffing;
 	std::thread m_sniffer;
 
-	InterfaceHandler& m_interfaceHandler;
+	WifiDevice& m_interfaceHandler;
 	int m_socket;
 	bool m_hardwareAck;
 

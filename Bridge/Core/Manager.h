@@ -6,7 +6,7 @@
 #include <unordered_map>
 #include <unordered_set>
 
-#include "Interface/InterfaceHandler.h"
+#include "Interface/WifiDevice.h"
 #include "Connection/ApConnection.h"
 #include "Connection/Station.h"
 #include "Stack/Link/FrameDispatcher.h"
@@ -23,6 +23,9 @@ class Manager
 public:
 	using ConnectionId = uint64_t;
 
+	// Returned by connectToNetwork when the radio has no free station slot.
+	static constexpr ConnectionId INVALID_CONNECTION = 0;
+
 	Manager(Manager const&) = delete;
 	Manager& operator=(Manager const&) = delete;
 
@@ -38,9 +41,9 @@ private:
 
 	[[nodiscard]] static Wifi::MacAddress createMacAddress();
 
-	InterfaceHandler& m_network;
+	WifiDevice& m_network;
 
-	ConnectionId m_connectionIdCounter = 0;
+	ConnectionId m_connectionIdCounter = 1;   // 0 is reserved for INVALID_CONNECTION
 	std::unordered_map<ConnectionId, Connection> m_connections;
 
 	std::unordered_set<Wifi::MacAddress, Wifi::MacAddressHash> m_usedMacs;

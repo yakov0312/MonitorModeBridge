@@ -3,6 +3,10 @@
 #include "Radio.h"
 #include "Wifi/Security/Wpa.h"
 
+#include <atomic>
+#include <cerrno>
+#include <cstring>
+#include <ctime>
 #include <format>
 #include <mutex>
 #include <sys/ioctl.h>
@@ -22,7 +26,7 @@ Radio& Radio::getInstance()
 }
 
 Radio::Radio() :
-	m_isSniffing(false), m_interfaceHandler(InterfaceHandler::getInstance()),
+	m_isSniffing(false), m_interfaceHandler(WifiDevice::getInstance()),
 	m_socket(m_interfaceHandler.getSocket()),
 	m_hardwareAck(m_interfaceHandler.hasHardwareAck()), m_maxQueuedPackets(MAX_QUEUED_PACKETS)
 {
@@ -129,13 +133,26 @@ void Radio::parsePackets(const u_char* packet, const size_t size)
 
 void Radio::sendPacket(const std::span<const uint8_t> frame) const
 {
-	const uint16_t frequency = Wifi::channelToFrequency(InterfaceHandler::getInterfaceChannel());
+	const uint16_t frequency = Wifi::channelToFrequency(m_interfaceHandler.channel());
 
 	std::vector<uint8_t> packet = Wifi::Radiotap::buildForChannel(frequency);
 	packet.insert(packet.end(), frame.begin(), frame.end());
 
+	// Best-effort: a failed transmit must never abort. Some callers (the TAP reader
+	// thread) don't catch, so a throw would end in std::terminate / SIGABRT. Drop the
+	// frame and carry on. Report the real errno, at most once a second.
 	if (send(m_socket, packet.data(), packet.size(), 0) <= 0)
-		throw std::runtime_error("Cannot reach the specified network");
+	{
+		const int err = errno;
+		static std::atomic<uint64_t> dropped{0};
+		static std::atomic<time_t> lastLog{0};
+		const uint64_t total = ++dropped;
+		time_t prev = lastLog.load(std::memory_order_relaxed);
+		const time_t now = time(nullptr);
+		if (now != prev && lastLog.compare_exchange_strong(prev, now, std::memory_order_relaxed))
+			Log::warning("Radio",
+				std::format("frame transmit failing: {} ({} dropped so far)", std::strerror(err), total));
+	}
 }
 
 

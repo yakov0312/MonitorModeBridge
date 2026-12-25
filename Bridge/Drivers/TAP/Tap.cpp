@@ -4,7 +4,7 @@
 
 #include "Tap.h"
 
-#include "Interface/InterfaceHandler.h"
+#include "Interface/WifiDevice.h"
 
 #include <array>
 #include <bit> // std::popcount
@@ -72,7 +72,7 @@ void Tap::createDevice()
     // Take the device away from NetworkManager the instant it exists, before we
     // set its MAC/IP: NM grabs a new interface as it appears and would run its
     // own DHCP, clobbering our static config. (NM has no netlink API -> nmcli.)
-    InterfaceHandler::runCommand({"nmcli", "device", "set", m_deviceName, "managed", "no"});
+    WifiDevice::runCommand({"nmcli", "device", "set", m_deviceName, "managed", "no"});
 
     // Set the device MAC to our station MAC, while the interface is still down.
     rtnl_link* orig = nullptr;
