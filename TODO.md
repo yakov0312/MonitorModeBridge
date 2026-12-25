@@ -1,50 +1,30 @@
 # Remaining work
 
-## Doesn't build yet
-- `Stack/ApConnectionRef.*`: the old session code, kept only as a reference. Move what's still useful into `Connection/ApConnection`, then delete it.
-- `Core/Manager`:
-  - key `m_connections` by station MAC (not `ConnectionId`), and fix the `insert` call
-  - delete the leftover `connectToNetwork(BasicNetworkInfo)`
-- `Connection/ApConnection.h`:
-  - forward-declare `Radio`
-  - add a `UdpLayer` member after `IpLayer`
-  - define `stop()`
+Works on hardware: join (WPA2), DHCP, TAP up, ping to the gateway and the internet, clean shutdown.
 
-## Wiring (ApConnection)
-- link: `Arp` → ArpManager, `Ipv4` → IpLayer
-- IpLayer: `Udp` → UdpLayer
-- UdpLayer: port 68 → DhcpManager
-- `m_wifiLink.setKeys(m_apJoiner.sessionKeys())` after joining
-- register the link with `FrameDispatcher` and unregister it in `stop()`, plus `unregisterAllPacketReceivers()`
-- make sure the AP MAC is known before the link is built (the joiner runs `connect()` in its constructor)
-- connect the Radio's receive thread to `FrameDispatcher::dispatchFrame`
+## 1. Large packets (start here)
+- Suspected: full-size packets from the TAP no longer fit the monitor interface once the 802.11, LLC, CCMP and radiotap bytes are added, so the kernel refuses them. Small pings work, TLS and downloads time out.
+- Confirm: ping the gateway through the TAP with "don't fragment" set, 1400 bytes (should pass) and 1472 bytes (should fail). The log should say "Message too long".
+- Goal: a full-size packet from the kernel must still fit after our headers are added.
 
-## Stack
-- `IpLayer::handleIpv4Packet`:
-  - call `isForUs`
-  - drop fragments
-  - deliver to the protocol receivers and "all" receivers under a shared lock (no direct DHCP call)
-- `IpLayer::isForUs`:
-  - compare `destinationIp` (not `stationIp`) with the broadcast address
-  - add the subnet broadcast
-- `IpLayer::handleIcmp`:
-  - check the lease before using it (crashes before DHCP finishes)
-  - give the reply an id
-- `UdpLayer::handleUdpPacket`: still a TODO.
-- DhcpManager:
-  - send through `UdpLayer::sendUdp`
-  - move the lease-renew worker inside it (sleep until T1/T2/expiry, woken when the lease changes)
-- ArpManager: don't send the reply while holding the lock.
-- FrameDispatcher: use `isMulticastMac` instead of comparing with broadcast; remove the unused `apMac`.
-- SecureWifiLink: read `m_keys.pairwiseKey` under the lock.
+## 2. Staying connected
+- Notice when the AP kicks us or disappears (deauth, disassoc, no beacons), then take the TAP and its route down.
+- Default route: don't beat a working wired connection.
+- Group key change while connected, or broadcast stops working.
+- Answer a repeated handshake message 3: our message 4 got lost.
+- Lease renewal: the address on the TAP must follow the lease.
+- Answer SA Query (PMF), refuse Block Ack requests.
+- Follow the AP when it switches channel.
+
+## 3. Cleanup
+- Tell the AP when we leave.
+- TAP setup: notice when a step fails instead of continuing without a device.
+- addStation: tell "no free station slots" apart from other failures.
+- Set DNS from the lease.
 
 ## Later
-- Choose TUN vs TAP (TAP recommended), then add Passive mode for ARP and DHCP (listen only).
-- IcmpManager class (ping replies are inline for now).
-- GTK rekey (a separate `setGroupKey`, `setKeys` resets the packet numbers).
+- IcmpManager: send pings, not only answer them.
+- WPA3 (SAE).
+- Several stations on different channels.
 - Per-TID replay counters.
-- Deauth handling, keepalive.
-- SAE (WPA3) handshake.
-- Per-connection routing of management/EAPOL frames.
-- Test whether the hardware ACKs frames to made-up station MACs.
-- Per-link worker pipeline (decrypt workers → protocol-aware workers).
+- Per-link worker pipeline (decrypt workers, then protocol-aware workers).
